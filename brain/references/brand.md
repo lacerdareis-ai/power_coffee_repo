@@ -186,7 +186,7 @@ Use these citations to back copy claims. Always frame with FTC-safe language: "r
 ### 12-Chapter Founder Story Arc
 | Chapter | Theme |
 |---------|-------|
-| 1 | The Why — left Brazil with a vision, not a plan |
+| 1 | The Why — came from Brazil to study; the family moved to start a life in Greater Boston (Leo 2026-11-28: say it this way, never "vision, not a plan") |
 | 2 | The Problem — afternoon crash was stealing time from family |
 | 3 | The Formula — dozens of batches to get it right |
 | 4 | The First Stranger Who Said Yes — first real sale |

@@ -24,7 +24,7 @@ This is that part.
 
 ## Dozens of batches, most of them wrong
 
-I'm not a chemist. I left Brazil with a vision, not a plan, and built a life in Greater Boston: work, family, faith, and early mornings.
+I'm not a chemist. I came from Brazil to study, and my family and I moved to start a life here in Greater Boston: work, family, faith, and early mornings.
 
 So when I decided to fix my own afternoon crash, I started where anyone without a lab starts. I studied. Late nights reading research on ingredients that support focus and steady energy. I used AI to map what the studies actually said and which combinations made sense, then I went to the kitchen and tested.
 
@@ -56,7 +56,7 @@ None of that costs as much money as it costs hours. And hours are the thing I ha
 
 ## The part I don't usually post
 
-I'm a husband and a father of two, Gabriel and Helena.
+I'm a husband and a father of two kids.
 
 Most mornings I'm up before the house wakes to train for Ironman. Then I show up for my job, then for this business, then for my family, and some nights the business gets me again after the kids are asleep.
 
