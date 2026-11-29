@@ -55,6 +55,8 @@
 | Present-tense collapse hook with exact time stamp | "You had a plan for today. By 11am it was gone." | Combines proven present-tense problem scene pattern with a specific clock-time collapse point — 21.74% ER, beat prior week's top post. Specificity of time appears to sharpen the "this is my exact day" recognition. | Oct 12, 2026 |
 | Decision-maker reframe for afternoon crash | "You are not the same decision-maker at 10am and 4pm. Same person, same calendar, genuinely different capacity." | Reframes the crash as a capacity/identity shift rather than a willpower or caffeine failure — avoids ingredient talk entirely, lands as insight not pitch. Used twice (LinkedIn Wed + Thu) without fatigue. | Oct 14–15, 2026 |
 | "Still [bad habit] at [time]?" direct-address hook | "STILL CRASHING AT 2PM?" / "STILL ADDING A SECOND CUP AT 3PM?" | Second-person present-tense question puts reader inside a habit they recognize immediately; used twice this week across P1 and P6 pillars, suggesting a repeatable template worth tracking once IG data returns. | Nov 2026 |
+| Hour-by-hour day-collapse structure | "5:30 AM: the alarm wins. 12:30 PM: lunch on the go. 2pm: the slump. 6:30 PM: home on empty." | Maps the full day's decline instead of one moment — gives carousel/LinkedIn copy a built-in swipe/scroll structure and reinforces "day falls apart" language from brand mission without naming product until the end. | Nov 27, 2026 |
+| Third-person named social proof as hook | "Your energy quits before you do. ... That's Renata, not us." | Attributes the problem-statement to a real customer by name rather than the brand, disarming the "brand talking about itself" feel while still opening on persona pain. | Nov 24, 2026 |
 ### Template entries:
 - **Price anchor hook:** "$0.73 vs $5.75" — comparison to daily coffee shop spend
 - **Problem-first hook:** "Your coffee is failing you by 2pm" — names the pain immediately
@@ -144,6 +146,7 @@
 | Week of Oct 26–Oct 30, 2026 | — | — | — | — | Pipeline collapse week: IG broken 4/5 days, Friday total outage, only trackable post scored 0.00% ER — can't judge content, only infrastructure. |
 | Week X (Nov 9–Nov 13, 2026) | — | — | — | — | Pipeline collapse — IG dark all week, zero analytics; LinkedIn only reliable channel. |
 | Week 3 (Nov 16–Nov 20, 2026) | — | — | — | — | Pipeline broke 2 of 5 days; X down 3/3 attempts; zero analytics — unmeasurable week |
+| Week X (Nov 23–Nov 27, 2026) | — | — | — | — | Reel "2pm slump" hook led reach (35); X auth broken 3x, 2 days had zero publish confirmation |
 
 ---
 

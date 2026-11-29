@@ -327,3 +327,14 @@
 - 📄 `bloom-flywheel.md` stale (97d) — refresh
 - 📄 `earned-media.md` stale (100d) — refresh
 - 📄 `email-copywriting.md` stale (82d) — refresh
+
+## 2026-11-29 self-review
+- ⚠️ `cta_story` — 39 errs, last run 7.0h ago
+- ⚠️ `generate` — 30 errs, last run 11.0h ago
+- ⚠️ `publish` — 33 errs, last run 4.0h ago
+- ⚠️ `reorder_drip` — 66 errs, last run 4.8h ago
+- ⚠️ `review_drip` — 66 errs, last run 5.0h ago
+- ⚠️ `weekly_plan` — 0 errs, last run 57.0h ago
+- 📄 `bloom-flywheel.md` stale (104d) — refresh
+- 📄 `earned-media.md` stale (107d) — refresh
+- 📄 `email-copywriting.md` stale (89d) — refresh

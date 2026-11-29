@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-27",
+  "platforms": {
+    "x": {
+      "status": "failed",
+      "at": "2026-11-27 04:00",
+      "error": "\u001b[31mError: Auth Error: NoAuthMethod (cause: no authentication method available)\u001b[0m"
+    },
+    "threads": {
+      "status": "skipped",
+      "at": "2026-11-27 12:00",
+      "reason": "disabled"
+    },
+    "whatsapp": {
+      "status": "skipped",
+      "at": "2026-11-27 12:00",
+      "reason": "not in --platform list"
+    },
+    "instagram": {
+      "status": "ok",
+      "at": "2026-11-27 12:00",
+      "post_id": "18078923300470588"
+    },
+    "videostory": {
+      "status": "ok",
+      "at": "2026-11-27 09:19",
+      "post_id": "17940162693410827"
+    },
+    "ctastory": {
+      "status": "skipped",
+      "at": "2026-11-27 12:00",
+      "reason": "dedicated daily job only"
+    },
+    "linkedin": {
+      "status": "ok",
+      "at": "2026-11-27 04:00",
+      "post_id": "urn:li:share:7532005323063353344"
+    },
+    "shopify": {
+      "status": "skipped",
+      "at": "2026-11-27 12:00",
+      "reason": "not in --platform list"
+    },
+    "email": {
+      "status": "skipped",
+      "at": "2026-11-27 12:00",
+      "reason": "not in --platform list"
+    }
+  }
+}

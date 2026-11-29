@@ -4,48 +4,6 @@ Written by run_lens.py every Saturday. Loaded by generate_content.py and
 weekly_planner.py alongside BRAND.md. Do not edit by hand — the oldest week
 drops off automatically. Full history: Obsidian LENS reports.
 
-### LENS Update — Oct 12–Oct 16, 2026
-
-**Week-over-Week momentum:**
-| Metric | Oct 12–Oct 16, 2026 | Oct 5–Oct 9, 2026 | Δ |
-|--------|-----------|-----------|---|
-| Posts with analytics | 4 | 5 | -1 |
-| Days with publish | 5/5 | 4/5 | +1 |
-| Reels published | 0 | 2 | -2 |
-| Carousels published | 1 | 1 | +0 |
-| Avg Reach | 18 | 62 | -70% |
-| Avg ER | 6.82% | 8.68% | -1.85 pp |
-| Best Reach | 23 | 180 | -157 |
-| Best ER | 21.74% | 20.00% | +1.74 pp |
-
-Momentum is **declining on volume/reach but holding on peak quality**. The single biggest shift is the disappearance of Reels (0 vs 2 last week) — Reels have historically been the reach driver (per the May 20 log entry at 279 reach), so losing that format explains most of the -70% average reach drop. ER dipped overall (-1.85pp) but the *best* post of the week (21.74%) actually beat last week's best (20.00%), m
-
-**Patterns confirmed this week:**
-1. **Reinstate at least 1–2 Reels this week** — baseline data shows Reels are the only format with 3-4x the reach of static posts; a zero-Reel week structurally caps total reach no matter how good the hooks are.
-2. **Pre-stage assets 48 hours ahead of P3 (Wed) and P6 (Fri) publish days** — both the Wed IG skip and recurring LinkedIn failures suggest a same-day asset/connection bottleneck; build in a buffer day for QA.
-3. **Double down on present-tense problem-scene hooks for P1 Monday posts** — "By 11am it was gone" format is now validated twice (this week's best + prior log entry) as the single most reliable ER driver; use this exact structural pattern ("[plan/routine] + specific time + collapse") for next P1 day.
-
----
-
-**Updated baseline:**
-| Format | Posts | Avg Reach | Avg Likes | Avg Comments | Avg ER |
-|---|---|---|---|---|---|
-| Single Image Post | 7 | 24 | 0.6 | 1.0 | 7.9% |
-| Carousel | 2 | 18 | 0.0 | 1.0 | 5.6% |
-| Reel | 0 (this week) | — | — | — | — |
-
-*Note: Reel baseline unavailable this week (none published); prior data (May 20) showed Reels as the strongest reach format — flagging as a gap, not a zero.*
-
----
-
-**Audience insights this week:**
-- **P1 problem-hook copy is the strongest performer again**: Oct 12 post hit 21.74% ER — beating the entire prior week's best post (20.00% ER). The "plan died at 11am" framing is a clean persona-moment hook with zero product mention.
-- **Comments are showing up consistently** (1 per post, 4 of 4 posts) — low volume but 100% hit rate suggests the hooks are provoking a response, even at tiny reach.
-- **LinkedIn long-form founder voice continues** (Oct 14 "You are not the same decision-maker at 10am and 4pm") — on-brand, no ingredient-first language, aligns with North Star.
-- **Carousel/Eisner Stories episodic content maintained a pulse** (5.56% ER) despite being a narrative/brand-story format rather than direct problem-hook.
-
----
-
 ### LENS Update — Oct 26–Oct 30, 2026
 
 **Week-over-Week momentum:**
@@ -166,3 +124,44 @@ Publish consistency improved slightly (3/5 days live vs. 2/5), but this is a pip
 
 **Audience insights this week:**
 (see LENS report)
+
+### LENS Update — Nov 23–Nov 27, 2026
+
+**Week-over-Week momentum:**
+| Metric | Nov 23–Nov 27, 2026 | Nov 16–Nov 20, 2026 | Δ |
+|--------|-----------|-----------|---|
+| Posts with analytics | 1 | 1 | +0 |
+| Days with publish | 3/5 | 3/5 | +0 |
+| Reels published | 1 | 0 | +1 |
+| Carousels published | 0 | 1 | -1 |
+| Avg Reach | 35 | 5 | +600% |
+| Avg ER | 8.57% | 40.00% | -31.43 pp |
+| Best Reach | 35 | 5 | +30 |
+| Best ER | 8.57% | 40.00% | -31.43 pp |
+
+Reach is up sharply in raw terms, but that 40% prior-week ER was built on a single post with 5 reach and 2 engagements — a sample size too small to mean much, and this week's 8.57% is actually the more statistically honest number. The real story isn't engagement quality shifting — it's **pipeline reliability collapsing further**: 2 of 5 days (Mon, Wed) produced zero confirmed publishes anywhere, X failed on 3
+
+**Patterns confirmed this week:**
+1. **Fix the X auth token before Monday** — this is a recurring, named, diagnosable error (`NoAuthMethod`), not a transient failure. Treat it as a P0 pipeline fix, not background noise.
+2. **Add a publish_confirm fallback/alert for missing logs** — Monday and Wednesday silently failed with no trace. Build a check that flags "no confirm file found" as its own incident, separate from a logged failure.
+3. **Backfill or re-pull analytics for Nov 24 and Nov 27 Instagram posts** before next Friday's report — we're making decisions on 1 data point when 3 should exist.
+
+---
+
+**Updated baseline:**
+| Format | Posts | Avg Reach | Avg Likes | Avg Comments | Avg ER |
+|---|---|---|---|---|---|
+| Reels | 2 | 182 | ~2.5 | ~2 | ~6.3% |
+| Carousels | 1 | 5 | 2 | 0 | 40.00% |
+
+*Sample size is too thin across the Sales Motor period to draw format-level conclusions yet — only 3 total posts have analytics logged. This is itself a finding (see below).*
+
+---
+
+**Audience insights this week:**
+- **Reel format continues to outpace carousel reach** — Nov 26 Reel hit 35 reach vs. 5 reach for the last tracked carousel (Nov 16–20 week). Directionally consistent with the May 20 Ironman Reel finding already in the winning patterns log.
+- **Hook discipline is strong this week** — "Your coffee isn't the problem. What happens at 2pm is," Nov 24's "Your energy quits before you do," and Nov 27's "You know this day. Hour by hour" all lead with persona/moment, zero ingredient-first openers. North Star compliance is clean across all five days' stated hooks.
+- **LinkedIn is the most reliable platform this week** — 2/2 attempts succeeded (Tue, Fri) with zero auth failures, while X failed 3/3 attempts on the same error.
+- **Friday's hour-by-hour day structure** ("5:30 AM alarm → 12:30 lunch → 2pm slump → 6:30 home on empty") is a new narrative device — mapping the full day instead of a single moment — consistent with North Star's "day falls apart" language.
+
+---
