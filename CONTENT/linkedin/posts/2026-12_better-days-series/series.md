@@ -4,24 +4,26 @@ channel: LinkedIn, Leo's personal profile (posted by hand)
 series: Better Days, 7 posts, Dec 1–18, 2026
 goal: get Leo's ~14,000 connections to try it (100 packs by Dec 26); show the builder to investors
 rules: CONTENT_RULES_ACTIVE.md (problem first, trigger hook, website + Amazon, reason to buy now), brand.md compliance
-status: draft, not posted
+status: scheduled 2026-11-30 (posts 1, 2, 3, 4, 7) via the_operator/schedule.json; bot posts at 4am
 ---
 
 # Better Days: LinkedIn series (Dec 2026)
 
 Seven posts. Each one opens with a hook, spends most of its length on a real problem the reader has, and only near the end brings in The Power Coffee as Leo's answer. Each ends with a small, low-commitment dare, both links and a reason to buy now.
 
+**Posting:** the bot posts these automatically at about 4am on each date (publish job, LinkedIn API) with the matching image. Edit a post's text in `../../the_operator/schedule.json` (or in the day's content.md once it's generated, which happens at 5am the day before).
+
 Every post has its image in this folder (`post_01.jpg` … `post_07.jpg`, 1080×1080). Post from your **personal profile**, not the company page. Tip: reply to every comment in the first hour, because that is what LinkedIn rewards most.
 
 | # | Post on | Hook | Who it's for |
 |---|---|---|---|
-| 1 | Tue Dec 1 | How I improved my daily performance without a third coffee | everyone (series opener) |
-| 2 | Thu Dec 3 | Your worst decisions happen at 3pm | managers, leaders |
-| 3 | Mon Dec 7 | How I stopped coming home with nothing left | parents |
-| 4 | Wed Dec 9 | How I build a business after a full workday | side builders, founders (and investors) |
-| 5 | Fri Dec 11 | Your second coffee isn't helping | the skeptics |
-| 6 | Mon Dec 14 | How I train at 5am and still show up at 2pm | early risers, athletes |
-| 7 | Wed Dec 16 | How I'm giving better mornings this Christmas | gift buyers (Christmas order-by week) |
+| 1 | Tue Dec 1 ✅ scheduled | How I improved my daily performance without a third coffee | everyone (series opener) |
+| 2 | Thu Dec 3 ✅ scheduled | Your worst decisions happen at 3pm | managers, leaders |
+| 3 | Mon Dec 7 ✅ scheduled | How I stopped coming home with nothing left | parents |
+| 4 | Wed Dec 9 ✅ scheduled | How I build a business after a full workday | side builders, founders (and investors) |
+| 5 | not scheduled yet | Your second coffee isn't helping | the skeptics |
+| 6 | not scheduled yet | How I train at 5am and still show up at 2pm | early risers, athletes |
+| 7 | Fri Dec 11 ✅ scheduled | How I'm giving better mornings this Christmas | gift buyers (Christmas order-by week) |
 
 ---
 
@@ -161,7 +163,7 @@ What's the hardest part of building on the side? I read every comment.
 
 ---
 
-## Post 5 · Fri Dec 11 · `post_05.jpg`
+## Post 5 · not scheduled · `post_05.jpg`
 
 Your second coffee isn't helping.
 
@@ -194,7 +196,7 @@ How many cups is a normal day for you? Be honest.
 
 ---
 
-## Post 6 · Mon Dec 14 · `post_06.jpg`
+## Post 6 · not scheduled · `post_06.jpg`
 
 How I train at 5am and still show up at 2pm.
 
@@ -229,7 +231,7 @@ Who else is training before work? What time is your alarm?
 
 ---
 
-## Post 7 · Wed Dec 16 · `post_07.jpg`
+## Post 7 · Fri Dec 11 · `post_07.jpg`
 
 How I'm giving better mornings this Christmas.
 

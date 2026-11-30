@@ -70,23 +70,37 @@ Post 5: This December it's also a gift someone needed and won't buy for themselv
 ---
 
 ## LINKEDIN
-Last week someone sent me a message I keep rereading.
+### Post
+How I improved my daily performance without a third coffee.
 
-She said she stopped feeling the mid-morning crash after her run, for the first time in a long time.
+For years, 2pm was where my day ended.
 
-I didn't build this company to sell powder. I built it because I lived that crash for years, three coffees deep by 2pm and still foggy by 4.
+Not on the calendar. In my head.
 
-Hearing it in someone else's words hits differently than any spec sheet.
+Same email, read three times. A meeting I was in, but not really in. Then a second coffee. Then a third. The only thing that changed was my hands got shaky.
 
-Rita told us it's become part of her daily routine. Welma said the aroma pulled her in before the first sip even recharged her focus.
+I tried the usual fixes. More sleep (with two kids, good luck). A lighter lunch. A walk between meetings. They helped a little.
 
-Individual experiences, results vary. But this is why we do this.
+What changed my afternoons was what I put in the first cup.
 
-Real feedback, not projections, is still the best data a founder gets.
+I spent months studying research and testing batch after batch in my kitchen, until I had one scoop that goes into the coffee I already drink. Matcha and L-theanine, designed to give a steadier arc instead of a spike and a drop.
 
-If you're building something right now, what's the message from a customer that made it click for you?
+I've had it every morning for over two years. I still get tired. I'm human. But I reach 2pm with something left.
 
-thepowercoffee.com/pages/betterday
+That's why I started The Power Coffee: better days, with energy for what matters.
+
+Try it this way: tomorrow, one scoop in your normal coffee. See if you still reach for the second cup by 10am.
+
+🌐 thepowercoffee.com/pages/betterday
+📦 Also on Amazon: amazon.com/dp/B0DYK75WP7
+
+Best value: the 45-day pack, about $1.11 a morning.
+
+What time does your energy run out? Tell me in the comments.
+
+#performance #productivity #founderstory #smallbusiness #thepowercoffee
+
+These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
 ---
 
