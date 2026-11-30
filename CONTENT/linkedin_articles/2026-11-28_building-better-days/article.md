@@ -58,7 +58,7 @@ None of that costs as much money as it costs hours. And hours are the thing I ha
 
 I'm a husband and a father of two kids.
 
-Most mornings I'm up before the house wakes to train for Ironman. Then I show up for my job, then for this business, then for my family, and some nights the business gets me again after the kids are asleep.
+Most mornings I'm up before the house wakes to train. Then I show up for my job, then for this business, then for my family, and some nights the business gets me again after the kids are asleep.
 
 I won't pretend I balance it perfectly. There are dinners I'm half-present for because my head is still on a store I visited or a post that didn't land. There are weekends that get shorter than they should be. That's the honest cost of building something with your own hands.
 

@@ -132,7 +132,7 @@ Parents: what does your 6pm look like?
 
 How I build a business after a full workday.
 
-People ask me how I run The Power Coffee with a full-time job, two kids and Ironman training.
+People ask me how I run The Power Coffee with a full-time job, two kids and training before work.
 
 The honest answer: badly, some days.
 
@@ -198,9 +198,9 @@ How many cups is a normal day for you? Be honest.
 
 How I train at 5am and still show up at 2pm.
 
-I'm training for Ironman.
+I train before work.
 
-That means most mornings I'm up before the house wakes, swimming, biking or running before my workday starts.
+Most mornings I'm up before the house wakes, getting my session in before my workday starts.
 
 For a long time, that came with a price. I'd crush the 5am session and then lose the afternoon. Great athlete at 6am, average professional at 2pm, absent dad at 7pm.
 
@@ -223,7 +223,7 @@ If you're the one who's up at 5, this is for you:
 
 Who else is training before work? What time is your alarm?
 
-#ironman #triathlon #discipline #morningroutine #thepowercoffee
+#training #fitness #discipline #morningroutine #thepowercoffee
 
 *These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.*
 
@@ -259,7 +259,7 @@ Tag someone who deserves better mornings. 🎁
 ---
 
 ## Notes for Leo
-- **Check before posting:** Post 6 assumes you're still training for Ironman, and posts 1 and 7 say "over two years" of drinking it every morning (610 days on Jul 1, 2026, which is about 760 now). Change either line if it's not right.
+- **Check before posting:** Posts 1 and 7 say "over two years" of drinking it every morning (610 days on Jul 1, 2026, which is about 760 now). Change it if it's not right. Say "training", never "Ironman" (Leo, 2026-11-30).
 - **Post 7 says "last week to order for Christmas."** It comes from the Dec 10–16 order-by week in the December goal. Confirm your shipping cutoff before posting.
 - **The kids stay unnamed** ("my two kids"), and the origin wording isn't used in this series.
 - **Offers:** BLACKFRIDAY20 ended Nov 30, so the reason to buy now is the 45-day pack value and, in post 7, the gift deadline. If you start a December code, add one line, "Code XXXX works on the website only."
