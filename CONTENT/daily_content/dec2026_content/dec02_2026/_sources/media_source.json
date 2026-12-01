@@ -1,0 +1,11 @@
+{
+  "story.jpg": {
+    "source": "higgsfield-connector",
+    "prompt": "A man in his mid-30s standing in a home office at golden-hour late afternoon, one hand resting on his forehead, eyes closed for a brief tired moment, phone and laptop visible on the desk, warm low sun through a window behind him casting long shadows, natural unposed body language, muted cream and espresso-brown color grading, shallow depth of field, quiet negative space in the top 14 percent and bottom 25 percent of frame for UI and text overlay, raw candid photo feel, no text anywhere in image, vertical composition",
+    "overlay": "STILL CRASHING AT 2PM?",
+    "aspect": "9:16",
+    "at": "2026-12-01T06:52:10",
+    "background": "_sources/story_bg_higgsfield.png",
+    "headline": "STILL CRASHING AT 2PM?"
+  }
+}

@@ -3,26 +3,56 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
 ---
 
 ## INSTAGRAM
+_Redesigned 2026-12-01 (Leo): the Dec 1 "real mornings" carousel moved here in the navy/cream style; the Dec 1 post never went out (not approved). Story redesigned too. Images: carousel_1-7.jpg + story.jpg, rendered by _sources/render_redesign.py._
+
+### Carousel Copy (from Dec 1)
+
+**Slide 1:**
+"Still reading the same email. Third time."
+
+**Slide 2:**
+That's 2:47pm. You had a plan this morning. The plan is gone.
+
+**Slide 3:**
+Real question we got this month: "Does this actually work, or is it just another thing I buy and quit?"
+
+**Slide 4:**
+Here's what we can actually tell you, no invented reviews, no made-up ratings: Renata told us she runs in the morning and doesn't hit her usual mid-morning crash. Rita said: "More energy and disposition. It's already part of my daily routine." Individual experiences. Results vary.
+
+**Slide 5:**
+Leo (founder) still has it every morning, same scoop, same coffee he already drinks. Two years in. Not a pitch, just what he actually does.
+
+**Slide 6:**
+If you've tried it, an honest Amazon review helps a small, independent brand more than you'd think. Good, bad, or in between.
+
+**Slide 7:**
+The 45-day pack is about $1.11 a morning. One scoop in the coffee you already make. Give someone better mornings this December.
+@powercoffee.ofc · thepowercoffee.com/pages/betterday · Also on Amazon
+
 ### Story Copy
+FROM LEO, FOUNDER
 STILL CRASHING AT 2PM?
-Same spot I was in for years. Swipe for what changed.
-Sticker: Poll — "Lunch + walk" vs "Need more"
+Same spot I was in for years. The fix wasn't a second coffee.
+What gets you through? A) Lunch + a walk  B) Need something more. Reply A or B, I read every one.
+thepowercoffee.com · Also on Amazon
 
 ### Caption
-2:14pm. Email open. Read it three times. Nothing landing.
+2:47pm. Same email, third read.
 
-I lived there for years before Power Coffee existed — same slump, same second cup that didn't fix it, same feeling of handing my family whatever energy was left over.
+Everyone hits that wall. The question we hear most isn't "what's in it" — it's "will I actually stick with this."
 
-The fix wasn't another coffee. It was making the first one count.
+So instead of another feature list, here's what real people told us: Renata said she didn't feel her usual mid-morning crash after a morning run. Rita said: "More energy and disposition. It's already part of my daily routine." Individual experiences. Results vary.
 
-One scoop, one cup, designed to help carry you through the afternoon. No ingredient science today — just the part that matters: you get your day back.
+Leo still drinks it every morning, two years in, same coffee he already had. If you've tried Power Coffee, an honest Amazon review helps us more than you'd think.
+
+One scoop in the coffee you already drink. The 45-day pack runs about $1.11 a morning — the best value if you're trying this for real, and an easy gift for someone who needs better mornings this season.
 
 Not intended to diagnose, treat, cure, or prevent any disease.
 
@@ -30,7 +60,8 @@ Website: thepowercoffee.com/pages/betterday
 Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ### Hashtags
-#powercoffee #thefirstwin #afternoonslump #cleanenergy #morningroutine #founderstory #focusmode #workingparents #nocrash #betterdays
+#afternoonslump #morningroutine #cleanenergy #realfocus #functionalcoffee #workingmom #biohacking #powercoffee #thefirstwin #giftideas
+
 
 ---
 
