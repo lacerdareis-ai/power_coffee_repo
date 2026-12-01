@@ -12,58 +12,63 @@
 ## INSTAGRAM
 ### Carousel Copy
 
-**Slide 1:** "I DIDN'T FIX IT. I JUST SHOWED UP EVERY MORNING."
+**Slide 1:**
+"Still reading the same email. Third time."
 
-**Slide 2:** Leo, two years in: no breakthrough moment, no miracle week. Just one scoop, every morning, before anything else.
+**Slide 2:**
+That's 2:47pm. You had a plan this morning. The plan is gone.
 
-**Slide 3:** Renata told us: "I drank it before going for a run in the morning. I didn't feel the usual crash of energy mid-morning."
+**Slide 3:**
+Real question we got this month: "Does this actually work, or is it just another thing I buy and quit?"
 
-**Slide 4:** Rita told us: "I've been drinking it every morning and feeling great, with more energy and disposition. It's already part of my daily routine."
+**Slide 4:**
+Here's what we can actually tell you, no invented reviews, no made-up ratings: Renata told us she runs in the morning and doesn't hit her usual mid-morning crash. Rita said it's become part of her daily routine, more energy, better focus. Individual experiences. Results vary.
 
-**Slide 5:** Lucas (founder's brother): "helped me keep focused throughout the day." He was skeptical the first week. He isn't anymore.
+**Slide 5:**
+Leo (founder) still has it every morning, same scoop, same coffee he already drinks. Two years in. Not a pitch, just what he actually does.
 
-**Slide 6:** None of this is a guarantee. Individual experiences. Results vary. It's just what happens when a real routine replaces a shaky one.
+**Slide 6:**
+If you've tried it, an honest Amazon review helps a small, independent brand more than you'd think. Good, bad, or in between.
 
-**Slide 7:** Have you tried it? Send us a photo of your morning cup — we read every one. Also, the 45-day pack is the gift that gives someone better mornings this December. thepowercoffee.com/pages/betterday — Also on Amazon.
+**Slide 7:**
+The 45-day pack is about $1.11 a morning. One scoop in the coffee you already make. Give someone better mornings this December.
+@powercoffee.ofc · thepowercoffee.com/pages/betterday · Also on Amazon
 
 ### Caption
-The post-lunch slump doesn't care how disciplined you are. It shows up at 2pm whether you slept well or not, whether you had a good morning or not.
+2:47pm. Same email, third read.
 
-Here's what a few real mornings looked like this year:
+Everyone hits that wall. The question we hear most isn't "what's in it" — it's "will I actually stick with this."
 
-"I didn't feel the usual crash of energy mid-morning." — Renata
+So instead of another feature list, here's what real people told us: Renata said she didn't feel her usual mid-morning crash after a morning run. Rita said more energy and focus became part of her routine. Individual experiences. Results vary.
 
-"More energy and disposition. It's already part of my daily routine." — Rita
+Leo still drinks it every morning, two years in, same coffee he already had. If you've tried Power Coffee, an honest Amazon review helps us more than you'd think.
 
-"Helped me keep focused throughout the day." — Lucas, founder's brother
+One scoop in the coffee you already drink. The 45-day pack runs about $1.11 a morning — the best value if you're trying this for real, and an easy gift for someone who needs better mornings this season.
 
-Individual experiences. Results vary. Not intended to diagnose, treat, cure, or prevent any disease.
+Not intended to diagnose, treat, cure, or prevent any disease.
 
-This December, the 45-day pack works out to about $1.11 a morning — and makes a quiet gift for someone who needs better mornings too.
-
-Send us a photo of your own morning cup. We'd love to see it.
-
-thepowercoffee.com/pages/betterday — Also on Amazon.
+Website: thepowercoffee.com/pages/betterday
+Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ### Hashtags
-#functionalcoffee #cleanenergy #morningroutine #realreviews #afternoonslump #powercoffee #thefirstwin #giftideas #smallbusiness #honestreview
+#afternoonslump #morningroutine #cleanenergy #realfocus #functionalcoffee #workingmom #biohacking #powercoffee #thefirstwin #giftideas
 
 ---
 
 ## X.COM
 ### Post
-"I didn't feel the usual crash mid-morning." That's not us talking. That's Renata, after one scoop before her run. Real mornings, not hype. thepowercoffee.com/pages/betterday — Also on Amazon.
+2:47pm. Same email, third read. The plan you had at 7am is gone. If you've tried Power Coffee, tell us honestly how it went — good or bad helps more than you'd think. thepowercoffee.com/pages/betterday
 
 ### Thread
-Post 1: Three real people. Three mornings. No script, no actors, just what they told us.
+Post 1: 2:47pm. Third time reading the same email. You know this one.
 
-Post 2: "I drank it before going for a run in the morning. I didn't feel the usual crash of energy mid-morning." — Renata
+Post 2: We don't have hundreds of reviews yet. We have real people telling us real things, and we'd rather share those than make anything up.
 
-Post 3: "I've been drinking it every morning and feeling great, with more energy and disposition. It's already part of my daily routine." — Rita
+Post 3: Renata: no usual mid-morning crash after her morning run. Rita: more energy, part of her daily routine now. Individual experiences, results vary.
 
-Post 4: Even my own brother was skeptical. Lucas's words now: "helped me keep focused throughout the day." Individual experiences, results vary, but that's the pattern we keep hearing.
+Post 4: Leo still drinks it every morning, two years in, same coffee he already made. One scoop added, nothing replaced.
 
-Post 5: If you've tried Power Coffee, tell us honestly how your mornings changed. An honest review helps a small brand more than you'd think. thepowercoffee.com/pages/betterday — Also on Amazon.
+Post 5: If you've tried it, an honest review (good or bad) helps a small brand more than you'd think. thepowercoffee.com/pages/betterday — Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ---
 
@@ -106,7 +111,7 @@ These statements have not been evaluated by the FDA. This product is not intende
 
 ## WHATSAPP
 ### Message
-Three people told us the truth about their mornings this year, no script. Renata stopped feeling the mid-morning crash after her runs, Rita says it's just part of her routine now, and even my brother admits it keeps him focused. Got a photo of your own morning cup? Send it over, we'd love to see it. thepowercoffee.com/pages/betterday — Also on Amazon.
+Hey, quick one. You know that 2pm-3pm wall where you reread the same message three times? That's the exact moment we built this for. If you've already got a bag, we'd love an honest word on how it's going, good or bad. And if you're still deciding, the 45-day pack is about $1.11 a morning. thepowercoffee.com/pages/betterday — also on Amazon.
 
 ---
 
@@ -118,38 +123,39 @@ FLUX.2 Pro (image)
 1:1 (feed carousel)
 
 ### Prompt
-REAL PHOTO NEEDED: a woman in her late 30s at her kitchen table in early morning light, both hands wrapped around a single ceramic mug, eyes soft with a quiet half-smile, laptop bag and a kid's backpack visible in the soft-focus background, warm golden window light, cream and espresso-brown tones, candid unposed moment, negative space in the upper third for a headline, no text rendered in image
+REAL PHOTO NEEDED: a woman in her late 30s at her home office desk in the mid-afternoon, leaning back slightly in her chair, one hand rubbing her temple, laptop screen showing an email open, soft natural window light turning warm (late afternoon), a single mug resting near the keyboard as an incidental prop, cream and espresso-brown tones, candid unposed moment, shallow depth of field, negative space in the upper third for a headline. No text in image.
 
-visual_style: UGC-phone
+visual_style: lifestyle kitchen
 
 ---
 
 ## REELS — Founder Vlog Script
 **Series:** Building Power Coffee — Ep. 22
-**Beat:** Social proof week — reading real customer words out loud for the first time on camera
-**Title formula:** The first time I read our reviews out loud | Why December's goal keeps me up
-**Duration:** 30-45s · **Setting:** Leo at his kitchen counter, early morning, phone propped against a mug, natural window light
+**Beat:** Social proof without faking it — what we do instead of fake reviews
+**Title formula:** Why I won't invent a single review | training through a slow sales week
+**Duration:** 35s · **Setting:** Leo in his kitchen, morning light, holding his everyday mug, phone propped on counter
 
 **HOOK (0-3s, text on screen + spoken):**
-"I just read our reviews out loud for the first time."
+"We have five reviews. I won't invent a sixth."
 
 **BODY (speak exactly this):**
-"We don't have hundreds of them yet. We have a handful, and I know every single person who wrote one. Renata said she didn't feel her usual mid-morning crash after a run. Rita said it's part of her routine now. Even my brother Lucas admitted it keeps him focused, and he's the hardest person in my life to impress. We're trying to hit 100 packs sold by December 26th. Not because of the number. Because every pack is someone's morning getting a little more solid."
+"Some weeks I look at the dashboard and we've got five reviews on Amazon. Five. I could write fake ones tonight and nobody would know. I'm not going to do that. What I'll do instead is tell you exactly what real people told us, with their names, and let that be enough. Renata said she stopped feeling her usual crash after a morning run. Rita said it's part of her routine now. That's it, that's all I've got, and it's the truth. I trained this morning, same scoop in my coffee I've had for two years. Slow growth, honest numbers. That's the only way I know how to build this."
 
 **CTA (last 5s):**
-"If you've tried it, comment one honest word about your mornings."
+"If you've tried it, comment one honest word. Good or bad."
 
-**B-ROLL:** Leo scrolling a notes app with real customer quotes, hand holding one coffee pouch label-up at the counter, Leo walking out the door with gym bag after finishing the scoop
-**CAPTION:** Ep. 22 — the first time I read our own reviews out loud, and why 100 packs by Dec 26 matters more than it sounds. #buildinpublic #founderjourney #cleanenergy #smallbusiness #morningroutine
-**ON-SCREEN TEXT:** "0:00 — Reading our reviews" / "0:15 — Even my brother admitted it" / "0:30 — 100 packs by Dec 26"
+**B-ROLL:** Leo scooping into his everyday mug, phone screen showing Amazon reviews page, Leo lacing up running shoes by the door
+**CAPTION:** Five reviews. Zero fake ones. Here's why that's the whole point this week. Ep. 22 — Building Power Coffee
+#buildinpublic #founderstory #smallbusiness #cleanenergy #honestreview
+**ON-SCREEN TEXT:** "0:00 Five reviews" / "0:12 Real names, real words" / "0:28 Comment one honest word"
 
 ---
 
 ## SCIENCE NOTE — Founder Interview Prep (not for publishing)
-**Ingredient / mechanism:** Caffeine + L-theanine synergy (matcha-derived) on cortical arousal
-Caffeine antagonizes adenosine A1 and A2A receptors, blocking the buildup of adenosine that normally signals sleep pressure and suppresses neuronal firing — this is the mechanistic basis of the alertness effect, not an energy "injection." Separately, L-theanine (present here only as a naturally occurring compound in matcha, not dosed as an isolate) has been shown in EEG studies to increase alpha-band cortical activity, a oscillatory pattern associated with relaxed, non-drowsy attentional states. The proposed synergy is that L-theanine modulates the sympathetic activation from caffeine (attenuating the sharper rise in subjective jitteriness and blood pressure reactivity seen with caffeine alone) while caffeine's adenosine blockade preserves alertness. The two aren't working on the same receptor — one is receptor antagonism, the other is an EEG-level shift in cortical oscillation — which is why the combination is described as smoother rather than more potent.
-**Reference:** Giesbrecht T, Rycroft JA, Rowson MJ, De Bruin EA. "The combination of L-theanine and caffeine improves cognitive performance and increases subjective alertness." Nutr Neurosci. 2010;13(6):283-90. PMID: 21040626.
-**Interview angle:** The formula is designed to support alertness through a known receptor pathway while the matcha-derived compound may help take the edge off typical caffeine jitteriness — never framed as "no crash" or a guarantee, since individual response to caffeine varies widely.
+**Ingredient / mechanism:** Natural caffeine (~175mg) as an adenosine receptor antagonist
+**Interview angle fact:** Caffeine's primary mechanism is competitive antagonism at adenosine A1 and A2A receptors in the central nervous system. Adenosine accumulates across waking hours as a byproduct of cellular ATP metabolism, binding these receptors to produce the subjective sensation of sleepiness and reduced neuronal firing. By occupying the same receptor sites without activating them, caffeine blocks adenosine's inhibitory signal, which disinhibits dopaminergic and glutamatergic activity in the basal ganglia and cortex. This is why caffeine feels like "removing a brake" rather than "adding a stimulant" in the classic sense — it's not generating new arousal signal, it's preventing a fatigue signal from registering. The EFSA safety anchor of a single dose up to 200mg aligns with our per-serving dose sitting just under that threshold. Individual sensitivity varies based on adenosine receptor density, genetic metabolism rate (CYP1A2 polymorphism), and habitual intake.
+**Reference:** Fredholm BB, et al. "Actions of caffeine in the brain with special reference to factors that contribute to its widespread use." Pharmacological Reviews, 1999;51(1):83-133. PMID: 10049999
+**Interview angle:** Caffeine supports alertness by blocking a fatigue signal rather than creating one — it may help you feel the wakefulness you've earned, not manufacture energy from nothing.
 
 ---
 
@@ -175,7 +181,7 @@ const H = 1080;
 const GAP = 60;
 
 // SLIDE DATA - accent/bg/textColor must be quoted strings: "BLACK", "BROWN", "BROWN_L", "CREAM", "WHITE"
-const SLIDES = [{ id: 1, slideType: "hook", overline: "NO BREAKTHROUGH MOMENT", headline: "I DIDN'T FIX IT.\nI JUST SHOWED UP\nEVERY MORNING.", subtext: "Leo, two years in. One scoop, every morning, before anything else.", accent: "BROWN", bg: "BLACK", textColor: "CREAM" }, { id: 2, slideType: "teach", overline: "THE MORNING RUN", headline: "NO MID-MORNING\nCRASH", subtext: "\"I drank it before going for a run in the morning. I didn't feel the usual crash of energy mid-morning.\"  -  Renata", accent: "BROWN_L", bg: "BLACK", textColor: "CREAM" }, { id: 3, slideType: "teach", overline: "THE DAILY ROUTINE", headline: "MORE ENERGY,\nMORE DISPOSITION", subtext: "\"I've been drinking it every morning and feeling great. It's already part of my daily routine.\"  -  Rita", accent: "BROWN_L", bg: "BLACK", textColor: "CREAM" }, { id: 4, slideType: "teach", overline: "THE SKEPTIC", headline: "HE WASN'T SURE\nTHE FIRST WEEK", subtext: "\"Helped me keep focused throughout the day.\"  -  Lucas, founder's brother. He isn't skeptical anymore.", accent: "BROWN_L", bg: "BLACK", textColor: "CREAM", pills: ["RENATA", "RITA", "LUCAS", "45-DAY PACK"] }, { id: 5, slideType: "teach", overline: "WHAT THIS ACTUALLY IS", headline: "NOT A GUARANTEE.\nJUST A ROUTINE\nTHAT WORKS.", subtext: "Individual experiences. Results vary. It's just what happens when a real routine replaces a shaky one.", accent: "BROWN_L", bg: "BLACK", textColor: "CREAM" }, { id: 6, slideType: "cta", isCTA: true, overline: "SHOW US YOUR MORNING", headline: "THE 45-DAY PACK\nIS THE GIFT OF\nBETTER MORNINGS", subtext: "Send a photo of your morning cup  -  we read every one. @powercoffee.ofc  -  thepowercoffee.com/pages/betterday  -  Also on Amazon.", accent: "CREAM", bg: "BROWN", textColor: "WHITE" }
+const SLIDES = [{ id: 1, slideType: "hook", overline: "THE 2:47PM WALL", headline: "Still reading the\nsame email.\nThird time.", subtext: "You had a plan this morning. The plan is gone.", accent: "BROWN", bg: "BLACK", textColor: "CREAM" }, { id: 2, slideType: "teach", overline: "THE REAL QUESTION", headline: "Does this\nactually work,\nor is it\njust another thing?", subtext: "A question we got this month, word for word.", accent: "BROWN_L", bg: "BLACK", textColor: "CREAM" }, { id: 3, slideType: "teach", overline: "WHAT PEOPLE TOLD US", headline: "No invented\nreviews. No\nmade-up ratings.", subtext: "Renata runs in the morning and doesn't hit her usual mid-morning crash. Rita says it's part of her daily routine now, more energy, better focus. Individual experiences. Results vary.", pills: ["RENATA", "RITA", "RESULTS VARY"], accent: "BROWN_L", bg: "BLACK", textColor: "CREAM" }, { id: 4, slideType: "teach", overline: "TWO YEARS IN", headline: "Same scoop.\nSame coffee.\nEvery morning.", subtext: "Leo, the founder, still has it every morning. Not a pitch, just what he actually does.", accent: "BROWN_L", bg: "BLACK", textColor: "CREAM" }, { id: 5, slideType: "teach", overline: "IF YOU'VE TRIED IT", headline: "An honest review\nhelps more\nthan you'd think.", subtext: "Good, bad, or in between. We're a small, independent brand.", accent: "BROWN_L", bg: "BLACK", textColor: "CREAM" }, { id: 6, slideType: "cta", isCTA: true, overline: "BETTER MORNINGS, $1.11/DAY", headline: "Give someone\nbetter mornings\nthis December.", subtext: "One scoop in the coffee you already make. 45-day pack, about $1.11 a morning. @powercoffee.ofc · thepowercoffee.com/pages/betterday · Also on Amazon", accent: "CREAM", bg: "BROWN", textColor: "WHITE" }
 ];
 
 // ── HELPERS ──────────────────────────────────────────────────
@@ -310,5 +316,5 @@ main();
 > **Instructions:** Paste into Figma → Plugins → Scripter → Run. Export each frame at 1x as PNG → save as `carousel_1.jpg, carousel_2.jpg...` in today's folder.
 
 ```media-spec
-{"story": {"prompt": "REAL PHOTO NEEDED: a woman in her late 30s at her kitchen table in early morning light, both hands wrapped around a single ceramic mug, eyes soft with a quiet half-smile, laptop bag and a kid's backpack visible in the soft-focus background, warm golden window light, cream and espresso-brown tones, candid unposed moment, negative space in the upper third for a headline, no text rendered in image\n\nvisual_style: UGC-phone\n\n---", "text_overlay": "I DIDN'T FIX IT. I JUST SHOWED UP EVERY MORNING."}, "carousel": [{"prompt": "REAL PHOTO NEEDED: a woman in her late 30s at her kitchen table in early morning light, both hands wrapped around a single ceramic mug, eyes soft with a quiet half-smile, laptop bag and a kid's backpack visible in the soft-focus background, warm golden window light, cream and espresso-brown tones, candid unposed moment, negative space in the upper third for a headline, no text rendered in image\n\nvisual_style: UGC-phone\n\n---", "text_overlay": "I DIDN'T FIX IT. I JUST SHOWED UP EVERY MORNING."}]}
+{"story": {"prompt": "REAL PHOTO NEEDED: a woman in her late 30s at her home office desk in the mid-afternoon, leaning back slightly in her chair, one hand rubbing her temple, laptop screen showing an email open, soft natural window light turning warm (late afternoon), a single mug resting near the keyboard as an incidental prop, cream and espresso-brown tones, candid unposed moment, shallow depth of field, negative space in the upper third for a headline. No text in image.\n\nvisual_style: lifestyle kitchen\n\n---", "text_overlay": "Still reading the same email. Third time."}, "carousel": [{"prompt": "REAL PHOTO NEEDED: a woman in her late 30s at her home office desk in the mid-afternoon, leaning back slightly in her chair, one hand rubbing her temple, laptop screen showing an email open, soft natural window light turning warm (late afternoon), a single mug resting near the keyboard as an incidental prop, cream and espresso-brown tones, candid unposed moment, shallow depth of field, negative space in the upper third for a headline. No text in image.\n\nvisual_style: lifestyle kitchen\n\n---", "text_overlay": "Still reading the same email. Third time."}]}
 ```
