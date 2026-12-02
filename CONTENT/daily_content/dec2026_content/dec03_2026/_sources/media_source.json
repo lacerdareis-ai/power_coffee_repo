@@ -1,0 +1,11 @@
+{
+  "story.jpg": {
+    "source": "higgsfield-connector",
+    "prompt": "A woman in her late 30s at a home office desk, mid-afternoon warm side light through a window, one hand on her forehead in a brief moment of mental fatigue, laptop screen glowing softly in front of her, a single mug near her other hand. Natural lived-in desk clutter: notebook, pen, phone face-down. Warm cream and espresso-brown tones, soft golden-hour quality light. Negative space in top 14% and bottom 25% of frame kept clean and uncluttered for UI and text overlay. No text in image. Documentary, unstaged feel, shallow depth of field. --ar 9:16\n\nvisual_style: lifestyle kitchen\n\n---",
+    "overlay": "STILL READING THAT EMAIL?",
+    "aspect": "9:16",
+    "at": "2026-12-02T06:51:47",
+    "background": "_sources/story_bg_higgsfield.png",
+    "headline": "STILL READING THAT EMAIL?"
+  }
+}
