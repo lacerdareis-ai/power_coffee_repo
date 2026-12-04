@@ -1,0 +1,241 @@
+{
+  "week": "2026-W50",
+  "status": "pending",
+  "approved": false,
+  "vlog_arc": {
+    "theme": "Building in public: the week between mistakes and mornings that hold",
+    "beats": {
+      "mon": "Leo opens with a quiet 5am shot, no script, just coffee and the question of what actually makes a day hold together.",
+      "tue": "He walks through a real fulfillment mistake from last week and what changed in the process since, unpolished and specific.",
+      "wed": "A mid-week beat on the 2pm crash he used to fight with willpower alone, until he realized it was never about trying harder.",
+      "thu": "Leo shares the 430-day number on camera, not as a stat but as a quiet personal milestone he almost didn't mention.",
+      "fri": "He previews Saturday's Power Morning meetup, inviting people by name to come say hi over a real cup.",
+      "sat": "Real, mostly unedited footage from the Power Morning event: faces, the partner café, someone's first scoop stirred in.",
+      "sun": "A calm Sunday reflection tying faith, family, and discipline together as the quiet thread behind the whole week."
+    }
+  },
+  "channels": {
+    "ig": [
+      {
+        "pillar": "pessoal",
+        "title": "Real moment: a 5am Cape Cod morning",
+        "angle": "Unscripted phone-shot clip of Leo's actual routine before kids wake up, no script, just the ritual that holds the day together.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "430 mornings, same formula, no hype",
+        "angle": "Leo drinks his own product on camera and shows the streak count as proof it's not a content stunt.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "Quit coffee vs. upgrade coffee",
+        "angle": "Side-by-side framing shows why swapping rituals creates friction while boosting your existing cup doesn't.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "The 2pm crash isn't a caffeine problem",
+        "angle": "Breaks down why willpower fails in the afternoon and reframes it as a foundation problem, not a discipline problem.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "Behind the curtain: a packing-day mistake",
+        "angle": "Shows a real fulfillment slip-up and what changed after, because honest and unpolished builds more trust than perfect.",
+        "selected": false,
+        "is_theme": false
+      }
+    ],
+    "x": [
+      {
+        "pillar": "autoridade",
+        "title": "Willpower problem vs foundation problem",
+        "angle": "A short thread distinguishing why trying harder at 2pm fails when the real issue is blood sugar and sleep debt.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "I tracked 430 days of my own mornings",
+        "angle": "Specific number, anti-marketing framing: this is daily use, not a campaign.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "Energy drinks vs functional coffee, explained",
+        "angle": "One-sentence reframe on why stacking onto an existing ritual beats replacing it with another stimulant.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "Unscripted: what today actually looked like",
+        "angle": "A raw, specific beat from Leo's day (kids, training, faith) that grounds the brand in a real life, not a persona.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "Why 'upgrade don't quit' wins adoption",
+        "angle": "Short take on why friction, not efficacy, is the real battle competitors lose in the functional coffee category.",
+        "selected": false,
+        "is_theme": false
+      }
+    ],
+    "li": [
+      {
+        "pillar": "prova",
+        "title": "A review stopped me mid-scroll this week",
+        "angle": "Story-framed open (not a headline) leading into a specific customer result and what it confirmed about the formula.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "The mechanism behind the crash, explained",
+        "angle": "Plain-language breakdown of caffeine vs L-theanine timing that teaches without selling, in persona terms.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "I spent two years solving my own problem",
+        "angle": "Founder-narrated origin beat: the real stakes that led to formulating Power Coffee, mechanism plus personal cost.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "Oversaturated claims are the real risk",
+        "angle": "Industry POV on why ingredient transparency, not louder claims, is what will separate winners in functional coffee.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "What 'not for content' daily use looks like",
+        "angle": "A specific, numbers-based account of consistent personal use as credibility, not a campaign stat.",
+        "selected": false,
+        "is_theme": false
+      }
+    ],
+    "tg": [
+      {
+        "pillar": "pessoal",
+        "title": "Good morning — what's your 2pm today?",
+        "angle": "Direct question to the community inviting replies about their actual afternoon slump, building real dialogue.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "Quick number: 430 mornings and counting",
+        "angle": "Short, personal share of Leo's own streak as informal proof, dropped like a text to a friend.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "You don't have to quit your coffee",
+        "angle": "Short reframe message reminding the group that boosting beats replacing, with zero sales pressure.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "Why discipline alone doesn't fix the crash",
+        "angle": "A short teaching moment on the foundation-vs-willpower framing, written like advice from a friend.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "Come say hi Saturday at Power Morning",
+        "angle": "Casual invite to the monthly Cape Cod meetup with the MORNING15 code mentioned in passing.",
+        "selected": false,
+        "is_theme": false
+      }
+    ],
+    "blog": [
+      {
+        "pillar": "autoridade",
+        "title": "Why the 2pm crash isn't about caffeine",
+        "angle": "Deep-dive article teaching the blood-sugar/cortisol mechanism behind the afternoon slump and how to address the foundation.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "Upgrade your coffee, don't replace it",
+        "angle": "Full comparison piece positioning Power Coffee against 'quit coffee' adaptogen brands on friction and adoption.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "430 days of data: one founder's log",
+        "angle": "Long-form founder journal of daily use, numbers, and what changed physically and mentally over time.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "A framework for building real morning rituals",
+        "angle": "Teaches a simple 3-step framework for stacking habits onto an existing coffee routine instead of overhauling it.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "What faith and discipline have to do with focus",
+        "angle": "A reflective piece connecting purpose-driven routine to sustained energy, subtle not preachy.",
+        "selected": false,
+        "is_theme": false
+      }
+    ],
+    "em": [
+      {
+        "pillar": "pessoal",
+        "title": "A mistake I made this week, and the fix",
+        "angle": "Transparent email from Leo about a packing/batch slip-up and the concrete change made, building trust through honesty.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "The review that stopped me mid-scroll",
+        "angle": "Opens with a specific customer story before connecting it to the broader proof points of the formula.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "You're not failing at willpower",
+        "angle": "Reframes the reader's self-blame about afternoon crashes into a foundation problem with a clear next step.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "The simple framework behind our formula",
+        "angle": "Teaches the caffeine + L-theanine + nootropic stack logic in persona terms, receipts not headline.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "Come say hi this Saturday, Cape Cod",
+        "angle": "Personal invite to the Power Morning event with the MORNING15 code and a real ask to meet in person.",
+        "selected": false,
+        "is_theme": false
+      }
+    ]
+  }
+}
