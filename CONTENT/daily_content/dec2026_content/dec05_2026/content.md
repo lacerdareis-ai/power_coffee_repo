@@ -11,69 +11,61 @@
 
 ## INSTAGRAM
 ### Caption
-A quiet Saturday kitchen, slow light, one scoop stirred into the cup she already makes. No rush today, just the one thing that stays the same.
+Visual: a woman in her 40s at a kitchen counter, golden early light, one hand holding a travel mug, the other reaching for her bag by the door. Kids' cereal bowl in soft focus behind her. She looks ready, not rushed. Navy-blue-paneled white pouch visible on the counter, not centered.
 
 ### Caption
-6:40am. Kids still asleep. This is the only ten minutes that's hers.
+7:10am. Kids fed, bag packed, out the door in nine minutes.
 
-One scoop into the coffee she was already making. Same mug, same window light, one small thing added to the ritual.
+Mornings like this don't happen by accident. They happen because the first thing you do sets the tone for everything after.
 
-Weekdays don't give her this kind of quiet. Weekends barely do either. But the morning still starts the same way: coffee first, everything else after.
+One scoop in the coffee you already make. That's the whole ritual. No extra steps, no new habit to build around your life.
 
-This isn't about adding another step. It's about making the one you already do count for more of the day.
-
-The Power Coffee supports steady energy and focus through the hours that matter, so the afternoon doesn't take back what the morning gave her.
+Designed to help carry your energy and focus through the morning rush, so you walk out the door instead of dragging yourself out.
 
 Not intended to diagnose, treat, cure, or prevent any disease.
 
-This December: give someone better mornings. The 45-day pack is $1.11/morning.
+Give someone better mornings this year, or start your own. 45-day pack: $1.11/morning.
 
-Website: thepowercoffee.com/pages/betterday
+thepowercoffee.com/pages/betterday
 Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ### Hashtags
-#morningroutine #cleanenergy #realfocus #slowmornings #functionalcoffee #workingmom #betterdays #thepowercoffee
+#morningroutine #cleanenergy #functionalcoffee #realfocus #busyparents #morningritual #thefirstwin #energywithoutthecrash #workingmom #giftideas
 
 ---
 
 ## X.COM
 ### Post
-6:40am. Kids asleep. Coffee already made. One scoop added before the day gets loud. Same ritual, more of the day left standing by 3pm.
-
-Website: thepowercoffee.com/pages/betterday
-Also on Amazon: amazon.com/dp/B0DYK75WP7
+7:10am. Kids fed, bag packed, out the door before the house wakes up all the way. The ritual isn't complicated. One scoop in the coffee you're already making. thepowercoffee.com/pages/betterday Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ### Thread
-Post 1: 6:40am. The only quiet ten minutes she gets all day. Coffee's already in the cup.
-Post 2: Nobody adds a tenth habit at 6:40am. She's not starting a routine, she's finishing the one she has.
-Post 3: One scoop into the coffee she already drinks. Same cup, same window, same ten minutes.
-Post 4: The point isn't the extra step. It's whether 3pm still feels like 6:40am did.
-Post 5: Give someone better mornings this December. 45-day pack, $1.11/morning. thepowercoffee.com/pages/betterday — also on Amazon: amazon.com/dp/B0DYK75WP7
+Post 1: 7:10am. Kids fed, bag packed, out the door in under ten minutes. Nobody tells you the hardest part of the day is the first hour.
+Post 2: You don't need a longer routine. You need the one you already have to actually hold up past 9am.
+Post 3: That's the whole idea behind the ritual: one scoop in your regular morning coffee, nothing added to your schedule.
+Post 4: Designed to support steady energy and focus through the morning, not a jolt that fades by the first meeting.
+Post 5: 45-day pack, $1.11/morning. Good one to give, good one to keep. thepowercoffee.com/pages/betterday Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ---
 
 ## LINKEDIN
 ### Post
-6:40am. Kids still asleep. Coffee already made.
+7:10am. Kids fed, bag packed, out the door before the house is fully awake.
 
-That's the only quiet stretch some mornings give a working parent. Not a routine. Not a ritual with five steps. Just the ten minutes before the house wakes up.
+I used to think a good morning meant waking up earlier. It doesn't. It means the first thing you do actually works, so you're not rebuilding your energy by 9am.
 
-I built Power Coffee for that moment, not to replace it. One scoop into the coffee she's already making. Nothing new to learn, nothing new to remember.
+That's the whole reason the ritual is one scoop in the coffee you're already making. Nothing new to learn, nothing extra to carry.
 
-What changes is whether 3pm still feels like 6:40am did, or whether the afternoon already took it back.
+For the busy parents reading this on their own tight morning: the 45-day pack works out to about $1.11 a morning, less than a coffee shop tip.
 
-It's about $1.11 a morning with the 45-day pack, less than half a latte, for the one cup she was going to drink anyway.
+What does your first hour look like before everyone else's day starts?
 
-What does your quietest ten minutes of the day look like, and what's protecting it?
-
-Website: thepowercoffee.com/pages/betterday
-Also on Amazon: amazon.com/dp/B0DYK75WP7
+thepowercoffee.com/pages/betterday
 
 ---
 
 ## WHATSAPP
 ### Message
-Saturday morning check-in: if your only quiet ten minutes is the coffee before everyone wakes up, that's the moment we built this for. One scoop in, nothing else to change. Also a solid gift idea this month if someone in your life never gets that quiet morning either. thepowercoffee.com/pages/betterday — also on Amazon: amazon.com/dp/B0DYK75WP7
+Quick one for your morning crew: the ritual that's working for people right now is just one scoop in the coffee they already make. No new routine, no extra ten minutes you don't have. 45-day pack is $1.11 a morning, and it makes a solid gift this month too. thepowercoffee.com/pages/betterday — also on Amazon.
 
 ---
 
@@ -85,38 +77,39 @@ FLUX.2 Pro (image)
 1:1 (feed post)
 
 ### Prompt
-A woman in her late 30s, casual weekend clothes, standing alone at a kitchen counter in soft early morning window light, both hands wrapped around a single ceramic mug, eyes closed in a brief moment of calm. Kitchen is warm and lived-in: a dish towel, a child's small shoe near the doorway, a calendar on the fridge. No other mugs or cups in frame. Warm cream, espresso brown, and soft gold tones. Shallow depth of field, negative space in the upper third of the frame for text overlay. Documentary, unposed feel, natural light only, no studio flash. No text in image.
+A woman in her late 30s standing at a kitchen island at dawn, warm golden window light, one hand wrapped around a travel mug, the other reaching for a tote bag on the counter. A child's cereal bowl and small backpack blurred in the background. She looks calm and ready, mid-motion toward the day, not posed. White stand-up pouch with a navy-blue left panel sits closed on the counter edge, incidental, not centered. Muted cream, espresso brown, and gold tones. Natural light only, no studio flash. Negative space in the upper third of frame for text overlay. No text rendered in image. Shallow depth of field, documentary feel, realistic skin texture, lived-in kitchen.
+
 visual_style: lifestyle kitchen
 
 ---
 
 ## REELS — Founder Vlog Script
 **Series:** Building Power Coffee — Ep. 22
-**Beat:** Weekend ritual / what December actually looks like running this alone
-**Title formula:** The real December numbers | 5:30am before anyone's awake
-**Duration:** 35s · **Setting:** Leo's kitchen, handheld, early morning light, no production gloss
+**Beat:** The ritual that actually survives a real morning (gift-season framing)
+**Title formula:** Why I stopped chasing a "perfect" routine | what 4:50am with three kids taught me
+**Duration:** 35s · **Setting:** Leo's kitchen, handheld, early light, no production polish
 
 **HOOK (0-3s, text on screen + spoken):**
-"We're at 41 bags sold this week. Not 100."
+"My morning routine has one step left."
 
 **BODY (speak exactly this):**
-"Goal was 20 bags this week, Dec 3 to 9. We're past that, but I'm watching the gift orders closer than anything else right now, because that's the number that tells me if December actually works. Yesterday I packed eleven orders myself at this counter before my run. That's still the job some weeks. Same scoop I've had every morning for two years is sitting right here while I do the math. Nothing about this week has been glamorous. It's been a spreadsheet, a packing tape dispenser, and a 5:30am alarm that doesn't care what the numbers say."
+"I used to have a whole stack: supplements, a journal, a cold shower, all before coffee. It fell apart the first week my youngest stopped sleeping through the night. So I cut it down to one thing I actually do every single day, no matter what: one scoop in the coffee I'm already making. That's it. Not because less is trendy. Because the routine that works is the one you can still do on your worst morning. This bag on the counter is the only part of the old stack that survived."
 
 **CTA (last 5s):**
-"Follow along, I'll tell you next week if we hit 65."
+"Follow the build. What's the one habit you kept when everything else fell apart?"
 
-**B-ROLL:** hands taping a shipping box closed, spreadsheet open on a laptop screen with a running total, Leo scooping into his own mug mid-morning light
-**CAPTION:** 41 bags in, goal was 20. Packing orders before the run most mornings this week. Ep. 22 — Building Power Coffee
-#buildinpublic #founderstory #smallbusiness #morningroutine #cleanenergy
-**ON-SCREEN TEXT:** "0:00 — 41 bags, not 100 yet" / "0:15 — packed 11 orders yesterday" / "0:28 — same scoop, every morning"
+**B-ROLL:** hand scooping into mug on counter, Leo walking past kid's backpack by the door, close-up of the white navy-panel pouch next to car keys
+**CAPTION:** I cut my morning routine from six steps to one. Here's what survived and why. Ep. 22 — Building Power Coffee
+#buildinginpublic #founderlife #morningroutine #cleanenergy #smallbusiness
+**ON-SCREEN TEXT:** 0s "One step left" / 15s "Not trendy. Just survivable." / 30s "What's yours?"
 
 ---
 
 ## SCIENCE NOTE — Founder Interview Prep (not for publishing)
-**Ingredient / mechanism:** Ginkgo biloba extract (207mg) — microvascular flow
-Ginkgo biloba extract contains two active compound classes: flavonoid glycosides (quercetin, kaempferol derivatives) and terpene lactones (ginkgolides A, B, C and bilobalide). The terpene lactones are of particular interest because ginkgolide B is a documented platelet-activating factor (PAF) antagonist, which in vitro and in some human trials is associated with modest improvements in peripheral and cerebral microcirculatory flow. The flavonoid fraction contributes antioxidant scavenging of reactive oxygen species in endothelial tissue, which is proposed as a secondary mechanism supporting vascular tone. Human trials on standardized extracts (commonly EGb 761) report modest, variable effects on measures of cognitive processing speed, with substantial between-study heterogeneity and small effect sizes. At 207mg per serving, dosing sits within ranges studied in several published trials, though isolated from a multi-ingredient matrix the standalone contribution is difficult to parse.
-**Reference:** Tian J, et al. "Ginkgo biloba extract in the treatment of cerebrovascular disease: a systematic review." [VERIFY CITATION]
-**Interview angle:** Ginkgo is included as a modulator of circulatory support, not a cognitive cure — language stays at "may support" given the heterogeneity in the human trial literature.
+**Ingredient / mechanism:** Taurine as an osmolyte and cytoprotective modulator
+Taurine is one of the most abundant free amino acids in excitable tissue (skeletal muscle, brain, heart), where it functions primarily as an organic osmolyte, regulating cell volume and protecting against osmotic stress during exertion or metabolic strain. It also acts as a membrane stabilizer and modulates intracellular calcium handling in cardiac and skeletal muscle, which has been studied in the context of exercise performance and delayed fatigue onset. Separately, taurine has documented interaction with GABA-A receptors at high concentrations, producing a mild inhibitory tone that some researchers propose offsets stimulant-driven overexcitation, though this mechanism is better established in animal models than in humans. At 2.1g per serving, Power Coffee's taurine dose sits within the range studied in sports-nutrition literature, though we make no performance claim beyond supporting the felt experience of steady energy.
+**Reference:** Ripps & Shen, "Review: Taurine: A "very essential" amino acid," Mol Vis, 2012, PMID 22808292
+**Interview angle:** Taurine is studied as a cell-protective and volume-regulating amino acid during exertion — it may support steady energy, never a guarantee of performance.
 
 ---
 
@@ -142,7 +135,7 @@ const H = 1080;
 const GAP = 60;
 
 // SLIDE DATA - accent/bg/textColor must be quoted strings: "BLACK", "BROWN", "BROWN_L", "CREAM", "WHITE"
-const SLIDES = [{ id: 1, slideType: "hook", overline: "HER ONLY TEN MINUTES", headline: "One Scoop,\nSame Mug,\nQuiet Morning", subtext: "6:40am. Kids still asleep. Coffee first, everything else after.", accent: "BROWN", bg: "BLACK", textColor: "CREAM" }
+const SLIDES = [{ id: 1, slideType: "hook", overline: "7:10 AM", headline: "Out The Door\nIn Nine Minutes", subtext: "Kids fed, bag packed, one scoop in the coffee you already make.", accent: "BROWN", bg: "BLACK", textColor: "CREAM" }
 ];
 
 // ── HELPERS ──────────────────────────────────────────────────
@@ -277,5 +270,5 @@ main();
 > **Instructions:** Paste into Figma → Plugins → Scripter → Run. Export each frame at 1x as PNG → save as `instagram.jpg` in today's folder.
 
 ```media-spec
-{"story": {"prompt": "A woman in her late 30s, casual weekend clothes, standing alone at a kitchen counter in soft early morning window light, both hands wrapped around a single ceramic mug, eyes closed in a brief moment of calm. Kitchen is warm and lived-in: a dish towel, a child's small shoe near the doorway, a calendar on the fridge. No other mugs or cups in frame. Warm cream, espresso brown, and soft gold tones. Shallow depth of field, negative space in the upper third of the frame for text overlay. Documentary, unposed feel, natural light only, no studio flash. No text in image.\nvisual_style: lifestyle kitchen\n\n---", "text_overlay": "We're at 41 bags sold this week. Not 100."}, "carousel": [{"prompt": "A woman in her late 30s, casual weekend clothes, standing alone at a kitchen counter in soft early morning window light, both hands wrapped around a single ceramic mug, eyes closed in a brief moment of calm. Kitchen is warm and lived-in: a dish towel, a child's small shoe near the doorway, a calendar on the fridge. No other mugs or cups in frame. Warm cream, espresso brown, and soft gold tones. Shallow depth of field, negative space in the upper third of the frame for text overlay. Documentary, unposed feel, natural light only, no studio flash. No text in image.\nvisual_style: lifestyle kitchen\n\n---", "text_overlay": "We're at 41 bags sold this week. Not 100."}]}
+{"story": {"prompt": "A woman in her late 30s standing at a kitchen island at dawn, warm golden window light, one hand wrapped around a travel mug, the other reaching for a tote bag on the counter. A child's cereal bowl and small backpack blurred in the background. She looks calm and ready, mid-motion toward the day, not posed. White stand-up pouch with a navy-blue left panel sits closed on the counter edge, incidental, not centered. Muted cream, espresso brown, and gold tones. Natural light only, no studio flash. Negative space in the upper third of frame for text overlay. No text rendered in image. Shallow depth of field, documentary feel, realistic skin texture, lived-in kitchen.\n\nvisual_style: lifestyle kitchen\n\n---", "text_overlay": "My morning routine has one step left."}, "carousel": [{"prompt": "A woman in her late 30s standing at a kitchen island at dawn, warm golden window light, one hand wrapped around a travel mug, the other reaching for a tote bag on the counter. A child's cereal bowl and small backpack blurred in the background. She looks calm and ready, mid-motion toward the day, not posed. White stand-up pouch with a navy-blue left panel sits closed on the counter edge, incidental, not centered. Muted cream, espresso brown, and gold tones. Natural light only, no studio flash. Negative space in the upper third of frame for text overlay. No text rendered in image. Shallow depth of field, documentary feel, realistic skin texture, lived-in kitchen.\n\nvisual_style: lifestyle kitchen\n\n---", "text_overlay": "My morning routine has one step left."}]}
 ```
