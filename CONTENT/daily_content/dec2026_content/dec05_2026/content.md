@@ -11,64 +11,69 @@
 
 ## INSTAGRAM
 ### Caption
-Visual concept: A4 style — early Saturday morning, a woman in her late 30s at her kitchen table, still in weekend clothes, hands wrapped around a mug, looking out the window with a calm, unhurried expression. Open planner or phone nearby but untouched for a moment. Warm golden light. The white/navy Power Coffee pouch sits quietly on the counter in the background, out of focus, not the subject. On-screen text overlay (top third): "THE MORNING YOU DON'T RUSH"
+A quiet Saturday kitchen, slow light, one scoop stirred into the cup she already makes. No rush today, just the one thing that stays the same.
 
 ### Caption
-The morning you don't rush is still a morning you show up for.
+6:40am. Kids still asleep. This is the only ten minutes that's hers.
 
-Weekdays, the first win is getting out the door with something left in the tank by 3pm. Weekends, it's just you, five quiet minutes, and the version of the day you actually chose.
+One scoop into the coffee she was already making. Same mug, same window light, one small thing added to the ritual.
 
-Same ritual either way: one scoop in the coffee you already make, so the focus holds past lunch instead of fading by early afternoon.
+Weekdays don't give her this kind of quiet. Weekends barely do either. But the morning still starts the same way: coffee first, everything else after.
 
-Ingredients: matcha (a natural source of L-theanine), taurine, ginkgo, 175mg natural caffeine per scoop. One scoop, designed to support steady focus through the day. Sensitive to caffeine? Start with half a scoop.
+This isn't about adding another step. It's about making the one you already do count for more of the day.
 
-The 45-day pack works out to about $1.11 a morning, the best value if mornings like this matter to you. Giving someone better mornings this December is as simple as this bag.
+The Power Coffee supports steady energy and focus through the hours that matter, so the afternoon doesn't take back what the morning gave her.
 
-This is not intended to diagnose, treat, cure, or prevent any disease.
+Not intended to diagnose, treat, cure, or prevent any disease.
 
-thepowercoffee.com/pages/betterday — also on Amazon: amazon.com/dp/B0DYK75WP7
+This December: give someone better mornings. The 45-day pack is $1.11/morning.
+
+Website: thepowercoffee.com/pages/betterday
+Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ### Hashtags
-#morningroutine #cleanenergy #functionalcoffee #slowmornings #thefirstwin #biohacking #focusfuel #powercoffee #weekendritual #giveagift
+#morningroutine #cleanenergy #realfocus #slowmornings #functionalcoffee #workingmom #betterdays #thepowercoffee
 
 ---
 
 ## X.COM
 ### Post
-Saturday morning, no alarm, same scoop anyway. The ritual isn't about rushing. It's about the day holding together whether it's a Tuesday 7am or a slow Saturday. thepowercoffee.com/pages/betterday — also on amazon.com/dp/B0DYK75WP7
+6:40am. Kids asleep. Coffee already made. One scoop added before the day gets loud. Same ritual, more of the day left standing by 3pm.
+
+Website: thepowercoffee.com/pages/betterday
+Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ### Thread
-Post 1: Weekdays you need the first win by 7am. Weekends you still want one. Same scoop, different pace.
-Post 2: Most people treat weekday energy and weekend energy like two different problems. They're the same problem: a focus that fades by afternoon.
-Post 3: The ritual that holds up is the one that doesn't depend on willpower at 2pm. One scoop in the coffee you already make, same every day.
-Post 4: We built Power Coffee around that one habit, not a whole new routine. Matcha, taurine, ginkgo, in the cup you're already holding.
-Post 5: 45-day pack, about $1.11 a morning. Try it on a slow Saturday first. thepowercoffee.com/pages/betterday — also on amazon.com/dp/B0DYK75WP7
+Post 1: 6:40am. The only quiet ten minutes she gets all day. Coffee's already in the cup.
+Post 2: Nobody adds a tenth habit at 6:40am. She's not starting a routine, she's finishing the one she has.
+Post 3: One scoop into the coffee she already drinks. Same cup, same window, same ten minutes.
+Post 4: The point isn't the extra step. It's whether 3pm still feels like 6:40am did.
+Post 5: Give someone better mornings this December. 45-day pack, $1.11/morning. thepowercoffee.com/pages/betterday — also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ---
 
 ## LINKEDIN
 ### Post
-Saturday, 8:40am. No meetings. No alarm. And I still made the same cup I make every weekday.
+6:40am. Kids still asleep. Coffee already made.
 
-Not out of discipline theater. Because the version of me that trains at 5am during the week is the same version of me on a Saturday who still wants a clear head for the people in my house.
+That's the only quiet stretch some mornings give a working parent. Not a routine. Not a ritual with five steps. Just the ten minutes before the house wakes up.
 
-Busy parents know this split best. Weekday mornings are triage. Weekend mornings are the only time you get to just sit with your coffee and actually be present before the day starts moving.
+I built Power Coffee for that moment, not to replace it. One scoop into the coffee she's already making. Nothing new to learn, nothing new to remember.
 
-The habit that works is the one simple enough to survive both versions of your morning. One scoop, same coffee you already make.
+What changes is whether 3pm still feels like 6:40am did, or whether the afternoon already took it back.
 
-We get the price question a lot, so here it is straight: the 45-day pack runs about $1.11 a morning. Less than half a latte, for the cup that's already in your hand.
+It's about $1.11 a morning with the 45-day pack, less than half a latte, for the one cup she was going to drink anyway.
 
-If you've tried it, I'd genuinely like to hear how it's worked for your mornings, good or bad. Honest feedback from real people is worth more to a small brand like ours than almost anything else.
+What does your quietest ten minutes of the day look like, and what's protecting it?
 
-What does your weekend morning actually look like compared to your weekday one?
-
-thepowercoffee.com/pages/betterday
+Website: thepowercoffee.com/pages/betterday
+Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ---
 
 ## WHATSAPP
 ### Message
-Happy Saturday. No rush today, just wanted to say: the same scoop that gets you through a Tuesday works just as well on a slow morning like this one. If you're looking for a gift that's actually useful this December, the 45-day pack is about $1.11 a morning and it's live on the website right now. thepowercoffee.com/pages/betterday — also on Amazon.
+Saturday morning check-in: if your only quiet ten minutes is the coffee before everyone wakes up, that's the moment we built this for. One scoop in, nothing else to change. Also a solid gift idea this month if someone in your life never gets that quiet morning either. thepowercoffee.com/pages/betterday — also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ---
 
@@ -79,42 +84,39 @@ FLUX.2 Pro (image)
 ### Aspect Ratio
 1:1 (feed post)
 
-visual_style: lifestyle kitchen
-
 ### Prompt
-A woman in her late 30s sitting at a wooden kitchen table on a quiet Saturday morning, wearing a soft oversized sweater, both hands wrapped around a warm ceramic mug, gazing out a nearby window with a relaxed, unhurried expression. Golden early morning light streaming in low and warm, catching dust motes in the air. A closed planner and phone rest untouched on the table beside her. In the soft-focus background, a white stand-up coffee pouch with a navy-blue side panel sits on the counter, not the focal point. Warm cream, espresso brown, and gold tones throughout. Natural, candid framing, shallow depth of field, negative space in the upper third of the frame for text overlay. No text rendered in the image. Documentary lifestyle photography style, warm-graded, authentic, not staged.
+A woman in her late 30s, casual weekend clothes, standing alone at a kitchen counter in soft early morning window light, both hands wrapped around a single ceramic mug, eyes closed in a brief moment of calm. Kitchen is warm and lived-in: a dish towel, a child's small shoe near the doorway, a calendar on the fridge. No other mugs or cups in frame. Warm cream, espresso brown, and soft gold tones. Shallow depth of field, negative space in the upper third of the frame for text overlay. Documentary, unposed feel, natural light only, no studio flash. No text in image.
+visual_style: lifestyle kitchen
 
 ---
 
 ## REELS — Founder Vlog Script
 **Series:** Building Power Coffee — Ep. 22
-**Beat:** Weekend ritual / the gap between weekday hustle and Saturday stillness
-**Title formula:** The week we shipped our first wholesale boxes | 5am runs before the kids wake up
-**Duration:** 30-45s · **Setting:** Leo's kitchen, Saturday morning, natural light, handheld phone feel
+**Beat:** Weekend ritual / what December actually looks like running this alone
+**Title formula:** The real December numbers | 5:30am before anyone's awake
+**Duration:** 35s · **Setting:** Leo's kitchen, handheld, early morning light, no production gloss
 
 **HOOK (0-3s, text on screen + spoken):**
-"We packed 40 wholesale boxes this week."
+"We're at 41 bags sold this week. Not 100."
 
 **BODY (speak exactly this):**
-"Forty boxes, by hand, in my garage, because we don't have a warehouse yet. Took three nights after the kids went to bed. I almost outsourced it to save time, then did the math and realized I'd rather know exactly what's in every box right now, while we're small enough that it matters. Same week, I still got up at 5am four times to run. Not because I had extra time. Because the morning is the one thing nobody can take from me. This cup is part of both — the late nights and the early mornings. It's the same scoop either way."
+"Goal was 20 bags this week, Dec 3 to 9. We're past that, but I'm watching the gift orders closer than anything else right now, because that's the number that tells me if December actually works. Yesterday I packed eleven orders myself at this counter before my run. That's still the job some weeks. Same scoop I've had every morning for two years is sitting right here while I do the math. Nothing about this week has been glamorous. It's been a spreadsheet, a packing tape dispenser, and a 5:30am alarm that doesn't care what the numbers say."
 
 **CTA (last 5s):**
-"Follow the build. What's the one thing you protect no matter how busy the week gets?"
+"Follow along, I'll tell you next week if we hit 65."
 
-**B-ROLL:** hands taping a wholesale shipping box closed, Leo lacing up running shoes in dark kitchen, steam rising from mug on counter at dawn
-
-**CAPTION:** 40 boxes by hand this week, 4 runs before sunrise. Same cup carried both. Ep. 22 — Building Power Coffee
-#buildingpowercoffee #founderjourney #smallbusiness #morningroutine #cleanenergy
-
-**ON-SCREEN TEXT:** 0:00 "40 boxes. By hand." / 0:15 "5am, four times this week." / 0:35 "Follow the build"
+**B-ROLL:** hands taping a shipping box closed, spreadsheet open on a laptop screen with a running total, Leo scooping into his own mug mid-morning light
+**CAPTION:** 41 bags in, goal was 20. Packing orders before the run most mornings this week. Ep. 22 — Building Power Coffee
+#buildinpublic #founderstory #smallbusiness #morningroutine #cleanenergy
+**ON-SCREEN TEXT:** "0:00 — 41 bags, not 100 yet" / "0:15 — packed 11 orders yesterday" / "0:28 — same scoop, every morning"
 
 ---
 
 ## SCIENCE NOTE — Founder Interview Prep (not for publishing)
-**Ingredient / mechanism:** Ginkgo biloba extract — flavonoid glycosides and terpene lactones on microvascular flow
-**Ginkgo biloba extract**, standardized typically to 24% flavonoid glycosides and 6% terpene lactones (ginkgolides A, B, C and bilobalide), is studied for effects on peripheral and cerebral microcirculation. The terpene lactones, particularly ginkgolide B, act as platelet-activating factor (PAF) antagonists, which may reduce platelet aggregation and support microvascular blood flow. The flavonoid fraction (quercetin, kaempferol glycosides) has demonstrated antioxidant, free-radical-scavenging activity in vitro, potentially mitigating oxidative stress in vascular endothelium. Some clinical work has explored ginkgo's association with cognitive performance measures (attention, processing speed) in healthy and aging populations, with mixed but ongoing findings — effect sizes are modest and population-dependent. At 207mg per serving in our formula, ginkgo is dosed within ranges studied in several human trials (typically 120-240mg/day), though we make no standardized-extract percentage claim without verified certificate of analysis data.
-**Reference:** Kennedy DO, Scholey AB, Wesnes KA. "The dose-dependent cognitive effects of acute administration of Ginkgo biloba to healthy young volunteers." Psychopharmacology, 2000;151(4):416-423. PMID: 11026748
-**Interview angle:** Ginkgo is studied for its role in microvascular blood flow and antioxidant activity, and some research associates it with modest attention/processing benefits in healthy adults — we include it as one of several ingredients that may support focus, not a guaranteed cognitive enhancer.
+**Ingredient / mechanism:** Ginkgo biloba extract (207mg) — microvascular flow
+Ginkgo biloba extract contains two active compound classes: flavonoid glycosides (quercetin, kaempferol derivatives) and terpene lactones (ginkgolides A, B, C and bilobalide). The terpene lactones are of particular interest because ginkgolide B is a documented platelet-activating factor (PAF) antagonist, which in vitro and in some human trials is associated with modest improvements in peripheral and cerebral microcirculatory flow. The flavonoid fraction contributes antioxidant scavenging of reactive oxygen species in endothelial tissue, which is proposed as a secondary mechanism supporting vascular tone. Human trials on standardized extracts (commonly EGb 761) report modest, variable effects on measures of cognitive processing speed, with substantial between-study heterogeneity and small effect sizes. At 207mg per serving, dosing sits within ranges studied in several published trials, though isolated from a multi-ingredient matrix the standalone contribution is difficult to parse.
+**Reference:** Tian J, et al. "Ginkgo biloba extract in the treatment of cerebrovascular disease: a systematic review." [VERIFY CITATION]
+**Interview angle:** Ginkgo is included as a modulator of circulatory support, not a cognitive cure — language stays at "may support" given the heterogeneity in the human trial literature.
 
 ---
 
@@ -140,7 +142,7 @@ const H = 1080;
 const GAP = 60;
 
 // SLIDE DATA - accent/bg/textColor must be quoted strings: "BLACK", "BROWN", "BROWN_L", "CREAM", "WHITE"
-const SLIDES = [{ id: 1, slideType: "hook", overline: "SLOW SATURDAY MORNINGS", headline: "THE MORNING YOU\nDON'T RUSH", subtext: "Still a morning you show up for  -  one scoop, steady focus that holds past lunch.", accent: "BROWN", bg: "BLACK", textColor: "CREAM", pills: ["MATCHA", "TAURINE", "GINKGO", "175MG CAFFEINE"] }
+const SLIDES = [{ id: 1, slideType: "hook", overline: "HER ONLY TEN MINUTES", headline: "One Scoop,\nSame Mug,\nQuiet Morning", subtext: "6:40am. Kids still asleep. Coffee first, everything else after.", accent: "BROWN", bg: "BLACK", textColor: "CREAM" }
 ];
 
 // ── HELPERS ──────────────────────────────────────────────────
@@ -275,5 +277,5 @@ main();
 > **Instructions:** Paste into Figma → Plugins → Scripter → Run. Export each frame at 1x as PNG → save as `instagram.jpg` in today's folder.
 
 ```media-spec
-{"story": {"prompt": "A woman in her late 30s sitting at a wooden kitchen table on a quiet Saturday morning, wearing a soft oversized sweater, both hands wrapped around a warm ceramic mug, gazing out a nearby window with a relaxed, unhurried expression. Golden early morning light streaming in low and warm, catching dust motes in the air. A closed planner and phone rest untouched on the table beside her. In the soft-focus background, a white stand-up coffee pouch with a navy-blue side panel sits on the counter, not the focal point. Warm cream, espresso brown, and gold tones throughout. Natural, candid framing, shallow depth of field, negative space in the upper third of the frame for text overlay. No text rendered in the image. Documentary lifestyle photography style, warm-graded, authentic, not staged.\n\n---", "text_overlay": "We packed 40 wholesale boxes this week."}, "carousel": [{"prompt": "A woman in her late 30s sitting at a wooden kitchen table on a quiet Saturday morning, wearing a soft oversized sweater, both hands wrapped around a warm ceramic mug, gazing out a nearby window with a relaxed, unhurried expression. Golden early morning light streaming in low and warm, catching dust motes in the air. A closed planner and phone rest untouched on the table beside her. In the soft-focus background, a white stand-up coffee pouch with a navy-blue side panel sits on the counter, not the focal point. Warm cream, espresso brown, and gold tones throughout. Natural, candid framing, shallow depth of field, negative space in the upper third of the frame for text overlay. No text rendered in the image. Documentary lifestyle photography style, warm-graded, authentic, not staged.\n\n---", "text_overlay": "We packed 40 wholesale boxes this week."}]}
+{"story": {"prompt": "A woman in her late 30s, casual weekend clothes, standing alone at a kitchen counter in soft early morning window light, both hands wrapped around a single ceramic mug, eyes closed in a brief moment of calm. Kitchen is warm and lived-in: a dish towel, a child's small shoe near the doorway, a calendar on the fridge. No other mugs or cups in frame. Warm cream, espresso brown, and soft gold tones. Shallow depth of field, negative space in the upper third of the frame for text overlay. Documentary, unposed feel, natural light only, no studio flash. No text in image.\nvisual_style: lifestyle kitchen\n\n---", "text_overlay": "We're at 41 bags sold this week. Not 100."}, "carousel": [{"prompt": "A woman in her late 30s, casual weekend clothes, standing alone at a kitchen counter in soft early morning window light, both hands wrapped around a single ceramic mug, eyes closed in a brief moment of calm. Kitchen is warm and lived-in: a dish towel, a child's small shoe near the doorway, a calendar on the fridge. No other mugs or cups in frame. Warm cream, espresso brown, and soft gold tones. Shallow depth of field, negative space in the upper third of the frame for text overlay. Documentary, unposed feel, natural light only, no studio flash. No text in image.\nvisual_style: lifestyle kitchen\n\n---", "text_overlay": "We're at 41 bags sold this week. Not 100."}]}
 ```
