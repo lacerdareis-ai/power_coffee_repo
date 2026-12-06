@@ -1,9 +1,11 @@
 {
   "instagram.jpg": {
-    "source": "fallback",
-    "prompt": "A woman in her late 30s, casual weekend clothes, standing alone at a kitchen counter in soft early morning window light, both hands wrapped around a single ceramic mug, eyes closed in a brief moment of calm. Kitchen is warm and lived-in: a dish towel, a child's small shoe near the doorway, a calendar on the fridge. No other mugs or cups in frame. Warm cream, espresso brown, and soft gold tones. Shallow depth of field, negative space in the upper third of the frame for text overlay. Documentary, unposed feel, natural light only, no studio flash. No text in image.\nvisual_style: lifestyle kitchen\n\n---",
+    "source": "higgsfield-connector",
+    "prompt": "A woman in her late 30s standing at a kitchen island at dawn, warm golden window light, one hand wrapped around a travel mug, the other reaching for a tote bag on the counter. A child's cereal bowl and small backpack blurred in the background. She looks calm and ready, mid-motion toward the day, not posed. White stand-up pouch with a navy-blue left panel sits closed on the counter edge, incidental, not centered. Muted cream, espresso brown, and gold tones. Natural light only, no studio flash. Negative space in the upper third of frame for text overlay. No text rendered in image. Shallow depth of field, documentary feel, realistic skin texture, lived-in kitchen.\n\nvisual_style: lifestyle kitchen\n\n---",
     "overlay": "THE POWER COFFEE",
     "aspect": "1:1",
-    "at": "2026-12-05T10:52:32"
+    "at": "2026-12-05T12:53:17",
+    "background": "_sources/instagram_bg_higgsfield.png",
+    "headline": "THE POWER COFFEE"
   }
 }

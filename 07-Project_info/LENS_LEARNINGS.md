@@ -4,49 +4,6 @@ Written by run_lens.py every Saturday. Loaded by generate_content.py and
 weekly_planner.py alongside BRAND.md. Do not edit by hand — the oldest week
 drops off automatically. Full history: Obsidian LENS reports.
 
-### LENS Update — Oct 26–Oct 30, 2026
-
-**Week-over-Week momentum:**
-| Metric | Oct 26–Oct 30, 2026 | Oct 19–Oct 23, 2026 | Δ |
-|--------|-----------|-----------|---|
-| Posts with analytics | 1 | 3 | -2 |
-| Days with publish | 5/5 | 5/5 | +0 |
-| Reels published | 1 | 0 | +1 |
-| Carousels published | 0 | 2 | -2 |
-| Avg Reach | 40 | 15 | +173% |
-| Avg ER | 0.00% | 20.63% | -20.63 pp |
-| Best Reach | 40 | 31 | +9 |
-| Best ER | 0.00% | 33.33% | -33.33 pp |
-
-Momentum is **declining sharply**, not building — the reach increase is a mirage caused by having only one data point this week vs. three last week, and that one post landed **zero engagement** (0 likes, 0 saves, 0 comments on 40 reach). The metric that shifted most is ER, which collapsed from a strong 20.63% average to a dead 0.00% — this is a content/format signal, not just noise, since last week's best ER
-
-**Patterns confirmed this week:**
-1. **Fix the IG asset pipeline before Monday**: build a pre-flight checklist that confirms instagram.jpg/story.mp4/carousel files are dropped in the daily folder 24 hours ahead — 3 of 5 IG failures this week were missing/malformed assets, not platform issues.
-2. **Rotate the hook language**: "Still losing the afternoon" / "three coffees" ran near-verbatim Mon, Wed, Fri. Even strong hooks fatigue — pull fresh phrasing from the 473-hook swipe file for P1/P3/P6 instead of reusing the same scene three times in one week.
-3. **Add a platform-health check before the publish job runs**: Friday's simultaneous failure across X/Telegram/LinkedIn/Instagram points to a DNS/network issue upstream of the content — add a connectivity ping step so a bad network doesn't silently kill an entire day's CTA push.
-
----
-
-**Updated baseline:**
-| Format | Posts | Avg Reach | Avg Likes | Avg Comments | Avg ER |
-|--------|-------|-----------|-----------|---------------|--------|
-| Reels | 2 | 160 | 2 | 0 | ~2.0% (wide variance: 3.94% May 20 vs 0.00% Oct 26) |
-| Carousels | 2 | 23 | ~2 | 0 | ~6.4% (10.53% ginkgo vs 2.22% protein) |
-| Feed image (single) | 1 | — | — | — | No analytics data this period |
-
-*Baseline sample size remains thin (5 total tracked posts across logged weeks) — treat all averages as directional, not statistically solid, until more weeks accumulate.*
-
----
-
-**Audience insights this week:**
-- **Hook formula consistency**: "Three coffees, still losing the afternoon" / "willpower problem vs. foundation problem" ran across Mon, Wed, Fri — on-brand, persona-first, matches the North Star (leads with the 2pm crash moment, not the product). The problem is distribution broke, not the writing.
-- **LinkedIn reliability**: 4 of 5 days posted successfully to LinkedIn with zero failures — the most dependable channel this week, and copy there (launch-week rework angle, caffeine-vs-L-theanine mechanism explained in persona terms) stayed on-voice.
-- **X posting mostly held**: 3 of 5 days succeeded (Mon, Wed, Thu) before Friday's full outage.
-- **Pillar rotation is intact**: P1 → Consideration → P3 → P5 → P6 sequencing followed the content calendar correctly despite the technical chaos underneath it.
-- **Telegram held through midweek**: 2 of 5 days (Mon, Wed) before Thursday's timeout and Friday's outage.
-
----
-
 ### LENS Update — Nov 9–Nov 13, 2026
 
 **Week-over-Week momentum:**
@@ -163,5 +120,46 @@ Reach is up sharply in raw terms, but that 40% prior-week ER was built on a sing
 - **Hook discipline is strong this week** — "Your coffee isn't the problem. What happens at 2pm is," Nov 24's "Your energy quits before you do," and Nov 27's "You know this day. Hour by hour" all lead with persona/moment, zero ingredient-first openers. North Star compliance is clean across all five days' stated hooks.
 - **LinkedIn is the most reliable platform this week** — 2/2 attempts succeeded (Tue, Fri) with zero auth failures, while X failed 3/3 attempts on the same error.
 - **Friday's hour-by-hour day structure** ("5:30 AM alarm → 12:30 lunch → 2pm slump → 6:30 home on empty") is a new narrative device — mapping the full day instead of a single moment — consistent with North Star's "day falls apart" language.
+
+---
+
+### LENS Update — Nov 30–Dec 4, 2026
+
+**Week-over-Week momentum:**
+| Metric | Nov 30–Dec 4, 2026 | Nov 23–Nov 27, 2026 | Δ |
+|--------|-----------|-----------|---|
+| Posts with analytics | 2 | 3 | -1 |
+| Days with publish | 3/5 | 3/5 | +0 |
+| Reels published | 0 | 1 | -1 |
+| Carousels published | 2 | 2 | +0 |
+| Avg Reach | 14 | 204 | -93% |
+| Avg ER | 14.35% | 6.91% | +7.44 pp |
+| Best Reach | 23 | 560 | -537 |
+| Best ER | 20.00% | 14.29% | +5.71 pp |
+
+Reach collapsed 93% week-over-week — but this is a measurement artifact, not a performance collapse: reach is cumulative-at-export and this week's posts are only 1–2 days old at capture vs a full week of accumulation last time. ER is the honest read, and it's up sharply (+7.44pp), meaning the small audience that did see this content engaged at a much higher rate than last week's larger-reach posts. The real
+
+**Patterns confirmed this week:**
+1. **Fix X auth before Monday's publish job runs** — this is now a 5-day-in-a-row failure, not an incident. Flag to whoever owns the API key/token refresh; don't let it hit a second week.
+2. **Force a Reel into the P1 or P3 slot** — reach has been Reel-led in the baseline (279 vs 114); one week of all-carousel output is capping discoverability while ER improves on tiny audiences.
+3. **Build a backup alert for missing publish_confirm.md** — if Monday/Tuesday fail silently again, that's two pillar days a week with zero visibility into performance. This should trigger a same-day Slack/email flag, not get discovered a week later in LENS.
+
+---
+
+**Updated baseline:**
+| Format | Posts | Avg Reach | Avg Likes | Avg Comments | Avg ER |
+|---|---|---|---|---|---|
+| Reels | 1 | 279 | — | — | 3.94% |
+| Carousels | 4 | 114 | 1.5 | 0.25 | 10.98% |
+
+*Small sample size (n=5 total posts with analytics across both weeks) — treat baseline as directional, not statistically reliable. Reel data limited to the single May 20 standout cited in the winning patterns log plus Nov 29 context.*
+
+---
+
+**Audience insights this week:**
+- **Present-tense pain scenes are still the strongest hook mechanism** — "Same email, third read" (Dec 2) and "Still reading that email? Third time" (Dec 3) both open mid-moment with zero setup, consistent with the May 2026 pattern, and Dec 2 posted the week's best ER (20%).
+- **Founder-voice pillar (P3) keeps outperforming** on ER relative to reach — small audience, high resonance, matches the existing "founder daily-use proof" pattern finding.
+- **Cross-posting to LinkedIn is now consistent** (3/3 days that published at all also hit LinkedIn) — this diversification wasn't guaranteed last week and gives the same hook a second distribution surface at no extra cost.
+- **The "second coffee at 3pm" / crash-timing narrative is becoming a recurring thread** across Dec 2, 3, and 4 — repetition of a single sharp persona moment (afternoon crash, decision fatigue, second cup) across three consecutive days, reinforcing rather than fragmenting the message.
 
 ---

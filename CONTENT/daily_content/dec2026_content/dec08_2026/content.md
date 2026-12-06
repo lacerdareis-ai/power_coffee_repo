@@ -3,7 +3,7 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
@@ -11,84 +11,79 @@
 
 ## INSTAGRAM
 ### Carousel Copy
-
-**Slide 1:** 6:40 AM. SHE ALREADY TEXTED "IT'S GOOD."
-
-**Slide 2:** No giveaway. No discount code attached. Just someone who tried it and told a friend before 7am.
-
-**Slide 3:** That's the whole proof system around here. Not ad claims. Real mornings, texted to real people.
-
-**Slide 4:** "The natural herbal aroma captivated me right away. Each sip recharged my energy and boosted my focus." — Welma Santos
-
-**Slide 5:** "I didn't feel the usual crash of energy mid-morning." — Renata Silvano, after her morning run
-
-**Slide 6:** Individual experiences. Results vary. We're not asking you to take our word. We're asking you to try your own morning and see.
-
-**Slide 7:** Give your own mornings a shot. Also on Amazon.
-@powercoffee.ofc · thepowercoffee.com/pages/betterday
+Slide 1: NEW HERE? START WITH THIS. / WHAT IS POWER COFFEE? (real frame: frothing a latte in the Power Coffee mug)
+Slide 2: COFFEE THAT DOES MORE. / Foggy by 10am? Keep your cup. Add one scoop. / 175MG NATURAL CAFFEINE · 200MG L-THEANINE · 0G SUGAR · 0 LACTOSE · NOTHING ARTIFICIAL
+Slide 3: ONE SCOOP. TWO WAYS. / In your coffee · In warm milk
+Slide 4: WHAT'S INSIDE. / Natural caffeine 175mg · L-theanine 200mg · Taurine 2.1g · Ginkgo biloba 207mg · Ceylon cinnamon 500mg · + more, 11 in all
+Slide 5: KNOW WHAT'S IN YOUR CUP. / Independently certified by Illuminate Labs · Medically reviewed by an MD · No banned ingredients · Made in the USA
+Slide 6: WHAT BUYERS TELL US. / Lauriete M. and Rita quotes
+Slide 7: QUICK ANSWERS. / Taste · Which pack · No subscription required / TRY 15 DAYS
+(Final slides already rendered: carousel_1..7.jpg, script custom_carousels/what_is_power_coffee.py)
 
 ### Caption
-6:40am. A friend already said "it's good" before most people's alarms go off.
+Still foggy by 10am, even after the second cup? You don't need a new routine. You need a better cup. ☕
 
-That's the kind of proof we trust most — not an ad, a text.
+New here? Let me re-introduce us. Power Coffee is one scoop you add to the coffee you already drink (or froth into warm milk for a Power Latte).
 
-"The natural herbal aroma captivated me right away. Each sip recharged my energy and boosted my focus." — Welma Santos
-"I didn't feel the usual crash of energy mid-morning." — Renata Silvano
+Inside every scoop: 175mg of natural caffeine paired with 200mg of L-theanine from matcha, plus taurine, ginkgo biloba, Ceylon cinnamon and ginger. 11 ingredients, 0g sugar, 0 lactose, nothing artificial. Designed for smoother, steadier energy.
 
-Individual experiences. Results vary.
+Independently certified by Illuminate Labs. Made in the USA.
 
-The 45-day pack works out to about $1.11 a morning — less than half a latte, and it's the best value if you're trying this for real. Giving someone better mornings this December counts too.
+Swipe to the end for quick answers, then tell me: how do you take your coffee? 👇
 
-This product is not intended to diagnose, treat, cure, or prevent any disease.
+Try 15 days for $18.90: thepowercoffee.com/pages/betterday
+Or on Amazon: a.co/d/0gBFZUDP
 
-Shop: thepowercoffee.com/pages/betterday
-Also on Amazon: amazon.com/dp/B0DYK75WP7
+*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
 ### Hashtags
-#morningroutine #cleanenergy #functionalcoffee #realproof #afternoonslump #workingmom #focusfuel #giftidea #powercoffee #thefirstwin
+#ThePowerCoffee #BetterDays #MorningRitual #CoffeeLovers #Matcha #LTheanine #MorningRoutine #CleanEnergy #FocusMode #MadeInUSA
 
 ---
 
 ## X.COM
 ### Post
-6:40am. A friend texted "it's good" before her own alarm clock finished ringing. No discount code. No giveaway. Just a real morning. That's the only proof we chase. thepowercoffee.com/pages/betterday
+Still foggy by 10am after the second cup? Keep your coffee. Add one scoop: 175mg caffeine + 200mg L-theanine from matcha, 0g sugar. thepowercoffee.com/pages/betterday | Amazon: a.co/d/0gBFZUDP
 
 ### Thread
-Post 1: 6:40am. A friend texted "it's good" before the coffee was even cold. No ad. No code. Just a real morning, texted to another real person.
+Post 1: Still foggy by 10am, even after the second cup? New here, so let me re-introduce us: Power Coffee is one scoop you add to the coffee you already drink.
 
-Post 2: We don't have a review farm or a hundred testimonials. We have a handful of people who tried one scoop and told someone else, unprompted.
+Post 2: Inside: 175mg of natural caffeine paired with 200mg of L-theanine from matcha. Plus taurine (a neuromodulator, not a stimulant), ginkgo biloba and Ceylon cinnamon. 11 ingredients, designed for smoother, steadier energy.
 
-Post 3: "I didn't feel the usual crash of energy mid-morning." That's from someone who ran first, then had hers. Individual experiences, results vary — but that's the honest bar we're trying to clear every morning.
+Post 3: 0g sugar. 0 lactose. Nothing artificial. Independently certified by Illuminate Labs and made in the USA.
 
-Post 4: The 45-day pack runs about $1.11 a morning. Cheaper than half a latte, and the best value if you're actually testing this for a few weeks, not a few days.
+Post 4: Two ways to take it: stirred into your coffee, or frothed into warm milk for a Power Latte. No subscription required: a one-time purchase is always an option.
 
-Post 5: If you've tried it, an honest review helps more than you'd think. If you haven't: thepowercoffee.com/pages/betterday — also on Amazon.
+Post 5: Try 15 days for $18.90 (about $1.26 a morning): thepowercoffee.com/pages/betterday. Also on Amazon: a.co/d/0gBFZUDP. How do you take your coffee?
+
+*These statements have not been evaluated by the FDA. Not intended to diagnose, treat, cure, or prevent any disease.
 
 ---
 
 ## LINKEDIN
 ### Post
-6:40am. My phone buzzed before I'd finished my own cup.
+Most people don't need a new morning routine. They need the one they already have to carry them past 10am.
 
-A friend had texted one word: "it's good." She'd tried Power Coffee the day before, after months of hearing me talk about building this thing.
+That's the whole idea behind The Power Coffee, and since a lot of new people have found us lately, here's the short version.
 
-No code attached. No ask. Just someone telling someone else, because it actually worked for her morning.
+You keep your coffee. You add one scoop.
 
-That's the proof I trust more than any ad I could write. Small brands don't win on claims, we win on mornings that hold up — one at a time.
+Inside that scoop: 175mg of natural caffeine paired with 200mg of L-theanine from matcha, plus taurine, ginkgo biloba and Ceylon cinnamon. 11 ingredients in all, 0g sugar, 0 lactose, nothing artificial, designed for smoother, steadier energy.
 
-If you train before work, build something on the side, or just need the afternoon meeting to go better than the last one did: that's who this is for.
+It's independently certified by Illuminate Labs, reviewed by a medical doctor, and made in the USA. And you're not locked into anything: a one-time purchase is always an option.
 
-We're independent-lab certified through Illuminate Labs, and we're still early — only a handful of Amazon reviews so far. If you've tried Power Coffee, an honest review would mean more to us right now than almost anything else you could do.
-
-Has anyone else had a product succeed because of one unprompted text, not a campaign?
+What's the one thing you'd never give up about your morning coffee?
 
 thepowercoffee.com/pages/betterday
+Also on Amazon: a.co/d/0gBFZUDP
+
+*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
 ---
 
 ## WHATSAPP
 ### Message
-A friend texted me at 6:40am today just to say "it's good" after trying her first scoop. No prompting, no code, just a real morning. That's the kind of proof that matters most to us. If you've been wanting to try it before the holidays, the 45-day pack is the best value right now: thepowercoffee.com/pages/betterday (also on Amazon).
+New here? Quick re-intro: Power Coffee is one scoop you add to the coffee you already drink. 175mg caffeine + 200mg L-theanine from matcha, 0g sugar, nothing artificial. Try 15 days for $18.90: thepowercoffee.com/pages/betterday (also on Amazon: a.co/d/0gBFZUDP)
 
 ---
 

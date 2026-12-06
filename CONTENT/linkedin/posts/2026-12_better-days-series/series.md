@@ -41,18 +41,20 @@ I tried the usual fixes. More sleep (with two kids, good luck). A lighter lunch.
 
 What changed my afternoons was what I put in the first cup.
 
-I spent months studying research and testing batch after batch in my kitchen, until I had one scoop that goes into the coffee I already drink. Matcha and L-theanine, designed to give a steadier arc instead of a spike and a drop.
+I spent months studying research and testing batch after batch in my kitchen, until I had one scoop that goes into the coffee I already drink. Matcha (a natural source of L-theanine), designed to give a steadier arc instead of a spike and a drop.
 
 I've had it every morning for over two years. I still get tired. I'm human. But I reach 2pm with something left.
 
 That's why I started The Power Coffee: better days, with energy for what matters.
 
-Try it this way: tomorrow, one scoop in your normal coffee. See if you still reach for the second cup by 10am.
+Try it this way: tomorrow, one scoop in your normal coffee. See if you still reach for the second cup by 10am. One scoop has about 175 mg of natural caffeine, so it's meant to replace that cup, not add to it. Sensitive to caffeine? Start with half a scoop.
 
 🌐 thepowercoffee.com/pages/betterday
 📦 Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 Best value: the 45-day pack, about $1.11 a morning.
+
+Already tried it? An honest Amazon review helps a small brand more than you'd think.
 
 What time does your energy run out? Tell me in the comments.
 
@@ -76,11 +78,11 @@ Three things that helped me protect my afternoons:
 
 1. Hard thinking before noon. I moved my most important decision of the day to the morning, every day.
 2. A lunch that doesn't put me to sleep. Less sugar, more protein.
-3. A first cup built to last. One scoop of The Power Coffee in my regular coffee, designed to help support steady energy and focus through the afternoon, not just the first hour.
+3. A first cup built to last. One scoop of The Power Coffee in my regular coffee, designed to help support steady energy and focus through the afternoon, not just the first hour. Sugar-free, 11 ingredients, certified by an independent lab (Illuminate Labs).
 
 None of these are magic. Together they mean 3pm me is a lot closer to 9am me.
 
-The test is simple: try it for a week and look at your 3pm meetings.
+The test is simple: try it for a week, skip the afternoon cup, and look at your 3pm meetings.
 
 🌐 thepowercoffee.com/pages/betterday
 📦 Also on Amazon: amazon.com/dp/B0DYK75WP7
@@ -115,12 +117,12 @@ Now the evenings are different. Not perfect. But there's a dad on the floor buil
 
 Better days aren't about doing more at work. They're about having enough left for the people who matter.
 
-If this sounds like your 6pm, try one scoop tomorrow morning.
+If this sounds like your 6pm, try one scoop in tomorrow's first coffee (half a scoop if you're sensitive to caffeine).
 
 🌐 thepowercoffee.com/pages/betterday
 📦 Also on Amazon: amazon.com/dp/B0DYK75WP7
 
-45-day pack: about $1.11 a morning.
+45-day pack: about $1.11 a morning, less than half a latte.
 
 Parents: what does your 6pm look like?
 
@@ -146,7 +148,7 @@ What I've learned in two years of building like this:
 → No budget means you trade money for consistency. Post every day. Answer every message. Follow up without being a pest.
 → Protect the first hour. If I win the morning, the rest of the day has a chance.
 
-That last one is why this company exists. I needed my first cup to carry me through a double shift, so I built one: one scoop in the coffee you already drink, designed to help support steady energy and focus.
+That last one is why this company exists. I needed my first cup to carry me through a double shift, so I built one: one scoop in the coffee you already drink, designed to help support steady energy and focus. Sugar-free, 11 ingredients, certified by an independent lab (Illuminate Labs).
 
 If you're building something on nights and weekends, I see you. Keep going.
 
@@ -154,6 +156,8 @@ And if your energy is the bottleneck, start where I did:
 
 🌐 thepowercoffee.com/pages/betterday
 📦 Also on Amazon: amazon.com/dp/B0DYK75WP7
+
+45-day pack: about $1.11 a morning.
 
 What's the hardest part of building on the side? I read every comment.
 
@@ -177,11 +181,11 @@ More caffeine is the wrong fix. A different shape of energy is the better one.
 
 Studies suggest that L-theanine combined with caffeine may support sustained alertness and focus with fewer of the side effects of caffeine alone (Haskell et al., Biological Psychology, 2008).
 
-That's the idea behind The Power Coffee. One scoop in your normal cup: matcha, L-theanine and 9 other ingredients, designed to give a smoother arc. Steadier on the way in, longer hold, gentler on the way out.
+That's the idea behind The Power Coffee. One scoop in your normal cup: matcha (a natural source of L-theanine) and 10 other ingredients, designed to give a smoother arc. Steadier on the way in, longer hold, gentler on the way out.
 
 I'm not asking you to quit coffee. I'd never. I'm asking you to make the first cup count.
 
-The test: one scoop tomorrow. Count your cups by 3pm.
+The test: one scoop tomorrow. Count your cups by 3pm. (About 175 mg of natural caffeine per scoop, so it's built to replace a cup, not add one.)
 
 🌐 thepowercoffee.com/pages/betterday
 📦 Also on Amazon: amazon.com/dp/B0DYK75WP7
@@ -212,7 +216,7 @@ What fixed it wasn't training less. It was fuelling better:
 
 → Real breakfast after the session, not just coffee.
 → Water before the second coffee.
-→ And the first cup built for a long day: one scoop of The Power Coffee in my regular coffee, designed to help support steady energy and focus for hours, not minutes.
+→ And the first cup built for a long day: one scoop of The Power Coffee in my regular coffee, designed to help support steady energy and focus for hours, not minutes. Sugar-free, 11 ingredients, certified by an independent lab (Illuminate Labs).
 
 Discipline is divine energy in motion. Fuel it well.
 
@@ -241,7 +245,7 @@ The one running on empty. The nurse on night shift. The teacher grading at 10pm.
 
 Another mug or another candle won't fix their 2pm.
 
-This year I'm giving them better mornings: a bag of The Power Coffee. One scoop in the coffee they already drink, designed to help support steady energy and focus, so they have something left at the end of the day.
+This year I'm giving them better mornings: a bag of The Power Coffee. One scoop in the coffee they already drink, designed to help support steady energy and focus, so they have something left at the end of the day. Sugar-free, 11 ingredients, certified by an independent lab (Illuminate Labs).
 
 It's the gift I wish someone had given me two years ago, before I spent months in my kitchen building it myself.
 
@@ -263,6 +267,7 @@ Tag someone who deserves better mornings. 🎁
 ## Notes for Leo
 - **Check before posting:** Posts 1 and 7 say "over two years" of drinking it every morning (610 days on Jul 1, 2026, which is about 760 now). Change it if it's not right. Say "training", never "Ironman" (Leo, 2026-11-30).
 - **Post 7 says "last week to order for Christmas."** It comes from the Dec 10–16 order-by week in the December goal. Confirm your shipping cutoff before posting.
+- **Shopper-sim edits (2026-11-30):** each post now answers one buying objection from the 1,000-shopper simulation: price per morning, the independent lab certificate plus an honest-review ask, or the ~175 mg caffeine line (it replaces a cup; half a scoop if sensitive). Matcha is written as the natural source of L-theanine. Post 6 targets the best-scoring shopper type (people who train), so it's the one to schedule next.
 - **The kids stay unnamed** ("my two kids"), and the origin wording isn't used in this series.
 - **Offers:** BLACKFRIDAY20 ended Nov 30, so the reason to buy now is the 45-day pack value and, in post 7, the gift deadline. If you start a December code, add one line, "Code XXXX works on the website only."
 - **Comment-to-DM:** whenever someone comments with their own problem, reply publicly, then send a personal DM. That's where LinkedIn sales happen.

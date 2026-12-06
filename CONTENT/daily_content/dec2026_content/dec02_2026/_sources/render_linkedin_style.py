@@ -207,7 +207,7 @@ def main():
                 "And the plan is gone.", 0.05),
         s_question(),
         s_quotes(),
-        s_photo(5, "img_17_power.png", (0.35, 0.5), ["TWO YEARS IN.", "SAME"], "SCOOP.",
+        s_photo(5, "img_16_power.png", (0.5, 0.55), ["TWO YEARS IN.", "SAME"], "SCOOP.",
                 "Leo still has it every morning, in the same coffee he already drinks. Not a pitch, just what he does.",
                 0.8),
         s_review(),

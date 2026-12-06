@@ -1,0 +1,326 @@
+{
+ "market": "USA coffee drinkers (weekly+), Census-region weighted",
+ "buyable": {
+  "usa": {
+   "demand": 30,
+   "price": 40,
+   "repeat": 71,
+   "trust": 45,
+   "caffeine": 58,
+   "score": 46,
+   "band": "Sellable with work",
+   "range": {
+    "mean": 46,
+    "lo": 42,
+    "hi": 49
+   }
+  },
+  "warm": {
+   "demand": 63,
+   "price": 54,
+   "repeat": 67,
+   "trust": 60,
+   "caffeine": 55,
+   "score": 60,
+   "band": "Buyable",
+   "t2b": 31
+  }
+ },
+ "intent": [
+  {
+   "k": "Definitely not",
+   "n": 361
+  },
+  {
+   "k": "Probably not",
+   "n": 287
+  },
+  {
+   "k": "Might",
+   "n": 195
+  },
+  {
+   "k": "Probably would",
+   "n": 128
+  },
+  {
+   "k": "Definitely would",
+   "n": 29
+  }
+ ],
+ "segments": [
+  {
+   "segment": "Trains / fitness",
+   "n": 118,
+   "t2b": 31,
+   "trial": 12,
+   "score": 60
+  },
+  {
+   "segment": "Founder / side hustle",
+   "n": 66,
+   "t2b": 35,
+   "trial": 12,
+   "score": 59
+  },
+  {
+   "segment": "Busy professional",
+   "n": 186,
+   "t2b": 18,
+   "trial": 11,
+   "score": 53
+  },
+  {
+   "segment": "Busy parent",
+   "n": 144,
+   "t2b": 24,
+   "trial": 11,
+   "score": 48
+  },
+  {
+   "segment": "Wellness shopper",
+   "n": 97,
+   "t2b": 16,
+   "trial": 16,
+   "score": 48
+  },
+  {
+   "segment": "Light coffee drinker",
+   "n": 90,
+   "t2b": 1,
+   "trial": 1,
+   "score": 38
+  },
+  {
+   "segment": "Older coffee drinker (55+)",
+   "n": 228,
+   "t2b": 6,
+   "trial": 4,
+   "score": 36
+  },
+  {
+   "segment": "Student / young adult",
+   "n": 71,
+   "t2b": 1,
+   "trial": 3,
+   "score": 28
+  }
+ ],
+ "regions": [
+  {
+   "region": "Northeast",
+   "n": 174,
+   "t2b": 24,
+   "score": 49
+  },
+  {
+   "region": "Midwest",
+   "n": 202,
+   "t2b": 9,
+   "score": 43
+  },
+  {
+   "region": "South",
+   "n": 363,
+   "t2b": 14,
+   "score": 43
+  },
+  {
+   "region": "West",
+   "n": 261,
+   "t2b": 18,
+   "score": 49
+  }
+ ],
+ "objections": [
+  {
+   "k": "Price per scoop",
+   "n": 416
+  },
+  {
+   "k": "Few reviews / unknown brand",
+   "n": 334
+  },
+  {
+   "k": "Too much caffeine with my coffee",
+   "n": 59
+  },
+  {
+   "k": "Not tired enough to need it",
+   "n": 19
+  },
+  {
+   "k": "Doesn't drink coffee daily",
+   "n": 15
+  }
+ ],
+ "draws": [
+  {
+   "k": "Beats my 2pm slump",
+   "n": 109
+  },
+  {
+   "k": "Adds to the coffee I already drink",
+   "n": 48
+  }
+ ],
+ "choice": [
+  {
+   "k": "Regular coffee only",
+   "n": 546
+  },
+  {
+   "k": "RYZE",
+   "n": 181
+  },
+  {
+   "k": "Everyday Dose",
+   "n": 98
+  },
+  {
+   "k": "Om coffee booster",
+   "n": 81
+  },
+  {
+   "k": "Four Sigmatic Protein Coffee",
+   "n": 80
+  },
+  {
+   "k": "Power Coffee",
+   "n": 14
+  }
+ ],
+ "packs": [
+  {
+   "k": "15-day",
+   "n": 115
+  },
+  {
+   "k": "45-day",
+   "n": 42
+  }
+ ],
+ "channel": {
+  "website": 57,
+  "amazon": 43
+ },
+ "knows_brand": 14,
+ "price": [
+  {
+   "price": "$14.99",
+   "pps": 1.0,
+   "would_pay_pct": 60,
+   "rev_index": 8.99
+  },
+  {
+   "price": "$16.90",
+   "pps": 1.13,
+   "would_pay_pct": 47,
+   "rev_index": 7.94
+  },
+  {
+   "price": "$18.90",
+   "pps": 1.26,
+   "would_pay_pct": 35,
+   "rev_index": 6.62
+  },
+  {
+   "price": "$21.90",
+   "pps": 1.46,
+   "would_pay_pct": 24,
+   "rev_index": 5.26
+  },
+  {
+   "price": "$24.90",
+   "pps": 1.66,
+   "would_pay_pct": 15,
+   "rev_index": 3.73
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "As listed today",
+   "t2b": 15,
+   "trial": 8,
+   "repeat": 33,
+   "pc_choice": 15,
+   "score": 45,
+   "band": "Sellable with work"
+  },
+  {
+   "name": "45-day at $44.90",
+   "t2b": 16,
+   "trial": 8,
+   "repeat": 34,
+   "pc_choice": 16,
+   "score": 47,
+   "band": "Sellable with work"
+  },
+  {
+   "name": "Half-scoop guidance",
+   "t2b": 16,
+   "trial": 9,
+   "repeat": 33,
+   "pc_choice": 16,
+   "score": 47,
+   "band": "Sellable with work"
+  },
+  {
+   "name": "50+ reviews (Vine)",
+   "t2b": 34,
+   "trial": 17,
+   "repeat": 32,
+   "pc_choice": 76,
+   "score": 64,
+   "band": "Buyable"
+  },
+  {
+   "name": "FBA / Prime",
+   "t2b": 17,
+   "trial": 9,
+   "repeat": 32,
+   "pc_choice": 17,
+   "score": 47,
+   "band": "Sellable with work"
+  },
+  {
+   "name": "All of these",
+   "t2b": 38,
+   "trial": 19,
+   "repeat": 33,
+   "pc_choice": 93,
+   "score": 71,
+   "band": "Buyable"
+  }
+ ],
+ "base": {
+  "n": 1000,
+  "top2box_pct": 16,
+  "trial_pct": 9,
+  "trial_n": 86,
+  "repeat_pct": 34,
+  "over_fda_limit": 408
+ },
+ "rob": {
+  "t2b": {
+   "mean": 15,
+   "lo": 14,
+   "hi": 17
+  },
+  "trial": {
+   "mean": 8,
+   "lo": 7,
+   "hi": 9
+  },
+  "repeat": {
+   "mean": 36,
+   "lo": 28,
+   "hi": 43
+  },
+  "pc": {
+   "mean": 2,
+   "lo": 1,
+   "hi": 2
+  }
+ }
+}

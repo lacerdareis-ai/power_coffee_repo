@@ -1,0 +1,1 @@
+PASS — avg (excl. compliance/facts) = 4.33

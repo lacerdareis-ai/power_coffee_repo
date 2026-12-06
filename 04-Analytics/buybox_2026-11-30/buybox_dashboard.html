@@ -1,0 +1,618 @@
+<title>Power Coffee Buy Box</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  :root { color-scheme: dark; --bg: #0a0f1a; }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #111827; }
+  ::-webkit-scrollbar-thumb { background: #374151; border-radius: 3px; }
+  .wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .scroll-x { overflow-x: auto; }
+</style>
+<div id="root"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prop-types/15.8.1/prop-types.min.js"></script>
+<script>window.PropTypes = window.PropTypes || PropTypes;</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/recharts/2.12.7/Recharts.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.9/babel.min.js"></script>
+<script type="text/babel">
+const { useState } = React;
+const { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, Radar, Legend, PieChart, Pie, Cell, AreaChart, Area, ComposedChart } = Recharts;
+
+const C = {
+  bg: "#0a0f1a", card: "#111827", surface: "#151d2e",
+  accent: "#f59e0b", accentDim: "rgba(245,158,11,0.15)",
+  green: "#10b981", red: "#ef4444", orange: "#f97316",
+  blue: "#3b82f6", purple: "#8b5cf6", pink: "#f472b6", cyan: "#06b6d4",
+  text: "#e5e7eb", textDim: "#9ca3af", border: "#1f2937",
+};
+const card = { background: C.card, border: "1px solid " + C.border, borderRadius: 12, padding: 20, marginBottom: 18, minWidth: 0 };
+const grid = function(min){ return { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(" + min + "px, 1fr))", gap: 14, marginBottom: 18 }; };
+
+// Power Coffee facts: PRODUCT.md (verified 2026-10-09). Amazon BSR / unit estimates: earlier snapshot, not re-checked (Amazon blocked the fetch on Nov 30).
+const competitors = [
+  { name: "Power Coffee", price: 1.26, servings: 15, rating: 3.9, reviews: 5, color: C.accent },
+  { name: "Om booster", price: 0.83, servings: 30, rating: 0, reviews: 0, color: "#a3a3a3" },
+  { name: "Caffeine Army", price: 1.14, servings: 22, rating: 4.3, reviews: 320, color: C.red },
+  { name: "Four Sigmatic", price: 1.21, servings: 10, rating: 4.5, reviews: 21500, color: C.purple },
+  { name: "RYZE", price: 1.50, servings: 30, rating: 4.1, reviews: 16800, color: C.blue },
+  { name: "MUD/WTR", price: 1.50, servings: 30, rating: 4.0, reviews: 6200, color: C.green },
+  { name: "Everyday Dose", price: 1.50, servings: 30, rating: 4.4, reviews: 5100, color: C.pink },
+  { name: "Projo", price: 1.25, servings: 12, rating: 4.1, reviews: 110, color: C.cyan },
+];
+const reviewComps = competitors.filter(function(c){ return c.reviews > 0; });
+
+const salesCompData = [
+  { name: "RYZE", sales: 65000, rev: 2925000 },
+  { name: "MUD/WTR", sales: 2800, rev: 140000 },
+  { name: "Four Sigmatic", sales: 5200, rev: 63000 },
+  { name: "Everyday Dose", sales: 4000, rev: 60000 },
+  { name: "Caffeine Army", sales: 140, rev: 3500 },
+  { name: "Projo", sales: 55, rev: 825 },
+  { name: "Power Coffee (all channels)", sales: 37, rev: 700 },
+  { name: "Power Coffee (Amazon)", sales: 3, rev: 57 },
+];
+
+const radarData = [
+  { metric: "Price Value", PowerCoffee: 82, CaffeineArmy: 85, FourSigmatic: 80, RYZE: 75 },
+  { metric: "Reviews", PowerCoffee: 5, CaffeineArmy: 25, FourSigmatic: 100, RYZE: 90 },
+  { metric: "Rating", PowerCoffee: 78, CaffeineArmy: 86, FourSigmatic: 90, RYZE: 82 },
+  { metric: "Brand Auth.", PowerCoffee: 15, CaffeineArmy: 45, FourSigmatic: 90, RYZE: 95 },
+  { metric: "Ingred. Diff.", PowerCoffee: 85, CaffeineArmy: 90, FourSigmatic: 70, RYZE: 65 },
+  { metric: "Clean label", PowerCoffee: 90, CaffeineArmy: 50, FourSigmatic: 80, RYZE: 75 },
+  { metric: "Community", PowerCoffee: 70, CaffeineArmy: 60, FourSigmatic: 55, RYZE: 70 },
+];
+
+const buyBoxRisks = [
+  { factor: "Seller Competition", score: 90, label: "Low Risk", color: C.green },
+  { factor: "Price Position ($1.26/scoop)", score: 72, label: "Good", color: C.green },
+  { factor: "FBA Status", score: 45, label: "Moderate", color: C.orange },
+  { factor: "Brand Registry", score: 70, label: "Good", color: C.green },
+  { factor: "Review Count (5)", score: 12, label: "High Risk", color: C.red },
+  { factor: "BSR / Velocity", score: 10, label: "High Risk", color: C.red },
+];
+
+const marketShare = [
+  { name: "RYZE", value: 38, color: C.blue },
+  { name: "Four Sigmatic", value: 18, color: C.purple },
+  { name: "MUD/WTR", value: 14, color: C.green },
+  { name: "Everyday Dose", value: 13, color: C.pink },
+  { name: "Caffeine Army", value: 7, color: C.red },
+  { name: "Others", value: 10, color: "#6b7280" },
+];
+
+const usaMarket = [
+  { year: "2025", market: 3.07, tam: 0.49 }, { year: "2026", market: 3.42, tam: 0.55 },
+  { year: "2027", market: 3.80, tam: 0.62 }, { year: "2028", market: 4.23, tam: 0.69 },
+  { year: "2029", market: 4.70, tam: 0.77 }, { year: "2030", market: 5.23, tam: 0.87 },
+  { year: "2031", market: 5.82, tam: 0.97 },
+];
+
+// From ~$700/mo today (≈37 bags/mo across website + Amazon). Monthly growth: 4% / 12% / 22%.
+const months = ["Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov"];
+const pcGrowth = months.map(function(m, k){
+  return { month: m, conservative: Math.round(700 * Math.pow(1.04, k)), moderate: Math.round(700 * Math.pow(1.12, k)), aggressive: Math.round(700 * Math.pow(1.22, k)) };
+});
+
+// 1,000 US shoppers, sim_1000.py v2 (seed 42; ranges = 50 reruns)
+const sim = {"market":"USA coffee drinkers (weekly+), Census-region weighted","buyable":{"usa":{"demand":30,"price":40,"repeat":71,"trust":45,"caffeine":58,"score":46,"band":"Sellable with work","range":{"mean":46,"lo":42,"hi":49}},"warm":{"demand":63,"price":54,"repeat":67,"trust":60,"caffeine":55,"score":60,"band":"Buyable","t2b":31}},"intent":[{"k":"Definitely not","n":361},{"k":"Probably not","n":287},{"k":"Might","n":195},{"k":"Probably would","n":128},{"k":"Definitely would","n":29}],"segments":[{"segment":"Trains / fitness","n":118,"t2b":31,"trial":12,"score":60},{"segment":"Founder / side hustle","n":66,"t2b":35,"trial":12,"score":59},{"segment":"Busy professional","n":186,"t2b":18,"trial":11,"score":53},{"segment":"Busy parent","n":144,"t2b":24,"trial":11,"score":48},{"segment":"Wellness shopper","n":97,"t2b":16,"trial":16,"score":48},{"segment":"Light coffee drinker","n":90,"t2b":1,"trial":1,"score":38},{"segment":"Older coffee drinker (55+)","n":228,"t2b":6,"trial":4,"score":36},{"segment":"Student / young adult","n":71,"t2b":1,"trial":3,"score":28}],"regions":[{"region":"Northeast","n":174,"t2b":24,"score":49},{"region":"Midwest","n":202,"t2b":9,"score":43},{"region":"South","n":363,"t2b":14,"score":43},{"region":"West","n":261,"t2b":18,"score":49}],"objections":[{"k":"Price per scoop","n":416},{"k":"Few reviews / unknown brand","n":334},{"k":"Too much caffeine with my coffee","n":59},{"k":"Not tired enough to need it","n":19},{"k":"Doesn't drink coffee daily","n":15}],"draws":[{"k":"Beats my 2pm slump","n":109},{"k":"Adds to the coffee I already drink","n":48}],"choice":[{"k":"Regular coffee only","n":546},{"k":"RYZE","n":181},{"k":"Everyday Dose","n":98},{"k":"Om coffee booster","n":81},{"k":"Four Sigmatic Protein Coffee","n":80},{"k":"Power Coffee","n":14}],"packs":[{"k":"15-day","n":115},{"k":"45-day","n":42}],"channel":{"website":57,"amazon":43},"knows_brand":14,"price":[{"price":"$14.99","pps":1.0,"would_pay_pct":60,"rev_index":8.99},{"price":"$16.90","pps":1.13,"would_pay_pct":47,"rev_index":7.94},{"price":"$18.90","pps":1.26,"would_pay_pct":35,"rev_index":6.62},{"price":"$21.90","pps":1.46,"would_pay_pct":24,"rev_index":5.26},{"price":"$24.90","pps":1.66,"would_pay_pct":15,"rev_index":3.73}],"scenarios":[{"name":"As listed today","t2b":15,"trial":8,"repeat":33,"pc_choice":15,"score":45,"band":"Sellable with work"},{"name":"45-day at $44.90","t2b":16,"trial":8,"repeat":34,"pc_choice":16,"score":47,"band":"Sellable with work"},{"name":"Half-scoop guidance","t2b":16,"trial":9,"repeat":33,"pc_choice":16,"score":47,"band":"Sellable with work"},{"name":"50+ reviews (Vine)","t2b":34,"trial":17,"repeat":32,"pc_choice":76,"score":64,"band":"Buyable"},{"name":"FBA / Prime","t2b":17,"trial":9,"repeat":32,"pc_choice":17,"score":47,"band":"Sellable with work"},{"name":"All of these","t2b":38,"trial":19,"repeat":33,"pc_choice":93,"score":71,"band":"Buyable"}],"base":{"n":1000,"top2box_pct":16,"trial_pct":9,"trial_n":86,"repeat_pct":34,"over_fda_limit":408},"rob":{"t2b":{"mean":15,"lo":14,"hi":17},"trial":{"mean":8,"lo":7,"hi":9},"repeat":{"mean":36,"lo":28,"hi":43},"pc":{"mean":2,"lo":1,"hi":2}}};
+
+const allTabs = ["Overview", "Buy Box", "Competitors", "Market", "1,000 US Shoppers"];
+
+function scoreColor(v){ return v >= 60 ? C.green : v >= 40 ? C.accent : C.red; }
+
+function ScoreBanner() {
+  var u = sim.buyable.usa, w = sim.buyable.warm;
+  var parts = [["Demand", u.demand, "30%"], ["Price fit", u.price, "20%"], ["Repeat", u.repeat, "20%"], ["Trust", u.trust, "20%"], ["Caffeine fit", u.caffeine, "10%"]];
+  var best = sim.scenarios[sim.scenarios.length - 1], rev = sim.scenarios.filter(function(x){ return x.name.indexOf("reviews") >= 0; })[0];
+  return <div style={{ ...card, display: "flex", flexWrap: "wrap", gap: 20, alignItems: "center", border: "1px solid " + scoreColor(u.score) + "55" }}>
+    <div style={{ minWidth: 150 }}>
+      <div style={{ fontSize: 11, color: C.textDim, textTransform: "uppercase", letterSpacing: "0.08em", fontFamily: "monospace" }}>Buyable Score · USA</div>
+      <div style={{ display: "flex", alignItems: "baseline", gap: 6 }}><span style={{ fontSize: 54, fontWeight: 800, color: scoreColor(u.score), lineHeight: 1.05 }}>{u.score}</span><span style={{ fontSize: 14, color: C.textDim }}>/100</span></div>
+      <div style={{ fontSize: 12, fontWeight: 700, color: scoreColor(u.score) }}>{u.band.toUpperCase()}</div>
+      <div style={{ fontSize: 10, color: C.textDim, marginTop: 2 }}>range {u.range.lo}–{u.range.hi} over 50 reruns</div>
+    </div>
+    <div style={{ flex: "1 1 260px", minWidth: 0 }}>
+      {parts.map(function(p, i){ return <div key={i} style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 6, fontSize: 11 }}>
+        <span style={{ width: 82, color: C.text }}>{p[0]} <span style={{ color: C.textDim }}>{p[2]}</span></span>
+        <div style={{ flex: 1, background: C.surface, height: 7, borderRadius: 6 }}><div style={{ width: p[1] + "%", height: "100%", borderRadius: 6, background: scoreColor(p[1]) }} /></div>
+        <span style={{ width: 26, textAlign: "right", color: C.text }}>{p[1]}</span>
+      </div>; })}
+    </div>
+    <div style={{ flex: "1 1 200px", minWidth: 0, fontSize: 12, color: C.textDim, lineHeight: 1.6 }}>
+      <div><b style={{ color: scoreColor(w.score) }}>{w.score}</b> in your warm network ({w.band.toLowerCase()})</div>
+      <div><b style={{ color: scoreColor(rev.score) }}>{rev.score}</b> with 50+ Amazon reviews</div>
+      <div><b style={{ color: scoreColor(best.score) }}>{best.score}</b> with every fix combined</div>
+      <div style={{ fontSize: 10, marginTop: 4 }}>1,000 simulated US coffee drinkers. Under 40 hard to sell · 40–59 sellable with work · 60–79 buyable · 80+ easy buy</div>
+    </div>
+  </div>;
+}
+
+function Metric({ label, value, sub, trend }) {
+  return <div style={{ background: C.card, border: "1px solid " + C.border, borderRadius: 12, padding: "16px 20px", minWidth: 0 }}>
+    <div style={{ fontSize: 11, color: C.textDim, letterSpacing: "0.06em", textTransform: "uppercase", fontFamily: "monospace" }}>{label}</div>
+    <div style={{ fontSize: 24, fontWeight: 700, color: C.text, marginTop: 3 }}>{value}</div>
+    <div style={{ display: "flex", alignItems: "center", gap: 5, fontSize: 11, marginTop: 3 }}>
+      {trend ? <span style={{ color: trend === "up" ? C.green : C.red, fontWeight: 600 }}>{trend === "up" ? "+" : "-"}</span> : null}
+      <span style={{ color: C.textDim }}>{sub}</span>
+    </div>
+  </div>;
+}
+
+function RiskBar({ factor, score, label, color }) {
+  return <div style={{ marginBottom: 14 }}>
+    <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 5, fontSize: 12, gap: 8 }}>
+      <span style={{ color: C.text, fontWeight: 500 }}>{factor}</span>
+      <span style={{ color: color, fontWeight: 600, fontSize: 10, padding: "2px 7px", borderRadius: 4, background: color + "15", whiteSpace: "nowrap" }}>{label}</span>
+    </div>
+    <div style={{ background: C.surface, borderRadius: 6, height: 7, overflow: "hidden" }}>
+      <div style={{ width: score + "%", height: "100%", background: color, borderRadius: 6 }} />
+    </div>
+  </div>;
+}
+
+function TT({ active, payload, label, dollar }) {
+  if (!active || !payload || !payload.length) return null;
+  return <div style={{ background: C.card, border: "1px solid " + C.border, borderRadius: 8, padding: "9px 13px" }}>
+    <p style={{ color: C.text, fontWeight: 600, margin: 0, fontSize: 11 }}>{label}</p>
+    {payload.map(function(p, i){ return <p key={i} style={{ color: p.color || C.accent, margin: "2px 0 0", fontSize: 10 }}>{p.name + ": " + (dollar ? "$" : "") + (typeof p.value === "number" ? p.value.toLocaleString() : p.value)}</p>; })}
+  </div>;
+}
+
+function getBarColor(name) {
+  if (name.indexOf("Power Coffee") === 0) return C.accent;
+  var m = { "RYZE": C.blue, "Four Sigmatic": C.purple, "Everyday Dose": C.pink, "Caffeine Army": C.red, "Projo": C.cyan };
+  return m[name] || C.green;
+}
+const isPC = function(n){ return n.indexOf("Power Coffee") === 0; };
+
+function Table({ head, rows }) {
+  return <div className="scroll-x"><table style={{ width: "100%", minWidth: 560, borderCollapse: "collapse", fontSize: 11, color: C.text }}>
+    <thead><tr style={{ borderBottom: "1px solid " + C.border }}>{head.map(function(h){ return <th key={h} style={{ padding: "7px 8px", textAlign: "left", color: C.textDim, fontWeight: 500, fontSize: 9, textTransform: "uppercase" }}>{h}</th>; })}</tr></thead>
+    <tbody>{rows.map(function(r, i){
+      return <tr key={i} style={{ borderBottom: "1px solid " + C.border, background: r.hl ? C.accentDim : "transparent" }}>
+        {r.cells.map(function(c, j){ return <td key={j} style={{ padding: "9px 8px", fontWeight: r.hl && j === 0 ? 700 : 400, color: r.hl && j === 0 ? C.accent : (j === r.cells.length - 1 ? C.textDim : C.text), fontSize: j === r.cells.length - 1 ? 10 : 11 }}>{c}</td>; })}
+      </tr>; })}</tbody>
+  </table></div>;
+}
+
+function Note({ children }) {
+  return <div style={{ background: C.surface, border: "1px solid " + C.border, borderRadius: 12, padding: "14px 18px", marginBottom: 18, fontSize: 12, color: C.textDim, lineHeight: 1.7 }}>{children}</div>;
+}
+
+function Dashboard() {
+  const [tab, setTab] = useState("Overview");
+  const objTot = sim.objections.reduce(function(a, o){ return a + o.n; }, 0);
+
+  return (
+    <div style={{ minHeight: "100vh", background: C.bg, color: C.text }}>
+      <div className="wrap" style={{ background: C.card, borderBottom: "1px solid " + C.border, paddingTop: 22, paddingBottom: 14 }}>
+        <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", flexWrap: "wrap", gap: 10 }}>
+          <div>
+            <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 5 }}>
+              <div style={{ background: C.accent, width: 30, height: 30, borderRadius: 7, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 15, fontWeight: 800, color: C.bg }}>P</div>
+              <h1 style={{ margin: 0, fontSize: 19, fontWeight: 700, color: C.accent }}>THE POWER COFFEE</h1>
+            </div>
+            <p style={{ margin: 0, fontSize: 12, color: C.textDim }}>Buy Box & Competitive Intelligence · ASIN B0DYK75WP7</p>
+          </div>
+          <div style={{ background: C.accentDim, border: "1px solid " + C.accent + "33", borderRadius: 7, padding: "5px 12px", fontSize: 10, color: C.accent, fontFamily: "monospace" }}>Updated Nov 30, 2026</div>
+        </div>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 4, marginTop: 14 }}>
+          {allTabs.map(function(t){
+            return <button key={t} onClick={function(){ setTab(t); }} style={{
+              background: tab === t ? C.accent : "transparent", color: tab === t ? C.bg : C.textDim,
+              border: tab === t ? "1px solid " + C.accent : "1px solid " + C.border, borderRadius: 7,
+              padding: "6px 14px", fontSize: 11, fontWeight: 600, cursor: "pointer" }}>{t}</button>;
+          })}
+        </div>
+      </div>
+
+      <div className="wrap" style={{ paddingTop: 18, paddingBottom: 28, maxWidth: 1180 }}>
+        <ScoreBanner />
+
+        {tab === "Overview" && <div>
+          <div style={grid(165)}>
+            <Metric label="15-day bag" value="$18.90" sub="15 scoops · $1.26/scoop" />
+            <Metric label="45-day pack" value="$49.90" sub="45 scoops · $1.11/scoop" trend="up" />
+            <Metric label="Rating" value="3.9 ★" sub="5 reviews on Amazon" trend="down" />
+            <Metric label="Sales, all channels" value="~37 bags/mo" sub="≈ $700/mo, website + Amazon" />
+            <Metric label="Buy Box" value="100%" sub="single seller (you)" trend="up" />
+          </div>
+
+          <Note><b style={{ color: C.text }}>What changed in this update:</b> the product is now 15 scoops per bag at $18.90 ($1.26/scoop), not 10 at $18.99. A scoop has ~175 mg of natural caffeine, not ~290 mg. The 45-day pack ($49.90, $1.11/scoop) is added. Sales now count the website too (~300 bags Dec 2025–Aug 2026). The Amazon BSR and unit figures come from the earlier snapshot. Amazon blocked a fresh check on Nov 30, so verify them in Seller Central.</Note>
+
+          <div style={card}>
+            <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600 }}>Estimated monthly sales, units</h3>
+            <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>Competitors: BSR-to-sales estimates on Amazon US. Power Coffee: real bags across all channels, plus the Amazon estimate. Log scale.</p>
+            <ResponsiveContainer width="100%" height={250}>
+              <BarChart data={salesCompData} margin={{ top: 5, right: 10, left: 0, bottom: 5 }}>
+                <CartesianGrid strokeDasharray="3 3" stroke={C.border} />
+                <XAxis dataKey="name" tick={{ fill: C.textDim, fontSize: 9 }} angle={-20} textAnchor="end" height={70} interval={0} />
+                <YAxis scale="log" domain={[1, 100000]} allowDataOverflow tick={{ fill: C.textDim, fontSize: 9 }} tickFormatter={function(v){ return v >= 1000 ? (v/1000).toFixed(0) + "K" : v; }} />
+                <Tooltip content={<TT />} />
+                <Bar isAnimationActive={false} dataKey="sales" name="Units/Month" radius={[5, 5, 0, 0]}>
+                  {salesCompData.map(function(e, i){ return <Cell key={i} fill={getBarColor(e.name)} fillOpacity={isPC(e.name) ? 1 : 0.55} />; })}
+                </Bar>
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+
+          <div style={card}>
+            <h3 style={{ margin: "0 0 10px", fontSize: 14, fontWeight: 600 }}>Sales and revenue comparison</h3>
+            <Table head={["Brand", "BSR", "Units/Mo", "Price", "Rev/Mo", "Reviews", "Note"]} rows={[
+              { cells: ["RYZE", "#550", "~65,000", "$44.99 ($27 on BF promo)", "~$2.9M", "16.8K", "$74.3M + Target"] },
+              { cells: ["MUD/WTR", "#2,000", "~2,800", "$50.00 (43% off winter sale)", "~$140K", "6.2K", "~$47M (DTC)"] },
+              { cells: ["Four Sigmatic", "#1,050", "~5,200", "$12.05 · Protein Coffee $21 (new)", "~$63K", "21.5K", "~$40M est"] },
+              { cells: ["Everyday Dose", "#1,600", "~4,000", "$14.99", "~$60K", "5.1K", "~$35M est"] },
+              { cells: ["Caffeine Army", "#72K", "~140", "$24.99", "~$3.5K", "320", "R$161M BR + US"] },
+              { cells: ["Projo", "#105K", "~55", "$14.99", "~$825", "110", "N/A"] },
+              { hl: true, cells: ["Power Coffee", "#600K (old snapshot)", "~3 Amazon · ~37 total", "$18.90 · 45-day $49.90", "~$57 Amazon · ~$700 total", "5", "Most sales via website + network"] },
+            ]} />
+          </div>
+
+          <div style={card}>
+            <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600 }}>Price per serving</h3>
+            <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>List prices. Power Coffee 15-day bag shown; the 45-day pack is $1.11.</p>
+            <ResponsiveContainer width="100%" height={230}>
+              <BarChart data={competitors} margin={{ top: 5, right: 10, left: 0, bottom: 5 }}>
+                <CartesianGrid strokeDasharray="3 3" stroke={C.border} />
+                <XAxis dataKey="name" tick={{ fill: C.textDim, fontSize: 9 }} angle={-20} textAnchor="end" height={60} interval={0} />
+                <YAxis tick={{ fill: C.textDim, fontSize: 9 }} domain={[0, 2]} tickFormatter={function(v){ return "$" + v.toFixed(2); }} />
+                <Tooltip content={<TT dollar={true} />} />
+                <Bar isAnimationActive={false} dataKey="price" name="$/Serving" radius={[5, 5, 0, 0]}>{competitors.map(function(e, i){ return <Cell key={i} fill={e.color} fillOpacity={e.name === "Power Coffee" ? 1 : 0.55} />; })}</Bar>
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+
+          <div style={card}>
+            <h3 style={{ margin: "0 0 12px", fontSize: 14, fontWeight: 600 }}>Top priorities (next 30 days)</h3>
+            {[
+              { p: "HIGH", a: "Amazon Vine + ask past buyers for reviews", d: "Reviews are now the #1 reason shoppers say no. Across 1,000 US shoppers, 50+ reviews lifts would-buy from 15% to 34% and the Buyable Score from 45 to 64.", c: C.red },
+              { p: "HIGH", a: "Put the 45-day pack on Amazon", d: "Price is the #1 objection nationally. At $1.11/scoop it's below RYZE and Everyday Dose list prices and closer to the ~$1 most US shoppers will pay.", c: C.red },
+              { p: "MED", a: "Half-scoop guidance on the listing", d: "About 4 in 10 US shoppers would pass 400 mg/day with their own coffee. Say “start with half a scoop”.", c: C.orange },
+              { p: "MED", a: "Switch to FBA (Prime badge)", d: "Helps Buy Box defense and cold Amazon trust. It's a small lift alone, so do it after reviews.", c: C.orange },
+              { p: "MED", a: "Title, keywords and A+ content", d: "“coffee booster: add to your coffee”, 175 mg natural caffeine, taurine, ginkgo, matcha, sugar-free, Illuminate Labs certified.", c: C.orange },
+            ].map(function(x, i){
+              return <div key={i} style={{ display: "flex", gap: 10, padding: "9px 0", borderBottom: i < 4 ? "1px solid " + C.border : "none", alignItems: "flex-start" }}>
+                <span style={{ fontSize: 9, fontWeight: 700, color: x.c, background: x.c + "15", padding: "2px 6px", borderRadius: 4, fontFamily: "monospace", minWidth: 38, textAlign: "center", marginTop: 2 }}>{x.p}</span>
+                <div style={{ minWidth: 0 }}><div style={{ fontWeight: 600, fontSize: 12, color: C.text }}>{x.a}</div><div style={{ fontSize: 11, color: C.textDim, lineHeight: 1.5 }}>{x.d}</div></div>
+              </div>;
+            })}
+          </div>
+        </div>}
+
+        {tab === "Buy Box" && <div>
+          <div style={{ ...card, textAlign: "center", padding: 26 }}>
+            <div style={{ fontSize: 11, color: C.textDim, textTransform: "uppercase", letterSpacing: "0.1em", fontFamily: "monospace" }}>Buy Box Health Score</div>
+            <div style={{ fontSize: 60, fontWeight: 700, color: C.orange, lineHeight: 1, margin: "6px 0" }}>50</div>
+            <div style={{ fontSize: 12, color: C.orange, fontWeight: 600 }}>NEEDS IMPROVEMENT (up from 47)</div>
+            <p style={{ fontSize: 12, color: C.textDim, maxWidth: 480, margin: "8px auto 0", lineHeight: 1.6 }}>You own the Buy Box because you are the only seller. The price is now competitive at $1.26/scoop, so reviews and velocity are what hold the score down.</p>
+          </div>
+          <div style={card}>
+            <h3 style={{ margin: "0 0 16px", fontSize: 14, fontWeight: 600 }}>Risk assessment</h3>
+            {buyBoxRisks.map(function(r, i){ return <RiskBar key={i} {...r} />; })}
+          </div>
+          <div style={grid(260)}>
+            <div style={{ background: C.green + "0d", border: "1px solid " + C.green + "33", borderRadius: 12, padding: 18 }}>
+              <h4 style={{ margin: "0 0 8px", color: C.green, fontSize: 12 }}>Working</h4>
+              <ul style={{ margin: 0, padding: "0 0 0 16px", fontSize: 12, color: C.textDim, lineHeight: 1.9 }}>
+                <li>Single seller, no hijackers</li>
+                <li>$1.26/scoop ($1.11 on the 45-day pack), below RYZE and Everyday Dose list prices</li>
+                <li>Formula reviewed by Illuminate Labs</li>
+                <li>Sugar-free, lactose-free, 11 ingredients, no mushrooms</li>
+                <li>Adds to the coffee people already drink</li>
+              </ul>
+            </div>
+            <div style={{ background: C.red + "0d", border: "1px solid " + C.red + "33", borderRadius: 12, padding: 18 }}>
+              <h4 style={{ margin: "0 0 8px", color: C.red, fontSize: 12 }}>Fix now</h4>
+              <ul style={{ margin: 0, padding: "0 0 0 16px", fontSize: 12, color: C.textDim, lineHeight: 1.9 }}>
+                <li>5 reviews, need 25–50+</li>
+                <li>FBM (earlier analysis): check, then move to FBA</li>
+                <li>BSR ~#600K, needs PPC velocity</li>
+                <li>45-day pack not on Amazon yet (check)</li>
+                <li>RYZE at $27/bag through December; Four Sigmatic and Javvy launched protein coffees</li>
+              </ul>
+            </div>
+          </div>
+        </div>}
+
+        {tab === "Competitors" && <div>
+          <div style={card}>
+            <h3 style={{ margin: "0 0 16px", fontSize: 14, fontWeight: 600 }}>Competitive radar</h3>
+            <ResponsiveContainer width="100%" height={300}>
+              <RadarChart data={radarData} outerRadius="70%"><PolarGrid stroke={C.border} /><PolarAngleAxis dataKey="metric" tick={{ fill: C.textDim, fontSize: 9 }} /><PolarRadiusAxis domain={[0, 100]} tick={false} axisLine={false} />
+                <Radar isAnimationActive={false} name="Power Coffee" dataKey="PowerCoffee" stroke={C.accent} fill={C.accent} fillOpacity={0.15} strokeWidth={2} />
+                <Radar isAnimationActive={false} name="Caffeine Army" dataKey="CaffeineArmy" stroke={C.red} fill={C.red} fillOpacity={0.05} strokeWidth={1.5} />
+                <Radar isAnimationActive={false} name="Four Sigmatic" dataKey="FourSigmatic" stroke={C.purple} fill={C.purple} fillOpacity={0.05} strokeWidth={1.5} />
+                <Radar isAnimationActive={false} name="RYZE" dataKey="RYZE" stroke={C.blue} fill={C.blue} fillOpacity={0.05} strokeWidth={1.5} />
+                <Legend wrapperStyle={{ fontSize: 10 }} />
+              </RadarChart>
+            </ResponsiveContainer>
+          </div>
+          <div style={card}>
+            <h3 style={{ margin: "0 0 16px", fontSize: 14, fontWeight: 600 }}>Review count gap (log scale)</h3>
+            <ResponsiveContainer width="100%" height={220}>
+              <BarChart data={reviewComps} margin={{ top: 5, right: 10, left: 0, bottom: 5 }}>
+                <CartesianGrid strokeDasharray="3 3" stroke={C.border} />
+                <XAxis dataKey="name" tick={{ fill: C.textDim, fontSize: 9 }} angle={-20} textAnchor="end" height={60} interval={0} />
+                <YAxis scale="log" domain={[1, 100000]} tick={{ fill: C.textDim, fontSize: 9 }} tickFormatter={function(v){ return v >= 1000 ? (v/1000).toFixed(0) + "K" : v; }} />
+                <Tooltip content={<TT />} />
+                <Bar isAnimationActive={false} dataKey="reviews" name="Reviews" radius={[5, 5, 0, 0]}>{reviewComps.map(function(e, i){ return <Cell key={i} fill={e.color} fillOpacity={e.name === "Power Coffee" ? 1 : 0.55} />; })}</Bar>
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+          <div style={card}>
+            <h3 style={{ margin: "0 0 12px", fontSize: 14, fontWeight: 600 }}>Full comparison</h3>
+            <Table head={["Brand", "$/Srv", "Srvs", "Rating", "Reviews", "Key differentiator"]} rows={[
+              { hl: true, cells: ["Power Coffee", "$1.26 ($1.11 45-day)", "15", "3.9", "5", "Coffee booster: ~175 mg natural caffeine, taurine 2.1 g, ginkgo, matcha; sugar- & lactose-free; Illuminate Labs reviewed"] },
+              { cells: ["Om coffee booster", "$0.83", "–", "–", "–", "Mushroom booster, launched Oct 2026, same add-to-your-coffee angle"] },
+              { cells: ["Caffeine Army", "$1.14", "22", "4.3", "320", "Extended-release caffeine, taurine, B vitamins"] },
+              { cells: ["Four Sigmatic", "$1.21", "10", "4.5", "21.5K", "OG mushroom coffee; new Protein Coffee at $21 (Nov 2026)"] },
+              { cells: ["RYZE", "$1.50", "30", "4.1", "16.8K", "6 mushrooms, Target; $27/bag BF promo extended"] },
+              { cells: ["MUD/WTR", "$1.50", "30", "4.0", "6.2K", "Chai-style, low caffeine; 43% off winter sale"] },
+              { cells: ["Everyday Dose", "$1.50", "30", "4.4", "5.1K", "Collagen + mushrooms"] },
+              { cells: ["Projo", "$1.25", "12", "4.1", "110", "Protein coffee, collagen-based"] },
+            ]} />
+          </div>
+        </div>}
+
+        {tab === "Market" && <div>
+          <div style={grid(165)}>
+            <Metric label="Global (2026)" value="$4.98B" sub="Functional coffee" trend="up" />
+            <Metric label="USA (2026, est.)" value="$3.42B" sub="68.6% global share" trend="up" />
+            <Metric label="USA (2031, est.)" value="$5.82B" sub="11.2% CAGR" trend="up" />
+            <Metric label="Focus/Cognitive CAGR" value="12.1%" sub="Fastest segment" trend="up" />
+          </div>
+
+          <div style={card}>
+            <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600 }}>USA functional coffee market + nootropic TAM</h3>
+            <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>Global figures from Mordor Intelligence (2026 edition) × 68.6% North America share.</p>
+            <ResponsiveContainer width="100%" height={260}>
+              <ComposedChart data={usaMarket} margin={{ top: 10, right: 10, left: 0, bottom: 5 }}>
+                <defs>
+                  <linearGradient id="usG" x1="0" y1="0" x2="0" y2="1"><stop offset="5%" stopColor={C.blue} stopOpacity={0.22} /><stop offset="95%" stopColor={C.blue} stopOpacity={0} /></linearGradient>
+                  <linearGradient id="tamG" x1="0" y1="0" x2="0" y2="1"><stop offset="5%" stopColor={C.accent} stopOpacity={0.28} /><stop offset="95%" stopColor={C.accent} stopOpacity={0} /></linearGradient>
+                </defs>
+                <CartesianGrid strokeDasharray="3 3" stroke={C.border} />
+                <XAxis dataKey="year" tick={{ fill: C.textDim, fontSize: 11 }} />
+                <YAxis tick={{ fill: C.textDim, fontSize: 10 }} tickFormatter={function(v){ return "$" + v + "B"; }} domain={[0, 6]} />
+                <Tooltip content={<TT dollar={true} />} />
+                <Area isAnimationActive={false} type="monotone" dataKey="market" name="USA Total ($B)" stroke={C.blue} fill="url(#usG)" strokeWidth={2} dot={{ fill: C.blue, r: 3 }} />
+                <Area isAnimationActive={false} type="monotone" dataKey="tam" name="Nootropic TAM ($B)" stroke={C.accent} fill="url(#tamG)" strokeWidth={2.5} dot={{ fill: C.accent, r: 4 }} />
+                <Legend wrapperStyle={{ fontSize: 10 }} />
+              </ComposedChart>
+            </ResponsiveContainer>
+          </div>
+
+          <div style={{ ...card, background: C.accentDim, border: "1px solid " + C.accent + "33" }}>
+            <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600, color: C.accent }}>Power Coffee revenue projection, Dec 2026 – Nov 2027</h3>
+            <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>Starts from today's ~$700/mo (website + Amazon). These are growth assumptions, not forecasts: conservative +4%/mo (organic only), moderate +12%/mo (Vine reviews + FBA + 45-day pack on Amazon + small PPC), aggressive +22%/mo (all of that plus influencers, LinkedIn gifting and Subscribe & Save).</p>
+            <ResponsiveContainer width="100%" height={260}>
+              <AreaChart data={pcGrowth} margin={{ top: 10, right: 10, left: 5, bottom: 5 }}>
+                <defs><linearGradient id="aG" x1="0" y1="0" x2="0" y2="1"><stop offset="5%" stopColor={C.accent} stopOpacity={0.18} /><stop offset="95%" stopColor={C.accent} stopOpacity={0} /></linearGradient></defs>
+                <CartesianGrid strokeDasharray="3 3" stroke={C.border} />
+                <XAxis dataKey="month" tick={{ fill: C.textDim, fontSize: 11 }} />
+                <YAxis tick={{ fill: C.textDim, fontSize: 10 }} tickFormatter={function(v){ return v >= 1000 ? "$" + (v/1000).toFixed(1) + "K" : "$" + v; }} />
+                <Tooltip content={<TT dollar={true} />} />
+                <Area isAnimationActive={false} type="monotone" dataKey="conservative" name="Conservative" stroke={C.textDim} fill="none" strokeWidth={1.5} strokeDasharray="4 4" dot={false} />
+                <Area isAnimationActive={false} type="monotone" dataKey="moderate" name="Moderate" stroke={C.blue} fill="none" strokeWidth={2} dot={false} />
+                <Area isAnimationActive={false} type="monotone" dataKey="aggressive" name="Aggressive" stroke={C.accent} fill="url(#aG)" strokeWidth={2.5} dot={{ fill: C.accent, r: 3 }} />
+                <Legend wrapperStyle={{ fontSize: 10 }} />
+              </AreaChart>
+            </ResponsiveContainer>
+            <div style={{ ...grid(150), marginTop: 16, marginBottom: 0 }}>
+              {[
+                { label: "Conservative", rev: "~$1,080/mo by Nov", annual: "~$10.5K over 12 mo", color: C.textDim },
+                { label: "Moderate", rev: "~$2,435/mo by Nov", annual: "~$16.9K over 12 mo", color: C.blue },
+                { label: "Aggressive", rev: "~$6,240/mo by Nov", annual: "~$31.4K over 12 mo", color: C.accent },
+              ].map(function(s, i){
+                return <div key={i} style={{ background: C.card, border: "1px solid " + C.border, borderRadius: 8, padding: "14px 16px" }}>
+                  <div style={{ fontSize: 10, color: s.color, fontWeight: 700, textTransform: "uppercase", fontFamily: "monospace" }}>{s.label}</div>
+                  <div style={{ fontSize: 17, fontWeight: 700, color: C.text, margin: "4px 0 2px" }}>{s.rev}</div>
+                  <div style={{ fontSize: 12, color: C.textDim }}>{s.annual}</div>
+                </div>;
+              })}
+            </div>
+          </div>
+
+          <div style={grid(300)}>
+            <div style={{ ...card, marginBottom: 0 }}>
+              <h3 style={{ margin: "0 0 14px", fontSize: 13, fontWeight: 600 }}>Est. online market share</h3>
+              <ResponsiveContainer width="100%" height={230}>
+                <PieChart><Pie isAnimationActive={false} data={marketShare} cx="50%" cy="45%" outerRadius={80} innerRadius={45} dataKey="value" paddingAngle={2}>{marketShare.map(function(e, i){ return <Cell key={i} fill={e.color} />; })}</Pie><Tooltip content={<TT />} /><Legend wrapperStyle={{ fontSize: 10 }} /></PieChart>
+              </ResponsiveContainer>
+            </div>
+            <div style={{ ...card, marginBottom: 0 }}>
+              <h3 style={{ margin: "0 0 14px", fontSize: 13, fontWeight: 600 }}>Key USA signals</h3>
+              {[
+                { s: "Nov '26", d: "Four Sigmatic launched Protein Coffee ($21); Javvy and JAVI launched protein-coffee lines (Nov 23–25)" },
+                { s: "$27", d: "RYZE single bag, 46% off, Black Friday extended through December" },
+                { s: "$0.83", d: "per cup: Om Mushrooms coffee booster (Oct 2026), same add-to-your-coffee angle" },
+                { s: "12.1%", d: "Focus/cognitive coffee CAGR 2026–2031 (Mordor)" },
+                { s: "67%", d: "US adults drink coffee daily (20-year high)" },
+                { s: "$74.3M", d: "RYZE annual revenue + Target national launch" },
+              ].map(function(x, i){
+                return <div key={i} style={{ display: "flex", gap: 10, padding: "8px 0", borderBottom: i < 5 ? "1px solid " + C.border : "none", alignItems: "baseline" }}>
+                  <span style={{ fontSize: 13, fontWeight: 700, color: C.accent, minWidth: 64, textAlign: "right" }}>{x.s}</span>
+                  <span style={{ fontSize: 11, color: C.textDim, lineHeight: 1.4 }}>{x.d}</span>
+                </div>;
+              })}
+            </div>
+          </div>
+          <div style={{ height: 18 }} />
+
+          <div style={{ background: C.red + "0d", border: "1px solid " + C.red + "33", borderRadius: 12, padding: 20 }}>
+            <h3 style={{ margin: "0 0 10px", fontSize: 13, fontWeight: 600, color: C.red }}>Caffeine Army: your closest comparable</h3>
+            <p style={{ margin: "0 0 12px", fontSize: 12, color: C.textDim, lineHeight: 1.7 }}>
+              Brazilian-origin, R$161M+ revenue in Brazil, 2M+ units sold, now in the US via its own site and Amazon at $24.99+. Its stack (extended-release caffeine, taurine, B vitamins) is closest to yours. Your edge is the coffee-booster format, a clean 11-ingredient label at $1.11–$1.26 a scoop, and the community you already sell to.
+            </p>
+          </div>
+        </div>}
+
+        {tab === "1,000 US Shoppers" && <div>
+          <Note><b style={{ color: C.text }}>What this is:</b> 1,000 synthetic shoppers spread across the whole USA. They are adults who drink coffee at least weekly, weighted by Census region (South 38%, West 24%, Midwest 21%, Northeast 17%) and split into eight shopper types. Each has their own coffee habit, caffeine sensitivity, budget per scoop, 2pm fatigue, reliance on reviews and channel. Only about 1 in 70 already knows the brand, mostly in the Northeast. They are shown Power Coffee as it is sold today: $18.90 for 15 scoops (or $49.90 for 45), ~175 mg caffeine on top of their own coffee, and 5 Amazon reviews. The repeat rate is tuned to your real ~35%. Your warm network (today's real buyers) runs as a second group for comparison. It is a model, not a survey. The script is sim_1000.py in the same folder.</Note>
+
+          <div style={grid(165)}>
+            <Metric label="Would buy (top-2 box)" value={sim.rob.t2b.mean + "%"} sub={"range " + sim.rob.t2b.lo + "–" + sim.rob.t2b.hi + "% · warm network " + sim.buyable.warm.t2b + "%"} />
+            <Metric label="Expected trial" value={sim.rob.trial.mean + "%"} sub={"≈ " + sim.rob.trial.mean * 10 + " of 1,000 actually buy"} />
+            <Metric label="Repeat after first bag" value={sim.rob.repeat.mean + "%"} sub={"range " + sim.rob.repeat.lo + "–" + sim.rob.repeat.hi + "% · real: ~35%"} />
+            <Metric label="Over 400 mg/day" value={Math.round(100 * sim.base.over_fda_limit / sim.base.n) + "%"} sub="175 mg + their own coffee" trend="down" />
+            <Metric label="Buyers' channel" value={sim.channel.website + "% site"} sub={sim.channel.amazon + "% Amazon"} />
+          </div>
+
+          <div style={grid(320)}>
+            <div style={{ ...card, marginBottom: 0 }}>
+              <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600 }}>Buyable Score by shopper type</h3>
+              <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>0–100. Green 60+ buyable, amber 40–59 sellable with work, red under 40</p>
+              <ResponsiveContainer width="100%" height={290}>
+                <BarChart data={sim.segments} layout="vertical" margin={{ top: 0, right: 30, left: 10, bottom: 0 }}>
+                  <CartesianGrid strokeDasharray="3 3" stroke={C.border} horizontal={false} />
+                  <XAxis type="number" domain={[0, 100]} tick={{ fill: C.textDim, fontSize: 10 }} />
+                  <YAxis type="category" dataKey="segment" tick={{ fill: C.text, fontSize: 9 }} width={130} interval={0} />
+                  <Tooltip content={<TT />} />
+                  <Bar isAnimationActive={false} dataKey="score" name="Buyable Score" radius={[0, 4, 4, 0]} label={{ position: "right", fill: C.text, fontSize: 10 }}>
+                    {sim.segments.map(function(e, i){ return <Cell key={i} fill={scoreColor(e.score)} />; })}
+                  </Bar>
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+            <div style={{ ...card, marginBottom: 0 }}>
+              <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600 }}>By region</h3>
+              <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>Buyable Score and % who would buy</p>
+              {sim.regions.map(function(r, i){
+                return <div key={i} style={{ display: "flex", alignItems: "center", gap: 12, padding: "10px 0", borderBottom: i < sim.regions.length - 1 ? "1px solid " + C.border : "none" }}>
+                  <div style={{ fontSize: 22, fontWeight: 700, color: scoreColor(r.score), minWidth: 44 }}>{r.score}</div>
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div style={{ fontSize: 12, fontWeight: 600 }}>{r.region} <span style={{ color: C.textDim, fontWeight: 400 }}>· {r.n} shoppers</span></div>
+                    <div style={{ fontSize: 11, color: C.textDim }}>{r.t2b}% would buy</div>
+                  </div>
+                </div>;
+              })}
+              <p style={{ fontSize: 11, color: C.textDim, lineHeight: 1.6, margin: "12px 0 0" }}>The Northeast is ahead because that's where people already know you. The West is ahead on budget and wellness interest. The South and Midwest are more price-sensitive.</p>
+            </div>
+          </div>
+          <div style={{ height: 18 }} />
+
+          <div style={grid(320)}>
+            <div style={{ ...card, marginBottom: 0 }}>
+              <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600 }}>Purchase intent</h3>
+              <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>Number of the 1,000 US shoppers giving each answer</p>
+              <ResponsiveContainer width="100%" height={230}>
+                <BarChart data={sim.intent} margin={{ top: 5, right: 10, left: -10, bottom: 5 }}>
+                  <CartesianGrid strokeDasharray="3 3" stroke={C.border} vertical={false} />
+                  <XAxis dataKey="k" tick={{ fill: C.textDim, fontSize: 9 }} interval={0} />
+                  <YAxis tick={{ fill: C.textDim, fontSize: 10 }} />
+                  <Tooltip content={<TT />} />
+                  <Bar isAnimationActive={false} dataKey="n" name="Shoppers" radius={[4, 4, 0, 0]}>
+                    {sim.intent.map(function(e, i){ return <Cell key={i} fill={i >= 3 ? C.accent : C.textDim} fillOpacity={i >= 3 ? 1 : 0.45} />; })}
+                  </Bar>
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+            <div style={{ ...card, marginBottom: 0 }}>
+              <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600 }}>Who wants it most</h3>
+              <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>% who would "probably" or "definitely" buy, by shopper type</p>
+              <ResponsiveContainer width="100%" height={260}>
+                <BarChart data={sim.segments} layout="vertical" margin={{ top: 0, right: 20, left: 10, bottom: 0 }}>
+                  <CartesianGrid strokeDasharray="3 3" stroke={C.border} horizontal={false} />
+                  <XAxis type="number" domain={[0, 50]} tick={{ fill: C.textDim, fontSize: 10 }} tickFormatter={function(v){ return v + "%"; }} />
+                  <YAxis type="category" dataKey="segment" tick={{ fill: C.text, fontSize: 9 }} width={130} interval={0} />
+                  <Tooltip content={<TT />} />
+                  <Bar isAnimationActive={false} dataKey="t2b" name="Would buy %" radius={[0, 4, 4, 0]} fill={C.accent} />
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+          <div style={{ height: 18 }} />
+
+          <div style={grid(320)}>
+            <div style={{ ...card, marginBottom: 0 }}>
+              <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600 }}>Why people say no</h3>
+              <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>Biggest single objection among the {objTot} who would not buy</p>
+              {sim.objections.map(function(o, i){
+                var pct = Math.round(100 * o.n / objTot);
+                return <div key={i} style={{ marginBottom: 12 }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", fontSize: 12, marginBottom: 4, gap: 8 }}><span>{o.k}</span><span style={{ color: C.textDim, whiteSpace: "nowrap" }}>{o.n} ({pct}%)</span></div>
+                  <div style={{ background: C.surface, borderRadius: 6, height: 7 }}><div style={{ width: pct + "%", height: "100%", background: i === 0 ? C.red : i === 1 ? C.orange : C.textDim, borderRadius: 6 }} /></div>
+                </div>;
+              })}
+              <h3 style={{ margin: "18px 0 10px", fontSize: 13, fontWeight: 600, color: C.green }}>Why buyers say yes</h3>
+              {sim.draws.map(function(o, i){ return <div key={i} style={{ fontSize: 12, color: C.textDim, padding: "3px 0" }}><span style={{ color: C.text, fontWeight: 600 }}>{o.n}</span> · {o.k}</div>; })}
+              <h3 style={{ margin: "18px 0 10px", fontSize: 13, fontWeight: 600 }}>Pack they'd pick</h3>
+              {sim.packs.map(function(o, i){ return <div key={i} style={{ fontSize: 12, color: C.textDim, padding: "3px 0" }}><span style={{ color: C.text, fontWeight: 600 }}>{o.n}</span> · {o.k} {o.k === "45-day" ? "($49.90)" : "($18.90)"}</div>; })}
+            </div>
+            <div style={{ ...card, marginBottom: 0 }}>
+              <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600 }}>What they'd pick side by side</h3>
+              <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>Each shopper's first choice. Plain coffee is the real competitor.</p>
+              <ResponsiveContainer width="100%" height={280}>
+                <BarChart data={sim.choice} margin={{ top: 5, right: 10, left: -10, bottom: 5 }}>
+                  <CartesianGrid strokeDasharray="3 3" stroke={C.border} vertical={false} />
+                  <XAxis dataKey="k" tick={{ fill: C.textDim, fontSize: 9 }} interval={0} angle={-20} textAnchor="end" height={70} />
+                  <YAxis tick={{ fill: C.textDim, fontSize: 10 }} />
+                  <Tooltip content={<TT />} />
+                  <Bar isAnimationActive={false} dataKey="n" name="Shoppers" radius={[4, 4, 0, 0]}>
+                    {sim.choice.map(function(e, i){ return <Cell key={i} fill={e.k === "Power Coffee" ? C.accent : C.blue} fillOpacity={e.k === "Power Coffee" ? 1 : 0.5} />; })}
+                  </Bar>
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+          <div style={{ height: 18 }} />
+
+          <div style={grid(320)}>
+            <div style={{ ...card, marginBottom: 0, background: C.accentDim, border: "1px solid " + C.accent + "33" }}>
+              <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600, color: C.accent }}>What moves the Buyable Score</h3>
+              <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>The same 1,000 US shoppers, only the offer changes (average of 10 reruns)</p>
+              <ResponsiveContainer width="100%" height={250}>
+                <BarChart data={sim.scenarios} margin={{ top: 15, right: 10, left: -10, bottom: 5 }}>
+                  <CartesianGrid strokeDasharray="3 3" stroke={C.border} vertical={false} />
+                  <XAxis dataKey="name" tick={{ fill: C.textDim, fontSize: 9 }} interval={0} angle={-20} textAnchor="end" height={70} />
+                  <YAxis tick={{ fill: C.textDim, fontSize: 10 }} domain={[0, 100]} />
+                  <Tooltip content={<TT />} />
+                  <Bar isAnimationActive={false} dataKey="score" name="Buyable Score" radius={[4, 4, 0, 0]} label={{ position: "top", fill: C.text, fontSize: 10 }}>
+                    {sim.scenarios.map(function(e, i){ return <Cell key={i} fill={scoreColor(e.score)} />; })}
+                  </Bar>
+                </BarChart>
+              </ResponsiveContainer>
+              <div className="scroll-x"><table style={{ width: "100%", minWidth: 300, borderCollapse: "collapse", fontSize: 11, marginTop: 8 }}>
+                <thead><tr>{["Offer", "Would buy", "Score"].map(function(h){ return <th key={h} style={{ textAlign: "left", color: C.textDim, fontWeight: 500, fontSize: 9, textTransform: "uppercase", padding: "4px 6px" }}>{h}</th>; })}</tr></thead>
+                <tbody>{sim.scenarios.map(function(s, i){ return <tr key={i} style={{ borderTop: "1px solid " + C.border }}><td style={{ padding: "5px 6px" }}>{s.name}</td><td style={{ padding: "5px 6px" }}>{s.t2b}%</td><td style={{ padding: "5px 6px", color: scoreColor(s.score), fontWeight: 700 }}>{s.score} · {s.band}</td></tr>; })}</tbody>
+              </table></div>
+            </div>
+            <div style={{ ...card, marginBottom: 0 }}>
+              <h3 style={{ margin: "0 0 3px", fontSize: 14, fontWeight: 600 }}>Price sensitivity (15-scoop bag)</h3>
+              <p style={{ margin: "0 0 14px", fontSize: 11, color: C.textDim }}>% of US shoppers whose budget per scoop covers the price</p>
+              <ResponsiveContainer width="100%" height={250}>
+                <ComposedChart data={sim.price} margin={{ top: 5, right: 10, left: -10, bottom: 5 }}>
+                  <CartesianGrid strokeDasharray="3 3" stroke={C.border} vertical={false} />
+                  <XAxis dataKey="price" tick={{ fill: C.textDim, fontSize: 10 }} />
+                  <YAxis tick={{ fill: C.textDim, fontSize: 10 }} tickFormatter={function(v){ return v + "%"; }} />
+                  <Tooltip content={<TT />} />
+                  <Bar isAnimationActive={false} dataKey="would_pay_pct" name="Would pay %" radius={[4, 4, 0, 0]}>
+                    {sim.price.map(function(e, i){ return <Cell key={i} fill={e.price === "$18.90" ? C.accent : C.blue} fillOpacity={e.price === "$18.90" ? 1 : 0.5} />; })}
+                  </Bar>
+                </ComposedChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+          <div style={{ height: 18 }} />
+
+          <div style={card}>
+            <h3 style={{ margin: "0 0 10px", fontSize: 14, fontWeight: 600 }}>Verdict</h3>
+            <div style={{ fontSize: 12, color: C.textDim, lineHeight: 1.8 }}>
+              <p style={{ margin: "0 0 8px" }}><b style={{ color: C.orange }}>Nationally, Power Coffee is "sellable with work" (46/100).</b> Among strangers across the US, only about 15% would buy, against 31% in your warm network (score 60). The product isn't what holds it back. Strangers have never heard of you and see 5 reviews. Once people try it, the repeat rate holds at ~35%, which is the strongest part of the score.</p>
+              <p style={{ margin: "0 0 8px" }}><b style={{ color: C.red }}>Price is the #1 objection nationally (416), then reviews (334).</b> Only 35% of US coffee drinkers budget $1.26 a scoop, versus about half in your network. That's why the 45-day pack ($1.11) and a clear "about $1 a morning" message matter more outside Massachusetts. 55% would just keep drinking plain coffee.</p>
+              <p style={{ margin: "0 0 8px" }}><b style={{ color: C.green }}>Reviews are what make it buyable.</b> With 50+ reviews the national score goes from 45 to 64 ("buyable") and would-buy more than doubles (15% → 34%). With everything combined (reviews, FBA, half-scoop guidance, 45-day pack at $44.90) it reaches 71. Each of the other fixes alone adds only about 2 points.</p>
+              <p style={{ margin: 0 }}><b style={{ color: C.accent }}>Where to aim outside your network:</b> people who train (score 60) and founders and side hustlers (59), then busy professionals (53). Start in the Northeast and the West. Skip 55+ drinkers, light drinkers and students in paid ads (scores 28–38).</p>
+            </div>
+          </div>
+        </div>}
+      </div>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<Dashboard />);
+</script>

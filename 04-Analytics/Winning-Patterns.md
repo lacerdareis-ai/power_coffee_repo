@@ -57,6 +57,8 @@
 | "Still [bad habit] at [time]?" direct-address hook | "STILL CRASHING AT 2PM?" / "STILL ADDING A SECOND CUP AT 3PM?" | Second-person present-tense question puts reader inside a habit they recognize immediately; used twice this week across P1 and P6 pillars, suggesting a repeatable template worth tracking once IG data returns. | Nov 2026 |
 | Hour-by-hour day-collapse structure | "5:30 AM: the alarm wins. 12:30 PM: lunch on the go. 2pm: the slump. 6:30 PM: home on empty." | Maps the full day's decline instead of one moment — gives carousel/LinkedIn copy a built-in swipe/scroll structure and reinforces "day falls apart" language from brand mission without naming product until the end. | Nov 27, 2026 |
 | Third-person named social proof as hook | "Your energy quits before you do. ... That's Renata, not us." | Attributes the problem-statement to a real customer by name rather than the brand, disarming the "brand talking about itself" feel while still opening on persona pain. | Nov 24, 2026 |
+| Decision-fatigue framing on crash hook | "Your worst decisions happen at 3pm. Not because you're bad at your job. Because by 3pm you've already made hundreds of them." | Reframes the energy crash as a cognitive/decision-quality problem, not just a tiredness problem — broadens the pain point beyond "tired" into "performing worse" territory, which is new ground for this pillar. | Dec 3, 2026 |
+| Multi-day single-scene continuity | Same "second coffee at 3pm" moment carried across Dec 2, 3, 4 posts with escalating specificity | Repetition of one sharp persona moment across consecutive days reinforces a single afternoon-crash narrative rather than diluting attention across unrelated hooks each day | Dec 2–4, 2026 |
 ### Template entries:
 - **Price anchor hook:** "$0.73 vs $5.75" — comparison to daily coffee shop spend
 - **Problem-first hook:** "Your coffee is failing you by 2pm" — names the pain immediately
@@ -147,6 +149,7 @@
 | Week X (Nov 9–Nov 13, 2026) | — | — | — | — | Pipeline collapse — IG dark all week, zero analytics; LinkedIn only reliable channel. |
 | Week 3 (Nov 16–Nov 20, 2026) | — | — | — | — | Pipeline broke 2 of 5 days; X down 3/3 attempts; zero analytics — unmeasurable week |
 | Week X (Nov 23–Nov 27, 2026) | — | — | — | — | Reel "2pm slump" hook led reach (35); X auth broken 3x, 2 days had zero publish confirmation |
+| Week X (Nov 30–Dec 4, 2026) | — | — | — | — | 3pm-crash/second-coffee narrative held strongest ER (20%) on founder-voice confession hook, despite pipeline blackout on 2 of 5 days |
 
 ---
 
