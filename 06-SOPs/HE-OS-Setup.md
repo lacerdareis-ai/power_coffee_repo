@@ -1,6 +1,8 @@
 # HE-OS Setup SOP
 **v2.1 · June 2026 · Claude Stack**
 
+> **v3.0 (December 2026):** HE-OS now runs as one master agent (HE-OS Core) with 12 specialist agents and a single `/heos <goal>` command. See [[HE-OS-Architecture]]. The setup steps below are unchanged.
+
 ---
 
 ## To deploy HE-OS for a new brand
