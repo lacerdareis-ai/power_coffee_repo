@@ -3,7 +3,7 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
@@ -16,13 +16,15 @@ That's the slump talking, not you.
 Sticker: Poll — "Which hits harder — post-lunch fog or the 3pm crash?" (Option A: Post-lunch fog / Option B: 3pm crash)
 
 ### Caption
-Someone sent us a photo this week: their scoop already in the mug, before the laptop even opens.
+"Rich, smooth, and perfectly flavored." That's Lauriete, a verified buyer.
 
-That's the whole point. Not a miracle, not a fix. Just one less reason the afternoon falls apart.
+"I've been drinking it every morning... It's already part of my daily routine." That's Rita.
+
+Not a miracle, not a fix. Just one scoop in the coffee they already drink.
 
 If you've tried it, we want to hear the honest version, good or not. An honest Amazon review helps a small brand more than you'd think.
 
-Individual experiences. Results vary. Not intended to diagnose, treat, cure, or prevent any disease.
+Individual experiences. Results vary. This statement has not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
 thepowercoffee.com/pages/betterday
 Also on Amazon: amazon.com/dp/B0DYK75WP7
@@ -34,12 +36,12 @@ Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ## X.COM
 ### Post
-A customer sent us a photo of their scoop already in the mug before 7am. That's the real review. Not the mg count, not the ingredient list. Just one less thing working against their afternoon. thepowercoffee.com/pages/betterday
+"Rich, smooth, and perfectly flavored." A verified buyer's words, not ours. Keep your coffee, add one scoop. thepowercoffee.com/pages/betterday
 
 ### Thread
-Post 1: Someone DM'd us a photo this week. Scoop in the mug, laptop still closed, 6:50am.
-Post 2: No caption. Just "today's version of me trying." That's the whole brand in one photo.
-Post 3: We're a small shop. 5 reviews on Amazon right now. Every honest one moves the needle more than people think.
+Post 1: The best thing a customer told us lately wasn't about energy. It was "Rich, smooth, and perfectly flavored."
+Post 2: Another one: "It's already part of my daily routine." That's the whole brand: same mug, one scoop, every morning.
+Post 3: We're a small shop. Every honest review moves the needle more than people think.
 Post 4: We're not asking for 5 stars. We're asking for the real one, good or not.
 Post 5: If you've tried it, leave the honest version. If you haven't: thepowercoffee.com/pages/betterday — also on Amazon amazon.com/dp/B0DYK75WP7
 
@@ -47,13 +49,11 @@ Post 5: If you've tried it, leave the honest version. If you haven't: thepowerco
 
 ## LINKEDIN
 ### Post
-A woman who trains before work sent us a photo last week. 5:40am, scoop already in the mug, gym bag by the door.
+One customer, Rita, summed it up better than any ad: "I've been drinking it every morning... It's already part of my daily routine."
 
-She didn't write a long caption. Just "trying to make this one stick."
+That's the proof that actually matters to me. Not a chart. Not a claim. Someone keeping their coffee and building a routine around one scoop.
 
-That's the proof that actually matters to me. Not a chart. Not a claim. Someone building a routine around one less variable in their morning.
-
-We're still a small brand. Five reviews on Amazon as of today. If you've tried Power Coffee, the honest version of your experience, good or not, helps us more than almost anything else we could do this month.
+We're still a small brand. If you've tried Power Coffee, the honest version of your experience, good or not, helps us more than almost anything else we could do this month.
 
 About $1.11 a morning with the 45-day pack, less than half a latte, and it's one scoop instead of a second coffee at 3pm.
 
@@ -62,13 +62,13 @@ If you've tried it: what would you actually tell someone before they bought it?
 thepowercoffee.com/pages/betterday
 Also on Amazon: amazon.com/dp/B0DYK75WP7
 
-###
+Individual experiences. Results vary.
 
 ---
 
 ## WHATSAPP
 ### Message
-Someone sent us a photo this morning, scoop already in, before the day even started. Small stuff like that is what keeps us going. If you've tried your pack, send a pic or just tell us how the afternoon's holding up. And if you haven't ordered yet, the 45-day pack is still the best value right now: thepowercoffee.com/pages/betterday (also on Amazon).
+A customer told us it's "already part of my daily routine." Small stuff like that is what keeps us going. If you've tried your pack, send a pic or just tell us how the afternoon's holding up. And if you haven't ordered yet, the 45-day pack is still the best value right now: thepowercoffee.com/pages/betterday (also on Amazon).
 
 ---
 
