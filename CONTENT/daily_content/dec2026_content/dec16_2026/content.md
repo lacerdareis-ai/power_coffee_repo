@@ -3,7 +3,7 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
@@ -22,7 +22,7 @@ The difference isn't motivation. It's the routine before the routine — shoes b
 
 I'm not telling you this works because I sell it. I'm telling you because I live it. Same tired. Same cold floor. Same decision every single morning.
 
-Not intended to diagnose, treat, cure, or prevent any disease.
+This statement has not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
 thepowercoffee.com/pages/betterday
 Also on Amazon: amazon.com/dp/B0DYK75WP7
