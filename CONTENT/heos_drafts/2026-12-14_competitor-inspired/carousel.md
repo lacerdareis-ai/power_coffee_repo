@@ -13,7 +13,7 @@
 | 4 | 175mg caffeine. A real morning dose, printed on the label. |
 | 5 | 2.1g taurine. 207mg ginkgo. Matcha and thermogenic spices. |
 | 6 | Every number independently certified by Illuminate Labs. |
-| 7 | 15 mornings, $18.90. $1.26 a morning. 30-day money-back guarantee. Free 10-shake recipe book. thepowercoffee.com/pages/betterday |
+| 7 | 15 mornings, $18.90. $1.26 a morning. 30-day returns on unopened bags. Free 10-shake recipe book. thepowercoffee.com/pages/betterday |
 
 ## Caption
 Before you switch your coffee for a new powder this January, read the label. Ours is short: 175mg caffeine, 2.1g taurine, 207mg ginkgo, matcha and spices, certified by Illuminate Labs. It goes into the coffee you already love.
