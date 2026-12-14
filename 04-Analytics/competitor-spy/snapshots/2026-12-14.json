@@ -1,0 +1,37 @@
+{
+ "week": "2026-12-14",
+ "brands": {
+  "Power Coffee": {
+   "count": 1,
+   "counted_at": "2026-12-14T08:47-05:00"
+  },
+  "RYZE": {
+   "count": 3404,
+   "counted_at": "2026-12-14T08:47-05:00"
+  },
+  "MUD\\WTR": {
+   "count": 489,
+   "counted_at": "2026-12-14T08:47-05:00"
+  },
+  "MUD\\WTR founder page": {
+   "count": 60,
+   "counted_at": "2026-12-14T08:47-05:00"
+  },
+  "Clevr Blends": {
+   "count": 760,
+   "counted_at": "2026-12-14T08:47-05:00"
+  },
+  "Auri Nutrition": {
+   "count": 372,
+   "counted_at": "2026-12-14T08:47-05:00"
+  },
+  "Feel Reformed": {
+   "count": 367,
+   "counted_at": "2026-12-14T08:47-05:00"
+  },
+  "Mush Mouth": {
+   "count": 8,
+   "counted_at": "2026-12-14T08:47-05:00"
+  }
+ }
+}
