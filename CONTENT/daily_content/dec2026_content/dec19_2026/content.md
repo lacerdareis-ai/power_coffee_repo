@@ -3,15 +3,17 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
 ---
 
 ## INSTAGRAM
-### Caption
+### Visual Direction
 Visual: a weekend-morning kitchen table scene. A couple in their 40s at the table — one scrolling a phone, the other holding a mug, looking out the window, unhurried. Golden Saturday light. The Power Coffee pouch (white, navy side panel) sits open on the table, not centered, just part of the moment. No text rendered in the image; overlay added in post: "THE MORNING THAT ACTUALLY HOLDS."
+
+**Headline:** THE MORNING THAT ACTUALLY HOLDS.
 
 ### Caption
 Saturday mornings don't need saving. Weekdays do.
@@ -20,11 +22,11 @@ Most days start fine and fall apart by 2pm — the meeting you can't focus in, t
 
 The fix isn't another cup. It's making the first one count. One scoop, stirred into the coffee you already make, designed to support steady energy and focus through the afternoon instead of a crash and a refill.
 
-Not intended to diagnose, treat, cure, or prevent any disease.
+This statement has not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
 Save this for Monday morning. Then tell us: what's your 2pm usually look like?
 
-Shop: thepowercoffee.com
+Shop: thepowercoffee.com/pages/betterday
 Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ### Hashtags
@@ -55,6 +57,7 @@ Post 5: Keep your morning coffee. Skip the 3pm one. thepowercoffee.com/pages/bet
 ---
 
 ## LINKEDIN
+### Post
 Saturday, 8:15am. My kids are still asleep and I'm at the kitchen table with a cup of coffee and nothing on the calendar for an hour.
 
 This is the moment I built Power Coffee to protect, not the gym session or the client call. The quiet morning before the day asks anything of you.
@@ -63,14 +66,15 @@ Most of the people I talk to who train before work tell me the same thing: the 5
 
 That's the whole bet behind this brand. One scoop in the coffee you already make, designed to help the energy from your first cup carry further into the day, so you're not rebuilding focus from zero after lunch.
 
-A 45-day pack works out to about $1.11 a morning, less than half a latte, and every batch is checked by an independent lab (Illuminate Labs) before it ships.
+A 45-day pack works out to about $1.11 a morning, less than half a latte, and it's certified by an independent lab (Illuminate Labs).
 
 If you've tried it, an honest review helps a small brand more than people realize. What does your afternoon usually look like by 3pm?
 
 ---
 
 ## WHATSAPP
-Happy Saturday. Quick question for you: when does your energy actually run out most days, lunch or mid-afternoon? We're building this week's content around real answers, not guesses. If you've got a 45-day pack going, you're at about $1.11 a morning, cheapest way to try the ritual. Shop: thepowercoffee.com/pages/betterday — also on Amazon: amazon.com/dp/B0DYK75WP7
+### Message
+Happy Saturday. Quick question for you: when does your energy actually run out most days, lunch or mid-afternoon? If you've got a 45-day pack going, you're at about $1.11 a morning, cheapest way to try the ritual. Shop: thepowercoffee.com/pages/betterday — also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ---
 
@@ -90,7 +94,7 @@ The answer isn't a bigger coffee. It's a better first one. One scoop stirred int
 
 With the 45-day pack, it works out to about $1.11 a morning, less than half a latte, and it's still the easiest way to give someone (including future-you) better mornings this season.
 
-Not intended to diagnose, treat, cure, or prevent any disease.
+This statement has not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
 [Shop the 45-day pack](https://thepowercoffee.com/pages/betterday)
 
