@@ -1,0 +1,75 @@
+{
+  "own_offers": [
+    "risk-free / guarantee",
+    "free gift / bonus",
+    "bundle / starter kit",
+    "subscribe & save"
+  ],
+  "brands": [
+    {
+      "name": "Power Coffee",
+      "page_ids": [
+        "109486721528933",
+        "1140052489188059"
+      ],
+      "role": "own",
+      "note": "our pages"
+    },
+    {
+      "name": "RYZE",
+      "page_ids": [
+        "107940537227344"
+      ],
+      "role": "rival",
+      "note": "mushroom coffee leader, $35 tier"
+    },
+    {
+      "name": "MUD\\WTR",
+      "page_ids": [
+        "172538983355501"
+      ],
+      "role": "rival",
+      "note": "coffee alternative"
+    },
+    {
+      "name": "MUD\\WTR founder page",
+      "page_ids": [
+        "142163369257523"
+      ],
+      "role": "affiliate",
+      "note": "Shane Heath Art, runs MUD\\WTR ads"
+    },
+    {
+      "name": "Clevr Blends",
+      "page_ids": [
+        "2063758520328320"
+      ],
+      "role": "rival",
+      "note": "adaptogenic lattes"
+    },
+    {
+      "name": "Auri Nutrition",
+      "page_ids": [
+        "103228825694076"
+      ],
+      "role": "rival",
+      "note": "lion's mane elixir"
+    },
+    {
+      "name": "Feel Reformed",
+      "page_ids": [
+        "215883621612397"
+      ],
+      "role": "rival",
+      "note": "collagen + matcha"
+    },
+    {
+      "name": "Mush Mouth",
+      "page_ids": [
+        "643990468795499"
+      ],
+      "role": "rival",
+      "note": "small mushroom coffee, transparent-label angle"
+    }
+  ]
+}
