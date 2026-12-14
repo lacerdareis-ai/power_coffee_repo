@@ -3,7 +3,7 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
@@ -25,7 +25,7 @@ A second coffee at 3pm feels like the fix. For a lot of people, it just costs th
 Keep the coffee you already drink. One scoop, in your morning cup, designed to help carry you through the afternoon without adding a second one.
 
 **Slide 5:**
-9 days left to order for Christmas. The 45-day pack works out to about $1.11 a morning, and it's the easiest "I thought of you" gift for someone who's always running on empty.
+One week to Christmas. The 45-day pack works out to about $1.11 a morning, and it's an easy "I thought of you" gift for someone who's always running on empty.
 
 **Slide 6:**
 Give someone their afternoon back this year.
@@ -44,23 +44,23 @@ Most people's next move is a second coffee at 3pm. A lot of the time it doesn't 
 
 The Power Coffee is one scoop in the coffee you already drink, with matcha (a natural source of L-theanine) and other ingredients, designed to help support steady focus through the afternoon so you're not reaching for cup number two.
 
-9 days left to order for Christmas. The 45-day pack is about $1.11 a morning, the best value we offer, and an easy gift for someone who gives everyone else their energy first.
+One week to Christmas, so order soon. The 45-day pack is about $1.11 a morning, the best value we offer, and an easy gift for someone who gives everyone else their energy first.
 
 Give someone their afternoon back.
 
 thepowercoffee.com/pages/betterday
 Also on Amazon: amazon.com/dp/B0DYK75WP7
 
-Not intended to diagnose, treat, cure, or prevent any disease. Individual experiences. Results vary.
+This statement has not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
 ### Hashtags
-#afternooncrash #postlunchslump #cleanenergy #morningroutine #functionalcoffee #giftideas #focusfuel #thefirstwin #energywithoutthecrash #smallbusinessgifts #powercoffee #cheistmasgiftideas
+#afternooncrash #postlunchslump #cleanenergy #morningroutine #functionalcoffee #giftideas #focusfuel #thefirstwin #energywithoutthecrash #smallbusinessgifts #powercoffee #christmasgiftideas
 
 ---
 
 ## X.COM
 ### Post
-You lost the afternoon again. Not for lack of trying — you just ran out of you by 2pm. Keep your coffee. Add one scoop instead of a second cup. 9 days left to order for Christmas. thepowercoffee.com/pages/betterday Also on Amazon.
+You lost the afternoon again. Not for lack of trying — you just ran out of you by 2pm. Keep your coffee. Add one scoop instead of a second cup. One week to Christmas. thepowercoffee.com/pages/betterday Also on Amazon.
 
 ### Thread
 Post 1: You wrote the to-do list at 8am full of hope. By 5pm it's still sitting there. That's not a discipline problem. That's an afternoon that ran out of gas.
@@ -71,7 +71,7 @@ Post 3: We built Power Coffee for the gap between "had coffee" and "actually foc
 
 Post 4: Independent-lab certified (Illuminate Labs). Sugar-free. No mystery blend. If you've tried it, an honest review helps a small brand more than people think.
 
-Post 5: 9 days left to order for Christmas. 45-day pack is about $1.11 a morning. thepowercoffee.com/pages/betterday — Also on Amazon: amazon.com/dp/B0DYK75WP7
+Post 5: One week to Christmas, order soon. 45-day pack is about $1.11 a morning. thepowercoffee.com/pages/betterday — Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ---
 
@@ -83,9 +83,9 @@ The instinct is a second coffee. For a lot of busy professionals, it doesn't fix
 
 I built Power Coffee for that exact gap. One scoop, in the coffee you already drink in the morning, designed to help support steady focus into the afternoon instead of asking you to refill the cup.
 
-About 175 mg of natural caffeine per scoop, meant to replace a cup, not add one. If you're sensitive to caffeine, start with half a scoop.
+About 175 mg of caffeine per scoop, paired with 200 mg of L-theanine from matcha, so you skip the second cup instead of adding one. If you're sensitive to caffeine, start with half a scoop.
 
-9 days left to order for Christmas delivery. The 45-day pack comes out to about $1.11 a morning.
+One week to Christmas, so order soon if it's a gift. The 45-day pack comes out to about $1.11 a morning.
 
 If you've tried it, I'd genuinely value an honest review. Small brands live or die on real feedback, not polish.
 
@@ -97,7 +97,7 @@ thepowercoffee.com/pages/betterday
 
 ## WHATSAPP
 ### Message
-Hey, quick one. You know that 2-3pm stretch where the whole day just stalls? That's exactly the gap we built Power Coffee for — one scoop in your morning coffee, no second cup needed. 9 days left if you want it under the tree for someone (or just for you). thepowercoffee.com/pages/betterday — also on Amazon if that's easier.
+Hey, quick one. You know that 2-3pm stretch where the whole day just stalls? That's exactly the gap we built Power Coffee for — one scoop in your morning coffee, no second cup needed. One week to Christmas if you want it under the tree for someone (or just for you). thepowercoffee.com/pages/betterday — also on Amazon if that's easier.
 
 ---
 
