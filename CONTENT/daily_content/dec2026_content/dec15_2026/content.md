@@ -3,7 +3,7 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
@@ -16,29 +16,36 @@
 "Reply and tell me your 2pm."
 
 **Slide 2:**
-We've been asking people this since October. Same answer, different words every time: foggy, flat, done before the day is.
+Ask anyone about 2pm.
+Same answer in different words: foggy, flat, done before the day is.
 
 **Slide 3:**
+Renata, before her run.
 "I drank it before going for a run in the morning. I didn't feel the usual crash of energy mid-morning." — Renata Silvano
 
 **Slide 4:**
+Rita, every morning.
 "I've been drinking it every morning and feeling great, with more energy and disposition. It's already part of my daily routine." — Rita Batista
 
 **Slide 5:**
-These aren't actors. They're people who kept their morning coffee and added one scoop. Individual experiences. Results vary.
+These aren't actors.
+They're people who kept their morning coffee and added one scoop. Individual experiences. Results vary.
 
 **Slide 6:**
-Come say hi Saturday — Power Morning, Cape Cod. Or send us a photo of your morning cup. We read every one.
+Tried it?
+Reply with your honest 2pm. Good or not, we read every one.
 
 **Slide 7:**
-@powercoffee.ofc · thepowercoffee.com/pages/betterday · Also on Amazon
+@powercoffee.ofc
+thepowercoffee.com/pages/betterday
+Also on Amazon
 
 ### Caption
 You know the afternoon we're talking about. The one where lunch hits and the day quietly checks out before you do.
 
 We don't ask people to say nice things about Power Coffee. We ask them to be honest. This is what two of them told us, unedited.
 
-Individual experiences. Results vary. This statement has not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.
+Individual experiences. Results vary. This statement has not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
 If you've tried it, reply and tell us your 2pm — real reviews are what a small brand needs most right now.
 
@@ -60,7 +67,7 @@ Post 2: "I drank it before going for a run in the morning. I didn't feel the usu
 
 Post 3: "I've been drinking it every morning and feeling great, with more energy and disposition. It's already part of my daily routine." Individual experiences, results vary.
 
-Post 4: We're a small brand with 5 reviews on Amazon. An honest one from someone who's actually tried it helps more than people think.
+Post 4: We're a small brand. An honest one from someone who's actually tried it helps more than people think.
 
 Post 5: Keep the coffee you already drink. Make the first cup count. thepowercoffee.com/pages/betterday — Also on Amazon
 
@@ -68,19 +75,17 @@ Post 5: Keep the coffee you already drink. Make the first cup count. thepowercof
 
 ## LINKEDIN
 ### Post
-A founder I know keeps a sticky note on his monitor: "3pm meeting, don't schedule anything that matters."
+Plenty of busy professionals quietly build their calendar around a crash: nothing that matters after 3pm.
 
-He built his calendar around a crash. Not around his best work.
+The slump isn't a mystery to them. It's a known cost they've learned to route around.
 
-I hear a version of this from busy professionals almost every week. The slump isn't a mystery to them. It's a known cost they've learned to route around.
-
-Two people who've been drinking Power Coffee every morning for a while told us, unprompted:
+Two customers told us this about their mornings:
 
 "I didn't feel the usual crash of energy mid-morning."
 
 "I've been drinking it every morning and feeling great, with more energy and disposition. It's already part of my daily routine."
 
-Individual experiences, results vary. I'm not going to pretend five Amazon reviews makes us a big brand yet. We're certified by an independent lab, built on eleven ingredients, and I drink it myself every morning. But the proof that actually moves people is someone else's honest word.
+Individual experiences, results vary. We're still a small brand. We're certified by an independent lab, built on eleven ingredients, and I drink it myself every morning. But the proof that actually moves people is someone else's honest word.
 
 If you've tried it, an honest review helps a small brand more than you'd think.
 
