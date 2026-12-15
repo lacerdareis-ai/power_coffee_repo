@@ -1,0 +1,11 @@
+{
+  "story.jpg": {
+    "source": "higgsfield-connector",
+    "prompt": "Real photo, 9:16 vertical. A man in his mid-30s in running gear stepping out of a garage into pre-dawn blue-grey light, one hand on the door frame, a travel mug in the other hand held low and incidental, not centered. Road bike and running shoes visible in the garage behind him. Warm kitchen light spilling out from a doorway contrasts with the cool dawn outside. Natural, unposed, mid-stride energy. Shallow depth of field, warm-cool color contrast, cream and espresso-brown tones with a hint of gold in the interior light. Negative space in the top 14% and bottom 25% of frame for UI and text overlay. No text in image.\n\nvisual_style: UGC-phone feel\n\n---",
+    "overlay": "STILL TIRED AT 5AM?",
+    "aspect": "9:16",
+    "at": "2026-12-14T08:52:55",
+    "background": "_sources/story_bg_higgsfield.png",
+    "headline": "STILL TIRED AT 5AM?"
+  }
+}
