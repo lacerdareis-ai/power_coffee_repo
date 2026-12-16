@@ -14,4 +14,6 @@
 
 4x5 = 1080x1350 for Feed. 9x16 = 1080x1920 for Stories and Reels.
 
-**Check before running.** The product scenes are AI renders (Higgsfield, GPT Image 2.6) built from the pouch photo. The big logo is right, but the small side-panel text on the pouch is invented and garbled (for example "Burn Protein", "Clean Protein", "Keto", "400 mg bags"). That text makes claims we can't support. Before spending money, either swap in a real pouch photo or retouch the side panel.
+**Pouch:** the scenes are AI-made (Higgsfield, GPT Image 2.6). On Dec 14 the AI pouch was covered with the real pouch render (`00-Brand/brand_kit/cutouts/frente.png`), so the label shown is the real one.
+
+**Bottom bar:** "thepowercoffee.com | 15 mornings, $18.90". There's no guarantee claim: the policy is returns on unopened bags within 30 days (PRODUCT.md), not money-back.

@@ -57,7 +57,7 @@ Use these to dramatize value that is genuinely there. Honesty guardrails apply: 
 5. **Contrast.** Set the offer next to a pricier option: "$5 latte or $35 mushroom coffee vs $1.26 a morning".
 6. **Paradox of choice.** Max 3 options, one clearly recommended. No wall of variants.
 7. **Anchoring.** Show the REAL regular price struck through next to the offer price (no fake MSRP).
-8. **Endowment.** 30-day guarantee, "try it a week", free 10-Shakes book they get instantly, so they feel ownership before committing.
+8. **Endowment.** 30-day returns on unopened bags (never say money-back or risk-free), "try it a week", free 10-Shakes book they get instantly, so they feel ownership before committing.
 
 **Email specifically:** see `brain/references/email-copywriting.md` (added 2026-09-01) for the email-only layer on top of this — subject line data, PAS/BAB/AIDA framework choice by list temperature, and deliverability guardrails for the newsletter and post-purchase drips.
 
@@ -70,7 +70,7 @@ Use these to dramatize value that is genuinely there. Honesty guardrails apply: 
 ## Active Campaign — August 2026 (launch, from Aug 1)
 
 **Goal:** 100 sales in August (Amazon ~60 + DTC ~40). Full plan: `growth_playbooks/august_2026_100_sales_plan.md`.
-**Offer:** the 15-day pack ($18.90) or 45-day ($49.90) at thepowercoffee.com/pages/betterday, with the free "10 Power Coffee Shakes" recipe book as the bonus on every order. 30-day money-back guarantee.
+**Offer:** the 15-day pack ($18.90) or 45-day ($49.90) at thepowercoffee.com/pages/betterday, with the free "10 Power Coffee Shakes" recipe book as the bonus on every order. Returns: unopened bags within 30 days of delivery. Never promise a money-back, satisfaction or risk-free guarantee (see 07-Project_info/PRODUCT.md).
 **Urgency:** first 100 August orders ship free. ⚠️ Confirm with Leo before running. **Code:** AUGIG (confirm value in Shopify).
 **Inject into:** all P6/cta CTAs, X post last lines, Telegram, LinkedIn buyer-invite posts, Shopify blog footers, email campaigns.
 **Angle:** persona-first (the 2pm crash, one scoop into the coffee you already make, burned by supplements before) plus radical transparency (July was near-zero tracked sales, Leo owns it and fixes the offer in public). Certification is the receipt, never the pitch.

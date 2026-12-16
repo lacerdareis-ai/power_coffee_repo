@@ -19,4 +19,4 @@ The 4 ad images rebuilt as Instagram Stories (1080x1920):
 
 If you want a tappable link, add the sticker by hand in the Instagram app. Don't use `instagrapi_story.py`: it breaks Meta's rules and puts the account at risk.
 
-The same warning as `../ad_images/README.md` applies: the small text on the side of the pouch in these images is AI-invented. It shows unsupported claims like "Burn Protein" and "Keto", so swap in a real pouch photo or retouch it before posting.
+The pouch in these images is the real pouch render, laid over the AI-made scene. The button says "Link in bio | $1.26 a morning". There's no guarantee claim: the policy is returns on unopened bags within 30 days.

@@ -60,7 +60,7 @@ See what buyers say after Day 3 ↓
 |---|---|
 | ~~AI science-Backed Formula~~ | 4.9★ · 112 verified buyers |
 | Zero Sugar / Zero Lactose | Zero Sugar · Zero Lactose |
-| ~~4.5★ Customer Rating~~ | 30-day money-back guarantee |
+| ~~4.5★ Customer Rating~~ | 30-day returns (unopened bags) |
 | Made in USA | Made in USA |
 
 ---
@@ -112,7 +112,7 @@ See what buyers say after Day 3 ↓
       Zero Sugar · Zero Lactose
     </span>
     <span style="font-size:13px; font-family:'Arial', sans-serif; color:#c0b8ad;">
-      30-day money-back guarantee
+      30-day returns on unopened bags
     </span>
     <span style="font-size:13px; font-family:'Arial', sans-serif; color:#c0b8ad;">
       Made in USA
@@ -145,7 +145,7 @@ See what buyers say after Day 3 ↓
 - "You're Not 'Tired.' You're Under-Fueled" section — strong, keep
 - FAQ accordion — covers real objections
 - Blog content — 6 articles, strong titles, SEO-friendly
-- Money-back guarantee mention
+- ~~Money-back guarantee mention~~ REMOVE (Dec 14, 2026): policy is returns on unopened bags within 30 days, not money-back. Replace with the returns note in `08-Website/Snippet-Returns-Note.liquid`.
 - Ingredient carousel
 - Founder story section (just needs days updated)
 

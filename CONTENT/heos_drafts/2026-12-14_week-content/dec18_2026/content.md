@@ -15,7 +15,7 @@ The gift for the person who's always running on their third coffee by 3pm.
 
 A 15-day pack of Power Coffee is $18.90. That's $1.26 a morning, less than a quarter of a $5 latte. One scoop into the coffee they already make.
 
-Every order comes with the free 10 Power Smart Energy Shakes recipe book, and a 30-day money-back guarantee. If it doesn't work for them, you get your money back.
+Every order comes with the free 10 Power Smart Energy Shakes recipe book, and unopened bags can be returned within 30 days of delivery.
 
 A better January starts with the first cup.
 
@@ -30,13 +30,13 @@ Not intended to diagnose, treat, cure, or prevent any disease.
 
 ## X.COM
 ### Post
-Last-minute gift for the friend on coffee number three by 3pm: 15 mornings of Power Coffee for $18.90. $1.26 a morning, free shake recipe book, 30-day money-back guarantee. https://thepowercoffee.com/pages/betterday
+Last-minute gift for the friend on coffee number three by 3pm: 15 mornings of Power Coffee for $18.90. $1.26 a morning, free shake recipe book. https://thepowercoffee.com/pages/betterday
 
 ### Thread
 Post 1: Everyone has that one friend who's on their third coffee by 3pm.
 Post 2: Another mug won't help them. A better first cup might.
 Post 3: Power Coffee is one scoop into the coffee they already make. Caffeine plus matcha, taurine and ginkgo. Steady, no drop at 2pm.
-Post 4: 15 mornings for $18.90. That's $1.26 a day. Free recipe book with every order, 30-day money-back guarantee.
+Post 4: 15 mornings for $18.90. That's $1.26 a day. Free recipe book with every order.
 Post 5: Give them a better January. https://thepowercoffee.com/pages/betterday
 
 ---
@@ -45,7 +45,7 @@ Post 5: Give them a better January. https://thepowercoffee.com/pages/betterday
 ### Post
 Most holiday gifts get used once. I wanted to build one that gets used every morning.
 
-Power Coffee is one scoop into the coffee you already drink. 15 mornings for $18.90, which works out to $1.26 a day. Every order includes our free recipe book of 10 energy shakes and a 30-day money-back guarantee.
+Power Coffee is one scoop into the coffee you already drink. 15 mornings for $18.90, which works out to $1.26 a day. Every order includes our free recipe book of 10 energy shakes.
 
 If you're still shopping for the colleague who lives on afternoon coffee, this is my honest pitch: https://thepowercoffee.com/pages/betterday
 
@@ -53,7 +53,7 @@ If you're still shopping for the colleague who lives on afternoon coffee, this i
 
 ## WHATSAPP
 ### Message
-Still need a gift? 15 mornings of Power Coffee is $18.90, comes with the free shake recipe book and a 30-day money-back guarantee. Great for anyone who lives on afternoon coffee. https://thepowercoffee.com/pages/betterday
+Still need a gift? 15 mornings of Power Coffee is $18.90, comes with the free shake recipe book. Great for anyone who lives on afternoon coffee. https://thepowercoffee.com/pages/betterday
 
 ---
 
@@ -66,7 +66,7 @@ Still need a gift? 15 mornings of Power Coffee is $18.90, comes with the free sh
 "Everyone has that friend on their third coffee by 3pm."
 
 **BODY (speak exactly this):**
-"You know the one. Another mug isn't going to help them. A better first cup might. This is fifteen mornings of Power Coffee. One scoop in the coffee they already make. It's eighteen ninety, so about a dollar twenty-six a morning, and it comes with my free recipe book of ten energy shakes. If it doesn't work for them, there's a thirty-day money-back guarantee."
+"You know the one. Another mug isn't going to help them. A better first cup might. This is fifteen mornings of Power Coffee. One scoop in the coffee they already make. It's eighteen ninety, so about a dollar twenty-six a morning, and it comes with my free recipe book of ten energy shakes. And if they change their mind before opening it, unopened bags can go back within thirty days."
 
 **CTA (last 5s):**
 "Link in bio. Give them a better January."
@@ -75,6 +75,6 @@ Still need a gift? 15 mornings of Power Coffee is $18.90, comes with the free sh
 **ON-SCREEN TEXT:**
 0:00 "Third coffee by 3pm?"
 0:12 "$1.26 a morning"
-0:22 "30-day guarantee. Link in bio."
+0:22 "$1.26 a morning. Link in bio."
 
 > **Check before posting:** confirm Shopify shipping times for pre-Christmas delivery. Don't promise arrival by Dec 25 unless Shopify confirms it.

@@ -21,7 +21,7 @@
 **Caption:**
 I read our label out loud because that's the whole point. 175mg caffeine, 2.1g taurine, 207mg ginkgo, certified by Illuminate Labs. One scoop in the coffee you already make.
 
-15 mornings for $18.90 with a 30-day money-back guarantee. Link in bio.
+15 mornings for $18.90, $1.26 a morning. Link in bio.
 
 Not intended to diagnose, treat, cure, or prevent any disease.
 **Hashtags:** #thefirstwin #powercoffee #readthelabel #cleanenergy #morningroutine #coffeelover
@@ -62,7 +62,7 @@ The 3pm version of me used to answer my kids like they were a client. Now it's o
 
 What's the worst thing your 3pm brain has done? Tell me below.
 
-15 mornings, $18.90, 30-day money-back guarantee. Link in bio.
+15 mornings, $18.90, free shake recipe book. Link in bio.
 
 Not intended to diagnose, treat, cure, or prevent any disease.
 **Hashtags:** #thefirstwin #powercoffee #3pmslump #dadlife #workingparents #relatable

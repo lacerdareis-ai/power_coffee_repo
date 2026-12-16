@@ -1,0 +1,17 @@
+{%- comment -%}
+  Power Coffee: 30-day returns note (small print under the Add to cart button).
+  Policy (07-Project_info/PRODUCT.md): unopened bags, within 30 days of delivery.
+  Do NOT change this into "money-back" or "risk-free" wording.
+  Paste into Shopify: Online Store > Themes > Customize > Products > Default product
+  > Product information > Add block > Custom Liquid, then drag it right under "Buy buttons".
+{%- endcomment -%}
+{%- assign pc_refund_url = shop.refund_policy.url | default: '/policies/refund-policy' -%}
+<p class="pc-returns-note">
+  <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 3v6h6"/></svg>
+  <span><strong>30-day returns.</strong> Unopened bags can be returned within 30 days of delivery. <a href="{{ pc_refund_url }}">Return &amp; Refund Policy</a></span>
+</p>
+<style>
+  .pc-returns-note{display:flex;gap:6px;align-items:flex-start;margin:10px 0 0;font-size:13px;line-height:1.45;color:rgba(var(--color-foreground,18,18,18),.72)}
+  .pc-returns-note svg{flex:0 0 auto;margin-top:2px}
+  .pc-returns-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+</style>

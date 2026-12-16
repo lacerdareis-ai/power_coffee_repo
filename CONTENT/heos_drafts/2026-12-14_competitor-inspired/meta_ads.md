@@ -27,13 +27,15 @@ You don't need a new drink. You need your coffee to last past lunch. Power Coffe
 Same mug, same ritual, fewer refills. One scoop of Power Coffee in your morning coffee and the afternoon slump stops setting your schedule.
 **CTA:** Shop now
 
-## Ad C: Risk-free (answers Auri's "Try it Risk-Free")
-**Headline 1:** Try 15 mornings risk-free.
-**Headline 2:** 30 days to decide. Your money back if not.
+## Ad C: Try 15 mornings (answers Auri's "Try it Risk-Free")
+> We don't say "risk-free" or "money back": our policy is returns on unopened bags within 30 days of delivery.
+
+**Headline 1:** Try 15 mornings for $18.90.
+**Headline 2:** 15 mornings is enough to know.
 **Primary text 1:**
-Fifteen mornings is enough to know. Try Power Coffee for $18.90, and if it doesn't earn a place in your routine, our 30-day money-back guarantee has you covered.
+Fifteen mornings is enough to know if your coffee can last past lunch. Try Power Coffee for $18.90, that's $1.26 a morning, with our free recipe book of 10 energy shakes.
 **Primary text 2:**
-We'd rather you try it than wonder. 15 mornings, $18.90, 30-day money-back guarantee, free recipe book included.
+We'd rather you try it than wonder. 15 mornings, $18.90, free recipe book included. Unopened bags can be returned within 30 days of delivery.
 **CTA:** Shop now
 
 ## Ad D: The free gift (answers "Get $20 off & a free frother")
@@ -58,7 +60,7 @@ The 3pm version of you sends the email to the wrong thread. One scoop in your mo
 **Headline 1:** $1.26 a morning.
 **Headline 2:** Less than an oat-milk upcharge.
 **Primary text 1:**
-15 mornings of Power Coffee is $18.90. That's $1.26 a day to make the coffee you already drink last until the afternoon. Free recipe book, 30-day money-back guarantee.
+15 mornings of Power Coffee is $18.90. That's $1.26 a day to make the coffee you already drink last until the afternoon. Free recipe book with every order.
 **Primary text 2:**
 The cheapest upgrade in your kitchen: $1.26 a morning, one scoop, the cup you already make.
 **CTA:** Shop now
