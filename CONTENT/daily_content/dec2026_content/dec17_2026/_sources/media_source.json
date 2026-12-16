@@ -1,0 +1,11 @@
+{
+  "story.jpg": {
+    "source": "higgsfield-connector",
+    "prompt": "A real photo, vertical 9:16, of a woman's hands at a kitchen counter in early morning light, holding a phone showing a just-sent photo message, a travel mug nearby but out of sharp focus, warm window light raking across the counter, shallow depth of field, authentic UGC-phone feel, slightly imperfect framing, cream and espresso-brown tones, negative space kept quiet in the top 14% and bottom 25% of frame for UI and text overlay, no text rendered in image, no logos.\nvisual_style: UGC-phone\n\n---",
+    "overlay": "STILL READING THAT EMAIL?",
+    "aspect": "9:16",
+    "at": "2026-12-14T08:52:57",
+    "background": "_sources/story_bg_higgsfield.png",
+    "headline": "STILL READING THAT EMAIL?"
+  }
+}
