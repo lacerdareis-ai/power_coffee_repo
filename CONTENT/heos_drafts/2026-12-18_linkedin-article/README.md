@@ -25,3 +25,7 @@ The automatic publisher cannot add link stickers, so this Story is posted by han
 - No numbers, no competitor names, no money-back or guarantee wording.
 
 Draft only. Leo approves and posts.
+
+## Blog version
+
+`BLOG_POST.md` has the Shopify fields and paste steps; `blog_post_body.html` is the content to paste; `blog_post.md` is a readable copy.
