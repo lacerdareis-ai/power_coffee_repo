@@ -20,10 +20,14 @@
 3. Content: click the `<>` (Show HTML) button in the editor, paste all of `blog_post_body.html`, click `<>` again.
 4. Excerpt, featured image, tags and author: right-hand panel.
 5. Search engine listing (bottom): edit, then paste the SEO title, meta description and URL handle.
-6. The last paragraph links to `/collections/all` (works on every store). If you want it to go straight to the 15-day pack, replace it with that product's URL.
+6. The last paragraph links to the 15-day pack (`/products/the-power-coffee-10-days-pack`).
 7. Save, then View to check it.
 
 ## Notes
 
 - Blog-only additions vs the LinkedIn version: an author line, section headings, and a closing call to action with the price and the returns wording (unopened, 30 days; no money-back wording).
 - The "Lesson three" section tells customers our old drafts promised more than our policy. It is honest and reads well, but if you'd rather not say it on the store, delete that heading and its four paragraphs.
+
+## Status
+
+Published 2026-12-18 to the News blog: https://thepowercoffee.com/blogs/news/ai-competitor-spy-business-plan (article id 635873165497).
