@@ -48,4 +48,4 @@ That's the first win of the day for any business plan: knowing it's true before 
 
 ---
 
-**Keep your coffee. Make it work harder.** Power Coffee mixes into the cup you already make. [Try 15 mornings for $18.90](/collections/all). Unopened bags can be returned within 30 days of delivery.
+**Keep your coffee. Make it work harder.** Power Coffee mixes into the cup you already make. [Try 15 mornings for $18.90](/products/the-power-coffee-10-days-pack). Unopened bags can be returned within 30 days of delivery.
