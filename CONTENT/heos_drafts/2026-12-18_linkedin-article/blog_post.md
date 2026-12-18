@@ -20,17 +20,9 @@ That was the first validation of our plan, and it came from the outside. Power C
 
 The second thing it showed me was proof. Several brands lean on mystery: blends, proprietary mixes, vague promises. A few lean on transparency and put the numbers on the label. Our formula is independently certified, and we were barely talking about it. The plan said "trust." The market said trust is earned by showing your work. So we put the label front and centre.
 
-## Lesson three: check your own promises
+## Lesson three: honest numbers beat precise ones
 
-The third lesson was uncomfortable, and it's the one I'm most grateful for.
-
-While turning those insights into ads, Claude stopped and flagged a conflict inside my own company. Our marketing materials promised a money-back guarantee. Our actual policy, written in our product files, covers returns on unopened bags. Two documents, written months apart, saying different things. I had been about to put a promise in front of customers that our policy didn't back up.
-
-No competitor analysis would have found that. It took an assistant that reads everything, remembers the rules we wrote, and is willing to say "these two don't match, which one is true?" We chose the honest one, fixed every draft, and added a clear returns note to the website. It cost us a strong-sounding line. It saved us from a promise we couldn't keep.
-
-## Lesson four: honest numbers beat precise ones
-
-The same thing happened with spend. I asked how much each competitor invests in ads. The honest answer was that Meta doesn't publish that for normal ads, so nobody outside those companies really knows. Instead of a fake precise number, we built an estimate, labeled as an estimate everywhere it appears. That changed the question I was asking. I stopped asking "how do we match them?" and started asking "what is the smallest investment that tells us the truth about our own ads?"
+Then there was spend. I asked how much each competitor invests in ads. The honest answer was that Meta doesn't publish that for normal ads, so nobody outside those companies really knows. Instead of a fake precise number, we built an estimate, labeled as an estimate everywhere it appears. That changed the question I was asking. I stopped asking "how do we match them?" and started asking "what is the smallest investment that tells us the truth about our own ads?"
 
 That's where the business plan got its most useful edit. Small brands lose when they try to copy big brands' volume. The plan now is to test two clear ideas with a modest budget, keep only what pays back, and grow slowly. Raise the budget only when the numbers earn it. Turn things off quickly when they don't.
 
