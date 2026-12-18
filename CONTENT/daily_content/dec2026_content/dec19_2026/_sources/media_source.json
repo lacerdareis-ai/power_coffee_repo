@@ -1,0 +1,11 @@
+{
+  "instagram.jpg": {
+    "source": "higgsfield-connector",
+    "prompt": "A couple in their early 40s at a wooden dining table on a quiet Saturday morning, golden natural light pouring through a nearby window. One person is relaxed in a chair scrolling a phone, the other holds a ceramic mug with both hands, gazing out the window with a calm, unhurried expression. A white stand-up pouch with a navy-blue left side panel sits open on the table between them, slightly out of focus, clearly a supporting prop not the subject. Warm cream, espresso brown and soft gold tones throughout, lived-in kitchen details, muted and natural, no studio lighting. Negative space in the lower third of the frame for text overlay. No text rendered in image. Documentary lifestyle photography style, shallow depth of field.\n\nvisual_style: lifestyle kitchen\n\n---",
+    "overlay": "THE MORNING THAT ACTUALLY HOLDS.",
+    "aspect": "1:1",
+    "at": "2026-12-14T08:52:59",
+    "background": "_sources/instagram_bg_higgsfield.png",
+    "headline": "THE MORNING THAT ACTUALLY HOLDS."
+  }
+}
