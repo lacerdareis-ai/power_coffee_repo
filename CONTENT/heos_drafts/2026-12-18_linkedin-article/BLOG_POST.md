@@ -26,7 +26,7 @@
 ## Notes
 
 - Blog-only additions vs the LinkedIn version: an author line, section headings, and a closing call to action with the price and the returns wording (unopened, 30 days; no money-back wording).
-- The "Lesson three" section tells customers our old drafts promised more than our policy. It is honest and reads well, but if you'd rather not say it on the store, delete that heading and its four paragraphs.
+- The section about the old money-back wording was cut from the blog version at Leo's request (it stays in the LinkedIn version).
 
 ## Status
 
