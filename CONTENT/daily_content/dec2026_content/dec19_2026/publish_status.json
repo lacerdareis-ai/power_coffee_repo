@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-19",
+  "platforms": {
+    "x": {
+      "status": "failed",
+      "at": "2026-12-19 04:00",
+      "error": "\u001b[31mError: Auth Error: NoAuthMethod (cause: no authentication method available)\u001b[0m"
+    },
+    "threads": {
+      "status": "skipped",
+      "at": "2026-12-19 12:00",
+      "reason": "disabled"
+    },
+    "whatsapp": {
+      "status": "skipped",
+      "at": "2026-12-19 12:00",
+      "reason": "not in --platform list"
+    },
+    "instagram": {
+      "status": "ok",
+      "at": "2026-12-19 12:00",
+      "post_id": "18194583463434382"
+    },
+    "videostory": {
+      "status": "skipped",
+      "at": "2026-12-19 12:00",
+      "reason": "no story video in today's folder"
+    },
+    "ctastory": {
+      "status": "skipped",
+      "at": "2026-12-19 12:00",
+      "reason": "dedicated daily job only"
+    },
+    "linkedin": {
+      "status": "ok",
+      "at": "2026-12-19 04:00",
+      "post_id": "urn:li:share:7539977859642109953"
+    },
+    "shopify": {
+      "status": "skipped",
+      "at": "2026-12-19 12:00",
+      "reason": "not in --platform list"
+    },
+    "email": {
+      "status": "failed",
+      "at": "2026-12-19 04:00",
+      "error": "resend broadcast: resend broadcast 403: {\"statusCode\":403,\"message\":\"Your team has 8,524 contacts, above your plan's limit of 1,000. Broadcasts can't be sent until you're back under the limit. Upgrade"
+    }
+  }
+}

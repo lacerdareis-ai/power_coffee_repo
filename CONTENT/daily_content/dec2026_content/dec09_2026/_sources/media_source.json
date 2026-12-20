@@ -1,0 +1,11 @@
+{
+  "story.jpg": {
+    "source": "higgsfield-connector",
+    "prompt": "Raw, slightly imperfect UGC-phone-style vertical photo, 9:16. A man in his mid-30s crouched at a front door at golden-hour dusk, arms open, mid-motion as if about to hug someone just out of frame, genuine unposed expression of relief and warmth. Entryway details: shoes by the door, a kid's backpack on a hook, keys on a small table. Warm lamp light mixing with the last blue light from outside through the open door. Natural grain, handheld feel, slightly off-center composition, not studio-lit. Cream and warm brown tones with a touch of gold from the hallway light. Negative space in the top 14% and bottom 25% of frame left quiet for UI and text overlay. No text in image. No mugs or coffee products in frame.\n\n---",
+    "overlay": "STILL CRASHING AT LUNCH?",
+    "aspect": "9:16",
+    "at": "2026-12-08T08:52:14",
+    "background": "_sources/story_bg_higgsfield.png",
+    "headline": "STILL CRASHING AT LUNCH?"
+  }
+}

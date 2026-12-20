@@ -18,67 +18,63 @@ I used to come home with nothing left for my kids. Tap for what changed.
 Sticker: Poll — "Does your energy quit by 2pm?" (Yes, every day / Honestly yes)
 
 ### Caption
-6:15pm. Front door opens. My kids run up and I used to have nothing left to give them.
+Two or three cups a day and still scattered by noon?
 
-That was the moment that made me change my mornings, not the 2pm meeting, not the email. The front door.
+That was me for years. The caffeine was there. The focus wasn't.
 
-One scoop in the coffee I already drink, built with taurine and matcha, designed to help carry me through the afternoon so I'm actually there when I walk in.
+The missing piece was L-theanine, from matcha. Every scoop of Power Coffee pairs 175mg of caffeine with 200mg of L-theanine, in the coffee you already drink.
 
-Still figuring it out every day. But this part changed.
+Shop direct: thepowercoffee.com/pages/betterday
+On Amazon: a.co/d/0gBFZUDP
 
-Individual experiences. Results vary. Not intended to diagnose, treat, cure, or prevent any disease.
-
-thepowercoffee.com/pages/betterday
-Also on Amazon: amazon.com/dp/B0DYK75WP7
+These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
 ### Hashtags
-#powercoffee #cleanenergy #morningroutine #founderstory #afternoonslump #workingparent #focusnotcrash #thefirstwin
+#powercoffee #ltheanine #matcha #focus #2pmcrash #functionalcoffee #founderstory #thefirstwin
 
 ---
 
 ## X.COM
 ### Post
-6:15pm. Front door opens. My kids run up and I had nothing left to give them. That's the moment I changed, not the 2pm meeting. thepowercoffee.com/pages/betterday Also on Amazon: amazon.com/dp/B0DYK75WP7
+Two or three cups a day and still scattered by noon? That was me for years. The caffeine was there. The focus wasn't. The missing piece was L-theanine, from matcha. thepowercoffee.com/pages/betterday
 
 ### Thread
-Post 1: 6:15pm. Front door opens. My kids run up. I used to have nothing left.
-Post 2: Not the 2pm slump. Not the email I reread three times. The front door is where I noticed it first.
-Post 3: I didn't fix it by trying harder. I fixed the one cup I already drink every morning.
-Post 4: One scoop, same coffee, designed to help carry me through the afternoon instead of adding a second cup at 3pm.
-Post 5: Still a work in progress most days. This part changed. thepowercoffee.com/pages/betterday Also on Amazon: amazon.com/dp/B0DYK75WP7
+Post 1: Your coffee is incomplete. I could drink two or three cups a day and still feel scattered by noon.
+
+Post 2: The caffeine was there. The focus wasn't. Another cup never fixed it.
+
+Post 3: The missing piece was L-theanine, an amino acid found in green tea. It isn't a stimulant, and researchers have studied it alongside caffeine for attention for years.
+
+Post 4: That's why every scoop of Power Coffee has matcha. Not for flavor. For the theanine. Each scoop pairs 175mg of caffeine with 200mg of L-theanine, in the coffee you already make.
+
+Post 5: Try 15 days for $18.90. thepowercoffee.com/pages/betterday, also on Amazon. These statements have not been evaluated by the FDA.
 
 ---
 
 ## LINKEDIN
 ### Post
-How I build a business after a full workday.
+Your coffee is probably incomplete. Mine was for years.
 
-People ask me how I run The Power Coffee with a full-time job, two kids and training before work.
+Two or three cups a day, and by noon I was still scattered. Rereading the same email. Starting three things, finishing none.
 
-The honest answer: badly, some days.
+The caffeine was there. The focus wasn't.
 
-The real work happens in the edges. Early mornings before the house wakes. Nights after the kids are asleep. Saturday mornings at a small market, waiting for the owner to finish with a customer so I can ask for five minutes.
+So I stopped asking for more caffeine and started asking what was missing next to it.
 
-What I've learned in two years of building like this:
+The answer was L-theanine, an amino acid found in green tea. It isn't a stimulant. Researchers have studied it alongside caffeine for years, specifically for attention.
 
-→ Time isn't the constraint. Energy is. I can find an hour at 9pm. Finding a brain that works at 9pm is the hard part.
-→ No budget means you trade money for consistency. Post every day. Answer every message. Follow up without being a pest.
-→ Protect the first hour. If I win the morning, the rest of the day has a chance.
+That's why every scoop of The Power Coffee has matcha. Not for flavor. For the theanine: 175mg of caffeine paired with 200mg of L-theanine, stirred into the coffee you already make.
 
-That last one is why this company exists. I needed my first cup to carry me through a double shift, so I built one: one scoop in the coffee you already drink, designed to help support steady energy and focus. Sugar-free, 11 ingredients, certified by an independent lab (Illuminate Labs).
+I've had it every single morning since.
 
-If you're building something on nights and weekends, I see you. Keep going.
-
-And if your energy is the bottleneck, start where I did:
+If your second and third cups aren't doing what the first one used to, try one scoop in tomorrow's first coffee.
 
 🌐 thepowercoffee.com/pages/betterday
 📦 Also on Amazon: amazon.com/dp/B0DYK75WP7
 
-45-day pack: about $1.11 a morning.
+How many cups does it take you to get through a morning?
 
-What's the hardest part of building on the side? I read every comment.
-
-#entrepreneurship #founderstory #sidehustle #buildinpublic #thepowercoffee
+#productivity #focus #founders #morningroutine #thepowercoffee
 
 These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.
 

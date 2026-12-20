@@ -1,0 +1,11 @@
+{
+  "story.jpg": {
+    "source": "higgsfield-connector",
+    "prompt": "A woman in her late 30s in running gear, caught mid-stride on a quiet suburban sidewalk at early morning golden hour, genuine effort and focus on her face, hair slightly windblown, soft warm backlight breaking through trees behind her. Shot low and slightly wide to leave open sky and negative space in the top 20% and bottom 25% of frame for text overlay. Warm amber and cream tones, natural light only, no studio flash. Candid documentary photo feel, not posed. No text, no logos, no product pack visible in frame.\n\n**visual_style:** UGC-phone\n\n---",
+    "overlay": "[9:16 Story frame. Top third quiet.]",
+    "aspect": "9:16",
+    "at": "2026-12-09T06:52:03",
+    "background": "_sources/story_bg_higgsfield.png",
+    "headline": "[9:16 Story frame. Top third quiet.]"
+  }
+}

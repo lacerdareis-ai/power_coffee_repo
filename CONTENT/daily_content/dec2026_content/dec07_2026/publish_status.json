@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "platforms": {
+    "x": {
+      "status": "failed",
+      "at": "2026-12-07 04:00",
+      "error": "\u001b[31mError: Auth Error: NoAuthMethod (cause: no authentication method available)\u001b[0m"
+    },
+    "threads": {
+      "status": "skipped",
+      "at": "2026-12-07 12:00",
+      "reason": "disabled"
+    },
+    "whatsapp": {
+      "status": "skipped",
+      "at": "2026-12-07 12:00",
+      "reason": "not in --platform list"
+    },
+    "instagram": {
+      "status": "ok",
+      "at": "2026-12-07 12:00"
+    },
+    "videostory": {
+      "status": "ok",
+      "at": "2026-12-07 12:00",
+      "post_id": "18129894484917516"
+    },
+    "ctastory": {
+      "status": "skipped",
+      "at": "2026-12-07 12:00",
+      "reason": "dedicated daily job only"
+    },
+    "linkedin": {
+      "status": "failed",
+      "at": "2026-12-07 04:00",
+      "error": "{\"status\":401,\"serviceErrorCode\":65602,\"code\":\"EXPIRED_ACCESS_TOKEN\",\"message\":\"The token used in the request has expired\"}"
+    },
+    "shopify": {
+      "status": "skipped",
+      "at": "2026-12-07 12:00",
+      "reason": "not in --platform list"
+    },
+    "email": {
+      "status": "skipped",
+      "at": "2026-12-07 12:00",
+      "reason": "not in --platform list"
+    }
+  }
+}

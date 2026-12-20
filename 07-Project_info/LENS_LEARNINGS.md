@@ -4,47 +4,6 @@ Written by run_lens.py every Saturday. Loaded by generate_content.py and
 weekly_planner.py alongside BRAND.md. Do not edit by hand — the oldest week
 drops off automatically. Full history: Obsidian LENS reports.
 
-### LENS Update — Nov 9–Nov 13, 2026
-
-**Week-over-Week momentum:**
-| Metric | Nov 9–Nov 13, 2026 | Nov 2–Nov 6, 2026 | Δ |
-|--------|-----------|-----------|---|
-| Posts with analytics | — | 2 | -2 |
-| Days with publish | 2/5 | 4/5 | -2 |
-| Reels published | 0 | 0 | +0 |
-| Carousels published | 0 | 2 | -2 |
-| Avg Reach | 0 | 10 | -100% |
-| Avg ER | 0.00% | 43.38% | -43.38 pp |
-| Best Reach | 0 | 17 | -17 |
-| Best ER | 0.00% | 75.00% | -75.00 pp |
-
-Momentum is declining sharply, but this is a **pipeline collapse, not a content quality problem**. Only 2 of 5 days published anything (vs. 4/5 prior week), and zero Instagram content survived the week — two days have no publish_confirm at all (Mon, Wed), and the two days that did run (Thu, Tue) either skipped IG by platform-list exclusion or failed on corrupt/unfetchable carousel images (Fri). The metric that m
-
-**Patterns confirmed this week:**
-1. **Fix the publish pipeline before anything else** — audit why Mon/Wed have no content.md or publish_confirm, and pre-validate carousel image assets (fetchability check) before the scheduled run, not after a failed retry loop on publish day.
-2. **Standardize the --platform list per pillar day** so IG and X are never accidentally excluded — Thu and Fri both lost IG/X slots to list exclusion, not strategic choice.
-3. **Re-publish the Fri MORNING15 carousel and Tue VOC slump carousel manually this week** — the copy/hooks are sound and on-brand; don't let a tooling failure waste finished creative.
-
----
-
-**Updated baseline:**
-| Format | Posts | Avg Reach | Avg Likes | Avg Comments | Avg ER |
-|---|---|---|---|---|---|
-| Reels | 1 | 279 | — | — | 3.94% |
-| Carousels | 2+ | 10 | — | — | 43.38%* |
-
-*Carousel baseline ER is inflated by small-reach early posts (May 2026 cohort: 11.17%–75% ER range on single-digit reach). Treat as directional only until sample size grows. No new Reels or Carousels have usable analytics from this week to add to baseline.
-
----
-
-**Audience insights this week:**
-- **LinkedIn publish reliability is 2/2 this week** — both Thu and Fri LinkedIn posts went live cleanly despite IG/X chaos around them.
-- **Hook quality on paper is strong and on-brief**: "STILL CRASHING AT 2PM?" and "STILL ADDING A SECOND CUP AT 3PM?" both open on persona pain, not product — correctly following North Star.
-- **Research-backed LinkedIn angle (Boice, Lally)** continues the founder-proof/credibility pattern already logged, giving long-form a consistent intellectual hook style.
-- Nothing else can be confirmed as "working" this week — the sample is too broken.
-
----
-
 ### LENS Update — Nov 16–Nov 20, 2026
 
 **Week-over-Week momentum:**
@@ -161,5 +120,46 @@ Reach collapsed 93% week-over-week — but this is a measurement artifact, not a
 - **Founder-voice pillar (P3) keeps outperforming** on ER relative to reach — small audience, high resonance, matches the existing "founder daily-use proof" pattern finding.
 - **Cross-posting to LinkedIn is now consistent** (3/3 days that published at all also hit LinkedIn) — this diversification wasn't guaranteed last week and gives the same hook a second distribution surface at no extra cost.
 - **The "second coffee at 3pm" / crash-timing narrative is becoming a recurring thread** across Dec 2, 3, and 4 — repetition of a single sharp persona moment (afternoon crash, decision fatigue, second cup) across three consecutive days, reinforcing rather than fragmenting the message.
+
+---
+
+### LENS Update — Dec 14–Dec 18, 2026
+
+**Week-over-Week momentum:**
+| Metric | Dec 14–Dec 18, 2026 | Dec 7–Dec 11, 2026 | Δ |
+|--------|-----------|-----------|---|
+| Posts with analytics | 1 | 4 | -3 |
+| Days with publish | 5/5 | 4/5 | +1 |
+| Reels published | 0 | 2 | -2 |
+| Carousels published | 1 | 2 | -1 |
+| Avg Reach | 26 | 61 | -57% |
+| Avg ER | 3.85% | 8.23% | -4.38 pp |
+| Best Reach | 26 | 139 | -113 |
+| Best ER | 3.85% | 10.34% | -6.49 pp |
+
+Momentum is declining, but the real story is pipeline failure, not audience fatigue. The Monday Reel — the week's strongest hook ("2:15pm. Third time rereading the same email.") — never reached Instagram because required assets weren't dropped into the folder, and X posted zero days all week due to an unresolved auth error. Only 1 of 5 scheduled Instagram posts generated trackable analytics, so the -57% reach 
+
+**Patterns confirmed this week:**
+1. **Fix the Reel asset pipeline before Monday.** Confirm instagram.mp4/jpg assets are dropped into the daily folder 24 hours ahead of the P1 Monday slot — this is the second week this blocked publishing and it's blocking the highest-reach format.
+2. **Resolve X auth immediately** — re-authenticate the integration; X has not posted once since before Dec 14 across two auth-error types seen in the log, representing a full week of lost distribution on that channel.
+3. **Pull full analytics exports before next Friday's LENS run** — only 1 of 5 IG posts had data available this cycle; verify the CSV/export job is running daily, not just capturing whichever post happens to sync.
+
+---
+
+**Updated baseline:**
+| Format | Posts | Avg Reach | Avg Likes | Avg Comments | Avg ER |
+|---|---|---|---|---|---|
+| Reels | 2 | 209 | ~9 | ~4 | 7.14%* |
+| Carousels | 3 | 55 | ~1.7 | ~0.3 | 6.0%* |
+
+*Baseline limited to posts with captured analytics across the two weeks in this dataset (n=5 total). Treat as directional, not statistically stable — sample size is too small for confident benchmarking.
+
+---
+
+**Audience insights this week:**
+- **Problem-first present-tense hooks continue to match brand voice correctly.** All 5 days opened with persona/pain, not product — North Star compliance is 5/5 this week.
+- **Publish cadence held at 5/5 days** despite tooling issues — up from 4/5 last week. The content calendar itself is operating on schedule.
+- **LinkedIn posted successfully 4/5 days** with longer-form framing of the same hooks ("Plenty of busy professionals quietly build their calendar around a crash") — good repurposing discipline across platforms.
+- **Social proof pillar (P5) is being used twice this week** (Tue + Thu), leaning into verified-buyer language ("Not our words," "A verified buyer's words, not ours") — this format has previously shown strong resonance and the brand is correctly doubling down.
 
 ---
