@@ -55,7 +55,6 @@ That's 5 of the 11. One scoop in the coffee you already make, or with hot water 
 Which one would you promote first? Tell us below 👇
 
 🛒 thepowercoffee.com/pages/betterday
-📦 Also on Amazon: search "The Power Coffee"
 
 These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
@@ -92,4 +91,4 @@ What's the one job you keep giving to a single person, or a single cup, that rea
 
 ## WHATSAPP
 ### Message
-Quick one ☕ Ever notice your coffee clocks out by 10am? It's working alone. Power Coffee gives it a team: 175 mg caffeine, 200 mg L-theanine from matcha, 2.1 g taurine, 207 mg ginkgo, cinnamon and ginger, 0 g sugar. One scoop in the coffee you already make. thepowercoffee.com/pages/betterday (also on Amazon)
+Quick one ☕ Ever notice your coffee clocks out by 10am? It's working alone. Power Coffee gives it a team: 175 mg caffeine, 200 mg L-theanine from matcha, 2.1 g taurine, 207 mg ginkgo, cinnamon and ginger, 0 g sugar. One scoop in the coffee you already make. thepowercoffee.com/pages/betterday
