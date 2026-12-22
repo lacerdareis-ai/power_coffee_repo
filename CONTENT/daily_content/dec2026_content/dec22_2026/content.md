@@ -3,7 +3,7 @@
 
 ---
 ## APPROVAL
-- [x] APPROVED
+- [ ] APPROVED
 
 ---
 
@@ -92,3 +92,6 @@ What's the one job you keep giving to a single person, or a single cup, that rea
 ## WHATSAPP
 ### Message
 Quick one ☕ Ever notice your coffee clocks out by 10am? It's working alone. Power Coffee gives it a team: 175 mg caffeine, 200 mg L-theanine from matcha, 2.1 g taurine, 207 mg ginkgo, cinnamon and ginger, 0 g sugar. One scoop in the coffee you already make. thepowercoffee.com/pages/betterday
+
+
+- [ ] HOLD — manual edit pending
