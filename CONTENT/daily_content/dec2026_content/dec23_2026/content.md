@@ -1,9 +1,9 @@
 # Power Coffee — Content for December 23, 2026
-**Pillar:** Big Number series | **Day:** Wednesday | **Image set:** custom (make_big_number.py, bignumber_1_ten.jpg)
+**Pillar:** Better Days | **Day:** Wednesday | **Image set:** Better Days (_ready_better_days_dec23_26, redone 2026-12-21)
 
 ---
 ## APPROVAL
-- [x] APPROVED
+- [ ] APPROVED
 
 ---
 
@@ -18,7 +18,7 @@ The first cup does its job, then leaves you alone with the rest of the day. Powe
 
 Comment ⚡ if 10am is when you start looking for cup number two.
 
-🛒 thepowercoffee.com/pages/betterday · 📦 Also on Amazon
+🛒 thepowercoffee.com/pages/betterday
 
 These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
@@ -47,4 +47,7 @@ What time does your morning usually run out?
 
 ## WHATSAPP
 ### Message
-Quick one ☕ Does your energy quit around 10am? One scoop of Power Coffee in the coffee you already drink: 175 mg caffeine + 200 mg L-theanine from matcha, made for a steadier morning. thepowercoffee.com/pages/betterday (also on Amazon)
+Quick one ☕ Does your energy quit around 10am? One scoop of Power Coffee in the coffee you already drink: 175 mg caffeine + 200 mg L-theanine from matcha, made for a steadier morning. thepowercoffee.com/pages/betterday
+
+
+- [ ] HOLD — manual edit pending
