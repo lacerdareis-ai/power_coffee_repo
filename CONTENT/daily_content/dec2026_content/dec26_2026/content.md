@@ -3,7 +3,7 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
@@ -14,7 +14,7 @@ Single image (instagram.jpg, 1080x1350)
 ### Caption
 The afternoon sugar crash starts with the sweet coffee drink at 2. 🍭
 
-Power Coffee has 0 g sugar per scoop. The warmth comes from 500 mg Ceylon cinnamon, 250 mg ginger and a little vanilla, so your coffee tastes like a treat without the drop afterwards.
+Power Coffee has 0 g sugar per scoop. The warmth comes from cinnamon and ginger, so your coffee tastes like a treat without the drop afterwards.
 
 Comment 0️⃣ if you're cutting sugar this winter.
 
@@ -29,7 +29,7 @@ These statements have not been evaluated by the Food and Drug Administration. Th
 
 ## X.COM
 ### Post
-The afternoon sugar crash starts with the sweet coffee drink at 2. Power Coffee has 0 g sugar. The warmth is Ceylon cinnamon, ginger and a little vanilla. thepowercoffee.com/pages/betterday
+The afternoon sugar crash starts with the sweet coffee drink at 2. Power Coffee has 0 g sugar. The warmth is cinnamon and ginger. thepowercoffee.com/pages/betterday
 
 ---
 
@@ -39,7 +39,7 @@ The holidays are when sugar quietly becomes the afternoon's fuel.
 
 The sweet coffee drink at 2pm feels like a lift, and then it isn't.
 
-Power Coffee has 0 g sugar per scoop. The warmth comes from 500 mg Ceylon cinnamon, 250 mg ginger and a little vanilla, so the cup still feels like a treat.
+Power Coffee has 0 g sugar per scoop. The warmth comes from cinnamon and ginger, so the cup still feels like a treat.
 
 Are you cutting back on sugar going into the new year?
 
@@ -47,7 +47,6 @@ Are you cutting back on sugar going into the new year?
 
 ## WHATSAPP
 ### Message
-Cutting sugar after the holidays? 🍭 Power Coffee has 0 g sugar per scoop. The warmth is Ceylon cinnamon, ginger and vanilla. thepowercoffee.com/pages/betterday
+Cutting sugar after the holidays? 🍭 Power Coffee has 0 g sugar per scoop. The warmth is cinnamon and ginger. thepowercoffee.com/pages/betterday
 
 
-- [ ] HOLD — manual edit pending
