@@ -1,5 +1,5 @@
 # Power Coffee — Content for December 26, 2026
-**Pillar:** Big Number series | **Day:** Saturday | **Image set:** custom (make_big_number.py, bignumber_4_zero.jpg)
+**Pillar:** Better Days | **Day:** Saturday | **Image set:** Better Days (_ready_better_days_dec23_26, redone 2026-12-21)
 
 ---
 ## APPROVAL
@@ -18,7 +18,7 @@ Power Coffee has 0 g sugar per scoop. The warmth comes from 500 mg Ceylon cinnam
 
 Comment 0️⃣ if you're cutting sugar this winter.
 
-🛒 thepowercoffee.com/pages/betterday · 📦 Also on Amazon
+🛒 thepowercoffee.com/pages/betterday
 
 These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
@@ -47,4 +47,7 @@ Are you cutting back on sugar going into the new year?
 
 ## WHATSAPP
 ### Message
-Cutting sugar after the holidays? 🍭 Power Coffee has 0 g sugar per scoop. The warmth is Ceylon cinnamon, ginger and vanilla. thepowercoffee.com/pages/betterday (also on Amazon)
+Cutting sugar after the holidays? 🍭 Power Coffee has 0 g sugar per scoop. The warmth is Ceylon cinnamon, ginger and vanilla. thepowercoffee.com/pages/betterday
+
+
+- [ ] HOLD — manual edit pending
