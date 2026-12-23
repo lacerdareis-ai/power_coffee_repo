@@ -3,7 +3,7 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
@@ -20,7 +20,7 @@ COFFEE · Chief Morning Officer
 
 **Slide 3:**
 MATCHA · Head of Calm
-600 mg matcha, 200 mg L-theanine. Keeping the caffeine company.
+Green tea that naturally contains L-theanine. Keeping the caffeine company.
 
 **Slide 4:**
 TAURINE · Head of Steady
@@ -28,11 +28,11 @@ TAURINE · Head of Steady
 
 **Slide 5:**
 GINKGO · Director of Long Afternoons
-207 mg EGb 761. The long game, not the first ten minutes.
+207 mg per serving. The long game, not the first ten minutes.
 
 **Slide 6:**
 CINNAMON + GINGER · Flavor Department
-500 mg Ceylon cinnamon, 250 mg ginger, 0 g sugar.
+All the warmth, 0 g sugar.
 
 **Slide 7:**
 HIRE THE WHOLE TEAM.
@@ -45,9 +45,9 @@ It's not lazy. It's just working alone.
 
 So we hired it a team 👇
 ☕ Coffee: 175 mg caffeine. Shows up first, every day.
-🍵 Matcha: 600 mg, with 200 mg L-theanine, designed to keep the caffeine company so the morning feels calm, not jittery.
+🍵 Matcha: a natural source of L-theanine, designed to keep the caffeine company so the morning feels calm, not jittery.
 ⚡ Taurine: 2.1 g. Not a stimulant. It supports a steady feel instead of adding more buzz.
-🌿 Ginkgo: 207 mg EGb 761, there for the long afternoon, not the first ten minutes.
+🌿 Ginkgo: 207 mg, there for the long afternoon, not the first ten minutes.
 🔥 Cinnamon + ginger: warmth and flavor with 0 g sugar.
 
 That's 5 of the 11. One scoop in the coffee you already make, or with hot water or milk.
@@ -65,7 +65,7 @@ These statements have not been evaluated by the Food and Drug Administration. Th
 
 ## X.COM
 ### Post
-Your coffee is working alone. That's why it quits by 10am. We gave it a team: 175 mg caffeine, 200 mg L-theanine from matcha, 2.1 g taurine, 207 mg ginkgo, 0 g sugar. One scoop in the cup you already make. thepowercoffee.com/pages/betterday
+Your coffee is working alone. That's why it quits by 10am. We gave it a team: 175 mg caffeine, matcha, 2.1 g taurine, 207 mg ginkgo, 0 g sugar. One scoop in the cup you already make. thepowercoffee.com/pages/betterday
 
 ---
 
@@ -91,7 +91,4 @@ What's the one job you keep giving to a single person, or a single cup, that rea
 
 ## WHATSAPP
 ### Message
-Quick one ☕ Ever notice your coffee clocks out by 10am? It's working alone. Power Coffee gives it a team: 175 mg caffeine, 200 mg L-theanine from matcha, 2.1 g taurine, 207 mg ginkgo, cinnamon and ginger, 0 g sugar. One scoop in the coffee you already make. thepowercoffee.com/pages/betterday
-
-
-- [ ] HOLD — manual edit pending
+Quick one ☕ Ever notice your coffee clocks out by 10am? It's working alone. Power Coffee gives it a team: 175 mg caffeine, matcha, 2.1 g taurine, 207 mg ginkgo, cinnamon and ginger, 0 g sugar. One scoop in the coffee you already make. thepowercoffee.com/pages/betterday
