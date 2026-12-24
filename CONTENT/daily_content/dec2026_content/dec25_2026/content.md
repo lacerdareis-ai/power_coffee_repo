@@ -1,9 +1,9 @@
 # Power Coffee — Content for December 25, 2026
-**Pillar:** Big Number series | **Day:** Friday | **Image set:** custom (make_big_number.py, bignumber_3_3pm.jpg)
+**Pillar:** Better Days | **Day:** Friday | **Image set:** Better Days (_ready_better_days_dec23_26, redone 2026-12-21)
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
@@ -18,7 +18,7 @@ Power Coffee is built for the long day, not the first ten minutes: 207 mg ginkgo
 
 Comment 🕒 if 3pm is your hardest hour.
 
-🛒 thepowercoffee.com/pages/betterday · 📦 Also on Amazon
+🛒 thepowercoffee.com/pages/betterday
 
 These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.
 
@@ -47,4 +47,4 @@ What do you save for 3pm, and what do you avoid at 3pm?
 
 ## WHATSAPP
 ### Message
-Merry Christmas 🎄 If 3pm is your hardest hour, Power Coffee is built for the long day: ginkgo and taurine alongside the caffeine, one scoop in your usual coffee. thepowercoffee.com/pages/betterday (also on Amazon)
+Merry Christmas 🎄 If 3pm is your hardest hour, Power Coffee is built for the long day: ginkgo and taurine alongside the caffeine, one scoop in your usual coffee. thepowercoffee.com/pages/betterday
