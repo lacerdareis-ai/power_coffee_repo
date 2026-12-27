@@ -17,7 +17,7 @@ On-screen Hook (0-3s): "If you're on your second coffee by 2pm... it's not worki
 
 Body (3-40s): "You had a plan this morning. By lunch it's gone — the inbox wins, the fog rolls in, and you reach for another cup just to get through the next meeting. The second cup doesn't fix it. It just delays the crash. Your coffee isn't the problem. What's missing from it is. One scoop in the coffee you already drink, designed to help you carry that focus past lunch, without stacking another cup."
 
-CTA (final 5s): "Keep your coffee. Change what's in it. thepowercoffee.com/pages/betterday — also on Amazon."
+CTA (final 5s): "Keep your coffee. Change what's in it. thepowercoffee.com/pages/betterday."
 
 **Engagement Prompt:** What time does your day usually fall apart? Drop the hour in the comments.
 
@@ -33,7 +33,6 @@ Keep your morning coffee. One scoop added in is designed to help carry your ener
 Not intended to diagnose, treat, cure, or prevent any disease.
 
 Website: thepowercoffee.com/pages/betterday
-Also on Amazon: amazon.com/dp/B0DYK75WP7
 
 ### Hashtags
 #afternoonslump #coffeecrash #functionalcoffee #cleanenergy #morningroutine #focusfuel #biohacking #powercoffee #thefirstwin #workfromhome #postlunchslump #realfocus
@@ -49,7 +48,7 @@ Post 1: You had a real plan at 8am. By 2pm you're rereading the same email for t
 Post 2: The instinct is a second coffee. For a lot of people it doesn't touch the fog — it just pushes the crash twenty minutes down the road.
 Post 3: The slump usually starts at lunch, not 2pm. The fix that works isn't a bigger cup. It's what's in the one you already have.
 Post 4: That's the whole idea behind Power Coffee: one scoop in your regular coffee, designed to help carry focus through the afternoon instead of stacking a second cup.
-Post 5: Keep your ritual. Change what's in the cup. thepowercoffee.com/pages/betterday — also on Amazon: amazon.com/dp/B0DYK75WP7
+Post 5: Keep your ritual. Change what's in the cup. thepowercoffee.com/pages/betterday
 
 ---
 
@@ -75,7 +74,7 @@ What time does your afternoon usually start to slip?
 
 ## WHATSAPP
 ### Message
-Hey, real talk — what time does your afternoon usually fall apart? For most people it's not even 2pm, it's right after lunch. Keep your coffee, just add one scoop so the first cup actually carries you through. thepowercoffee.com/pages/betterday — also on Amazon: amazon.com/dp/B0DYK75WP7
+Hey, real talk — what time does your afternoon usually fall apart? For most people it's not even 2pm, it's right after lunch. Keep your coffee, just add one scoop so the first cup actually carries you through. thepowercoffee.com/pages/betterday
 
 ---
 

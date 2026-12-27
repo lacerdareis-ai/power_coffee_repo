@@ -4,43 +4,6 @@ Written by run_lens.py every Saturday. Loaded by generate_content.py and
 weekly_planner.py alongside BRAND.md. Do not edit by hand — the oldest week
 drops off automatically. Full history: Obsidian LENS reports.
 
-### LENS Update — Nov 16–Nov 20, 2026
-
-**Week-over-Week momentum:**
-| Metric | Nov 16–Nov 20, 2026 | Nov 9–Nov 13, 2026 | Δ |
-|--------|-----------|-----------|---|
-| Posts with analytics | — | — | +0 |
-| Days with publish | 3/5 | 2/5 | +1 |
-| Reels published | 0 | 0 | +0 |
-| Carousels published | 0 | 0 | +0 |
-| Avg Reach | 0 | 0 | n/a |
-| Avg ER | 0.00% | 0.00% | +0.00 pp |
-| Best Reach | 0 | 0 | +0 |
-| Best ER | 0.00% | 0.00% | +0.00 pp |
-
-Publish consistency improved slightly (3/5 days live vs. 2/5), but this is a pipeline story, not a content story — X failed every single day this week on two different errors (`xurl` missing Nov 18, auth error Nov 19–20), and Monday/Tuesday lost entirely with no content.md generated at all. No engagement metric moved because no analytics populated yet for either week — we're comparing blanks to blanks. The real signal 
-
-**Patterns confirmed this week:**
-1. **Fix X auth before Monday** — the auth error repeated unresolved Thu→Fri; this needs a credential refresh/token check before next publish window, not another silent skip.
-2. **Add a Monday/Tuesday content.md fallback check** — build a pre-publish validation step that flags missing content.md by Sunday night, not after the fact in the confirm log.
-3. **Pull analytics 48–72hrs after publish, not same-day** — stop reporting "no data" weeks; schedule the CSV export later in the cycle so LENS has something to actually analyze.
-
----
-
-**Updated baseline:**
-| Format | Posts | Avg Reach | Avg Likes | Avg Comments | Avg ER |
-|---|---|---|---|---|---|
-| Reels | 0 this period (historical: May 20 Reel — 279 reach, 3.94% ER) | — | — | — | — |
-| Carousels | 1 this week (Nov 20, no data yet) | — | — | — | — |
-| Story/Static | 3 this week (no data yet) | — | — | — | — |
-
-*Baseline is thin because this week contributed zero measurable posts. Historical bests (Ironman Reel, "not hiding it" Reel at 10.19% ER) remain the benchmark to beat — nothing this week has data to compare against them yet.*
-
----
-
-**Audience insights this week:**
-(see LENS report)
-
 ### LENS Update — Nov 23–Nov 27, 2026
 
 **Week-over-Week momentum:**
@@ -161,5 +124,47 @@ Momentum is declining, but the real story is pipeline failure, not audience fati
 - **Publish cadence held at 5/5 days** despite tooling issues — up from 4/5 last week. The content calendar itself is operating on schedule.
 - **LinkedIn posted successfully 4/5 days** with longer-form framing of the same hooks ("Plenty of busy professionals quietly build their calendar around a crash") — good repurposing discipline across platforms.
 - **Social proof pillar (P5) is being used twice this week** (Tue + Thu), leaning into verified-buyer language ("Not our words," "A verified buyer's words, not ours") — this format has previously shown strong resonance and the brand is correctly doubling down.
+
+---
+
+### LENS Update — Dec 21–Dec 25, 2026
+
+**Week-over-Week momentum:**
+| Metric | Dec 21–Dec 25, 2026 | Dec 14–Dec 18, 2026 | Δ |
+|--------|-----------|-----------|---|
+| Posts with analytics | 4 | 3 | +1 |
+| Days with publish | 5/5 | 5/5 | +0 |
+| Reels published | 0 | 0 | +0 |
+| Carousels published | 2 | 2 | +0 |
+| Avg Reach | 9 | 16 | -42% |
+| Avg ER | 19.44% | 1.28% | +18.16 pp |
+| Best Reach | 18 | 26 | -8 |
+| Best ER | 33.33% | 3.85% | +29.48 pp |
+
+Reach dropped sharply but this is largely a measurement artifact — reach is cumulative at export time, and this week's posts are younger (fewer days live) than last week's, so the raw reach decline is not a reliable signal of declining momentum. ER tells the real story: it jumped nearly 15x, but on volumes this small (6-18 reach, 0-1 likes/comments) a single like or comment swings ER by 10-30 points — this is 
+
+**Patterns confirmed this week:**
+1. **Fix the X auth token before Monday's publish run** — this is a pure infrastructure fix, zero content risk, and recovers an entire platform's worth of distribution immediately.
+2. **Build a pre-Monday asset checklist** (instagram.jpg/story.jpg/mp4/carousel images confirmed in folder by Friday EOD) so Monday never again skips Instagram for a missing file.
+3. **Actually produce the scripted P1 Reel** that was written for Dec 21 but never shot/posted — the hook ("STILL CRASHING AT 2PM?") is strong and already written; it just needs to become video and get queued for the next P1 day.
+
+---
+
+**Updated baseline:**
+| Format | Posts | Avg Reach | Avg Likes | Avg Comments | Avg ER |
+|--------|-------|-----------|-----------|---------------|--------|
+| Reels | 0 (this period) | — | — | — | — |
+| Carousels | 4 (2 this wk + 2 prior) | ~12 | ~1 | ~0.5 | ~10-11% |
+| Single Image | 5 (3 this wk + 2 prior) | ~7 | ~0.5 | ~0.3 | ~15% |
+
+*Sample sizes are too small (n<10 per format) for this baseline to be statistically meaningful. Treat as directional only until reach consistently clears 50+ per post.*
+
+---
+
+**Audience insights this week:**
+- **Problem-first hooks are holding ER up**: all 3 top posts open on the persona's moment (2pm crash, 10am calendar, 7am coffee quitting) with zero ingredient mentions in the hook — fully compliant with the North Star.
+- **Carousel format still outreaching single image**: 18 vs 6-7 reach, consistent with prior weeks' pattern of carousels edging out single images on initial reach.
+- **LinkedIn is the most reliable platform**: 5/5 days posted successfully, zero failures, in contrast to X's 0/5 and IG's 4/5.
+- **Shopify blog cadence resumed** (Dec 24) — first blog post logged in this dataset, extending the "Two cups before 9am" angle into long-form.
 
 ---

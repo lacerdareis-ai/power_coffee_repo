@@ -8,27 +8,27 @@
     },
     "threads": {
       "status": "skipped",
-      "at": "2026-12-22 04:00",
+      "at": "2026-12-23 11:21",
       "reason": "disabled"
     },
     "whatsapp": {
       "status": "skipped",
-      "at": "2026-12-22 04:00",
-      "reason": "paused"
+      "at": "2026-12-23 11:21",
+      "reason": "not in --platform list"
     },
     "instagram": {
-      "status": "skipped",
-      "at": "2026-12-22 04:00",
-      "reason": "not in --platform list"
+      "status": "ok",
+      "at": "2026-12-23 11:21",
+      "post_id": "18037007900680970"
     },
     "videostory": {
-      "status": "skipped",
-      "at": "2026-12-22 04:00",
-      "reason": "not in --platform list"
+      "status": "ok",
+      "at": "2026-12-23 11:21",
+      "post_id": "17982351402172990"
     },
     "ctastory": {
       "status": "skipped",
-      "at": "2026-12-22 04:00",
+      "at": "2026-12-23 11:21",
       "reason": "dedicated daily job only"
     },
     "linkedin": {
@@ -38,13 +38,13 @@
     },
     "shopify": {
       "status": "skipped",
-      "at": "2026-12-22 04:00",
-      "reason": "no copy in content.md"
+      "at": "2026-12-23 11:21",
+      "reason": "not in --platform list"
     },
     "email": {
       "status": "skipped",
-      "at": "2026-12-22 04:00",
-      "reason": "not Saturday"
+      "at": "2026-12-23 11:21",
+      "reason": "not in --platform list"
     }
   }
 }

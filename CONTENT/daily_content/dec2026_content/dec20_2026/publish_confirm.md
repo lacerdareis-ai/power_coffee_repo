@@ -1,10 +1,10 @@
-# Publish Confirmation — 2026-12-20 12:00
+# Publish Confirmation — 2026-12-20 17:50
 
 
 - ❌ **X**: failed [31mError: Auth Error: NoAuthMethod (cause: no authentication method available)[0m
 - ❌ **THREADS**: skipped disabled
 - ❌ **WHATSAPP**: skipped not in --platform list
-- ❌ **INSTAGRAM**: skipped Drop instagram.jpg / story.jpg / instagram.mp4 / carousel_1.jpg into dec20_2026/ and re-run
+- ✅ **INSTAGRAM**: ok 18103796228657477
 - ❌ **VIDEOSTORY**: skipped no story video in today's folder
 - ❌ **CTASTORY**: skipped dedicated daily job only
 - ✅ **LINKEDIN**: ok urn:li:share:7540340246593589248

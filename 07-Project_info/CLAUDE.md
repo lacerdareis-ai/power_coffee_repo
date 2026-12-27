@@ -42,5 +42,5 @@
 - **Operations:** Claude AI, Figma, Obsidian, Zoho, Microsoft Teams
 - **Artifact generation:** ReportLab/Python for print-ready PDFs; self-contained HTML as design fallback
 - **AI image generation:** Midjourney, Adobe Firefly, ChatGPT image tools
-- **Sales channels:** thepowercoffee.com (Shopify), Amazon
+- **Sales channels:** thepowercoffee.com (Shopify). Amazon: stopped 2026-12-21, do not mention as a place to buy
 - **Social:** Instagram @powercoffee.ofc, LinkedIn

@@ -60,6 +60,7 @@
 | Decision-fatigue framing on crash hook | "Your worst decisions happen at 3pm. Not because you're bad at your job. Because by 3pm you've already made hundreds of them." | Reframes the energy crash as a cognitive/decision-quality problem, not just a tiredness problem — broadens the pain point beyond "tired" into "performing worse" territory, which is new ground for this pillar. | Dec 3, 2026 |
 | Multi-day single-scene continuity | Same "second coffee at 3pm" moment carried across Dec 2, 3, 4 posts with escalating specificity | Repetition of one sharp persona moment across consecutive days reinforces a single afternoon-crash narrative rather than diluting attention across unrelated hooks each day | Dec 2–4, 2026 |
 | "Reply and tell me your X" direct-response carousel opener | "Reply and tell me your 2pm." | Converts passive scroll into comment-bait by asking a specific, low-effort personal question tied to the core pain point (the 2pm crash) rather than a generic CTA | Dec 15, 2026 |
+| Personification mechanism for product framing | "Your coffee shows up at 7am and is out of the building by 10. ☕📉" / "We gave it a team: 175mg caffeine, matcha..." | Treats the existing coffee habit as an underperforming employee needing backup — reframes the add-on (not replacement) positioning without leading with ingredients; best reach of the week (18) and only post with both like + comment. | Dec 22, 2026 |
 ### Template entries:
 - **Price anchor hook:** "$0.73 vs $5.75" — comparison to daily coffee shop spend
 - **Problem-first hook:** "Your coffee is failing you by 2pm" — names the pain immediately
@@ -152,6 +153,7 @@
 | Week X (Nov 23–Nov 27, 2026) | — | — | — | — | Reel "2pm slump" hook led reach (35); X auth broken 3x, 2 days had zero publish confirmation |
 | Week X (Nov 30–Dec 4, 2026) | — | — | — | — | 3pm-crash/second-coffee narrative held strongest ER (20%) on founder-voice confession hook, despite pipeline blackout on 2 of 5 days |
 | Week X (Dec 14–Dec 18, 2026) | — | — | — | — | Problem-first hooks held North Star, but broken IG Reel pipeline + dead X auth erased most of the week's reach |
+| Week X (Dec 21–Dec 25, 2026) | — | — | — | — | Problem-first hooks (2pm crash, 10am quit) held ER; X dead all week, Monday IG lost to missing assets |
 
 ---
 
