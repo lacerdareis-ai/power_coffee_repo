@@ -3,7 +3,7 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
@@ -28,7 +28,7 @@ You already had coffee this morning. Maybe a second one. The afternoon still win
 Not our words, and not a promise everyone gets the same day. Individual experiences. Results vary.
 
 **Slide 6:**
-Saturdays, we stir it into real lattes at the café with people who show up. That's where most of these conversations start.
+Café Saturdays. We stir it into real lattes with people who show up. That's where most of these conversations start.
 
 **Slide 7:**
 Keep the coffee you already drink. Add one scoop. One morning cup, not a second one at 3.
