@@ -3,7 +3,7 @@
 
 ---
 ## APPROVAL
-- [ ] APPROVED
+- [x] APPROVED
 
 ---
 
@@ -66,7 +66,7 @@ Post 5: Keep your coffee. Make the first one count. thepowercoffee.com
 
 ## LINKEDIN
 ### Post
-Most of my team doesn't have an energy problem at 9am. They have one at 3pm.
+Most people don't have an energy problem at 9am. They have one at 3pm.
 
 That's the meeting where the good ideas stop coming. The inbox you reread without absorbing. The moment you start doing the math on whether a second coffee is worth tonight's sleep.
 
