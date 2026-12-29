@@ -1,0 +1,11 @@
+{
+  "story.jpg": {
+    "source": "higgsfield-connector",
+    "prompt": "A man in his mid-30s standing in a home office at golden-hour light, one hand resting on a laptop keyboard, head tilted slightly down in a moment of quiet fatigue, eyes looking past the screen rather than at it. Warm window light raking across his face and desk from the left. A single mug sits near his hand, soft steam rising, not the focal point. Shallow depth of field, cream and espresso-brown tones, cinematic warmth, documentary realism, slightly grainy UGC-phone texture. Negative space in the top 20% and bottom 25% of the frame for text overlay. No text in image. Vertical composition, 9:16.\n\nvisual_style: UGC-phone\n\n---",
+    "overlay": "STILL CRASHING AT 2PM?",
+    "aspect": "9:16",
+    "at": "2026-12-29T06:52:56",
+    "background": "_sources/story_bg_higgsfield.png",
+    "headline": "STILL CRASHING AT 2PM?"
+  }
+}
