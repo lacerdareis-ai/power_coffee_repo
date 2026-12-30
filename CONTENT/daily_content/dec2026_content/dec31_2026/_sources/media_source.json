@@ -1,0 +1,11 @@
+{
+  "story.jpg": {
+    "source": "higgsfield-connector",
+    "prompt": "A woman in her late 20s mid-stride on a quiet morning run, sunrise light low and warm behind her, caught in a moment of focus and ease rather than exertion. Shot from a slight low angle on a tree-lined street, shallow depth of field, warm gold and amber tones blown out slightly at the edges for high contrast. Negative space in the quiet top ~14% and bottom ~25% of frame for UI and text overlay. Authentic, unposed, phone-shot feel, not studio. No text in image. No product visible. --ar 9:16\nvisual_style: UGC-phone\n\n---",
+    "overlay": "STILL CRASHING AT 2PM?",
+    "aspect": "9:16",
+    "at": "2026-12-30T06:52:42",
+    "background": "_sources/story_bg_higgsfield.png",
+    "headline": "STILL CRASHING AT 2PM?"
+  }
+}
