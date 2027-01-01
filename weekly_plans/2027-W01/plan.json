@@ -1,0 +1,241 @@
+{
+  "week": "2027-W01",
+  "status": "pending",
+  "approved": false,
+  "vlog_arc": {
+    "theme": "A week of real mornings: the hour-by-hour day, no script, no crash",
+    "beats": {
+      "mon": "Leo opens with a 5:30am alarm shot and says this week he's mapping his real day, hour by hour, no edits.",
+      "tue": "He shows the mid-morning grind, admits the old version of him would already be on cup three by now.",
+      "wed": "He sits with the camera right at 2pm, naming the exact feeling of the slump before it fully hits, calm not dramatic.",
+      "thu": "He talks through a small mistake from early on, a batch that didn't meet his bar, and why he scrapped it.",
+      "fri": "He reflects on 430-plus mornings of the same ritual and says it stopped being content a long time ago.",
+      "sat": "He's at the partner café for Power Morning, greeting real people, no pitch, just pouring scoops and saying hello.",
+      "sun": "He closes the week at home with his kids, quiet and unhurried, saying the whole point was always this moment."
+    }
+  },
+  "channels": {
+    "ig": [
+      {
+        "pillar": "prova",
+        "title": "Same Email, Third Read — Again",
+        "angle": "Open mid-moment on the 2pm fog where you reread one line three times, then show what steady focus looks like instead.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "Unscripted: My Actual Saturday Routine",
+        "angle": "No script, just Leo's real Saturday morning with the kids before the gym — proof the ritual survives real life.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "You Don't Have To Quit Coffee",
+        "angle": "Name the belief that functional means replacing your coffee, then reframe: upgrade the cup you already love, zero friction.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "The Hour-By-Hour Day That Breaks",
+        "angle": "Map a real high-performer's day 5:30am to 6:30pm to show exactly where energy systems fail and where ours doesn't.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "Behind The Curtain: Packing Today's Orders",
+        "angle": "Real, a little messy footage of order packing so followers see the actual operation behind the brand, not a polished ad.",
+        "selected": false,
+        "is_theme": false
+      }
+    ],
+    "x": [
+      {
+        "pillar": "belief_shifting",
+        "title": "Energy Drinks Are Not Energy",
+        "angle": "State plainly why artificial spikes aren't the same as clean, sustained energy, then pivot to what actually holds.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "Price Math: $0.73 vs Your Latte",
+        "angle": "Quick cost breakdown comparing a daily Starbucks habit to Power Coffee to disarm the price objection in one tweet.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "I'm Not Hiding The AI Part",
+        "angle": "Confess plainly that AI helped formulate the product and explain why that's a feature of transparency, not a flaw.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "Why 'Upgrade' Beats 'Replace'",
+        "angle": "Lay out the framework for why coffee upgrades win adoption over coffee replacements, using adoption friction as the argument.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "430 Mornings, Same Formula, No Script",
+        "angle": "State the exact number of days Leo has used his own product daily as blunt, specific proof over generic claims.",
+        "selected": false,
+        "is_theme": false
+      }
+    ],
+    "li": [
+      {
+        "pillar": "pessoal",
+        "title": "Two Years To Formulate One Cup",
+        "angle": "Tell the founder story of why it took two years to solve a personal energy problem before it became a product.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "The Afternoon Slump Is A Systems Problem",
+        "angle": "Reframe the 2pm crash as a predictable energy-system failure remote workers can design around, not bad luck.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "Coffee Isn't The Problem. Timing Is",
+        "angle": "Challenge the assumption that more caffeine fixes fatigue, and explain why steady beats spiky for knowledge workers.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "A Review Stopped Me Mid-Scroll",
+        "angle": "Open with the story of reading a specific customer review, not a headline, then let the result speak for itself.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "Functional Coffee vs Pills vs Greens",
+        "angle": "Give a clear-eyed comparison framework for where Power Coffee fits against Thesis, AG1, and mushroom coffee players.",
+        "selected": false,
+        "is_theme": false
+      }
+    ],
+    "tg": [
+      {
+        "pillar": "pessoal",
+        "title": "What's Your 2pm Look Like Today?",
+        "angle": "Ask the community directly to reply with their own afternoon crash moment to spark real conversation, not a pitch.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "Mistake #1: A Batch We Scrapped",
+        "angle": "Share honestly about a formulation batch that didn't meet standard and what changed after, building trust through flaws.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "You're Not Addicted, You're Under-Fueled",
+        "angle": "Reframe the guilt around needing coffee as a fuel-system gap, not a willpower failure, in plain community language.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "Our 3-Step Morning Framework",
+        "angle": "Teach the simple stack order (coffee, scoop, ritual timing) members can copy starting tomorrow morning.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "Come Say Hi This Saturday Morning",
+        "angle": "Invite the group in person to the Power Morning event with the partner café, no purchase pressure, just community.",
+        "selected": false,
+        "is_theme": false
+      }
+    ],
+    "blog": [
+      {
+        "pillar": "prova",
+        "title": "What Actually Happens At Your 2pm Crash",
+        "angle": "Break down the physiological story of the afternoon slump in plain language before connecting it to a steady-energy solution.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "Functional Coffee Category, Fully Mapped",
+        "angle": "Give readers an authoritative map of where Mud/Wtr, Everyday Dose, AG1 and Power Coffee each actually fit.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "Why 'Quit Coffee' Advice Fails Most People",
+        "angle": "Argue that ritual-replacement wellness trends ignore adoption friction, and that upgrading an existing habit wins.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "The Real Story Behind Removing Vanilla",
+        "angle": "Walk through why we cut vanilla in 2026 after taste tests, showing the iterative, honest process behind the formula.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "430 Days In: What I've Actually Noticed",
+        "angle": "A founder log-style post tracking daily use observations over a year plus, without overclaiming results.",
+        "selected": false,
+        "is_theme": false
+      }
+    ],
+    "em": [
+      {
+        "pillar": "pessoal",
+        "title": "Why I Still Drink This Every Morning",
+        "angle": "Open the email with Leo's personal reason for starting the day the same way, before any mention of the product line.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "belief_shifting",
+        "title": "You Don't Need To Quit Your Coffee",
+        "angle": "Address the subscriber's likely hesitation about switching routines and reframe it as addition, not replacement.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "prova",
+        "title": "The Review That Made Us Pause",
+        "angle": "Share one specific, permissioned customer story and let the quote carry the proof instead of a stats headline.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "autoridade",
+        "title": "A Simple Framework For Your Afternoon",
+        "angle": "Teach subscribers a 3-step way to structure their day around energy demand instead of reacting to the crash.",
+        "selected": false,
+        "is_theme": false
+      },
+      {
+        "pillar": "pessoal",
+        "title": "Join Us Saturday On Cape Cod",
+        "angle": "Personally invite subscribers to the in-person Power Morning event with the MORNING15 code as a small thank-you, not a sales push.",
+        "selected": false,
+        "is_theme": false
+      }
+    ]
+  }
+}
